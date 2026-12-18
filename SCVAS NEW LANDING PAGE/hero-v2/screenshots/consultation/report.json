@@ -1,0 +1,630 @@
+[
+ {
+  "size": "1920x1080",
+  "reg": {
+   "hero": 0.05,
+   "s02": 0,
+   "s03": 0.15,
+   "s04": 0,
+   "s05": 0.08,
+   "s06_insurance": 0.1,
+   "s06_closing": 0.1,
+   "s07_discipline": 0.15,
+   "s07_closing": 0.15
+  },
+  "loadMs": 18,
+  "states": {
+   "transition": {
+    "ready": true,
+    "canvas": true,
+    "t": 0.07,
+    "light": 0.084,
+    "settle": 0,
+    "headlineShown": false,
+    "ledeOpacity": 0,
+    "btnOpacity": [
+     0,
+     0
+    ],
+    "actionsInert": true,
+    "primary": "https://www.scasadvisory.com/contact _blank",
+    "secondary": "#expertise",
+    "btnSize": "297x61,245x61",
+    "copyFits": false,
+    "copyClearCredit": true,
+    "noWrap": true,
+    "btnsOneRow": true,
+    "titlePx": 77,
+    "canvases": 6
+   },
+   "entering": {
+    "ready": true,
+    "canvas": true,
+    "t": 0.302,
+    "light": 0.483,
+    "settle": 0,
+    "headlineShown": false,
+    "ledeOpacity": 0,
+    "btnOpacity": [
+     0,
+     0
+    ],
+    "actionsInert": true,
+    "primary": "https://www.scasadvisory.com/contact _blank",
+    "secondary": "#expertise",
+    "btnSize": "297x61,245x61",
+    "copyFits": true,
+    "copyClearCredit": true,
+    "noWrap": true,
+    "btnsOneRow": true,
+    "titlePx": 77,
+    "canvases": 6
+   },
+   "conversation": {
+    "ready": true,
+    "canvas": true,
+    "t": 0.638,
+    "light": 1,
+    "settle": 0,
+    "headlineShown": true,
+    "ledeOpacity": 0.97,
+    "btnOpacity": [
+     0,
+     0
+    ],
+    "actionsInert": true,
+    "primary": "https://www.scasadvisory.com/contact _blank",
+    "secondary": "#expertise",
+    "btnSize": "297x61,245x61",
+    "copyFits": true,
+    "copyClearCredit": true,
+    "noWrap": true,
+    "btnsOneRow": true,
+    "titlePx": 77,
+    "canvases": 6
+   },
+   "cta": {
+    "ready": true,
+    "canvas": true,
+    "t": 0.906,
+    "light": 1,
+    "settle": 0,
+    "headlineShown": true,
+    "ledeOpacity": 1,
+    "btnOpacity": [
+     1,
+     1
+    ],
+    "actionsInert": false,
+    "primary": "https://www.scasadvisory.com/contact _blank",
+    "secondary": "#expertise",
+    "btnSize": "297x61,245x61",
+    "copyFits": true,
+    "copyClearCredit": true,
+    "noWrap": true,
+    "btnsOneRow": true,
+    "titlePx": 77,
+    "canvases": 6
+   },
+   "final": {
+    "ready": true,
+    "canvas": true,
+    "t": 1,
+    "light": 1,
+    "settle": 1,
+    "headlineShown": true,
+    "ledeOpacity": 1,
+    "btnOpacity": [
+     1,
+     1
+    ],
+    "actionsInert": false,
+    "primary": "https://www.scasadvisory.com/contact _blank",
+    "secondary": "#expertise",
+    "btnSize": "297x61,245x61",
+    "copyFits": true,
+    "copyClearCredit": true,
+    "noWrap": true,
+    "btnsOneRow": true,
+    "titlePx": 77,
+    "canvases": 6
+   }
+  },
+  "reverse": 0,
+  "jump": 0.01,
+  "pointerDiff": 13.18,
+  "hoverBg": "rgb(26, 139, 255)",
+  "anchor": {
+   "y": 6912,
+   "hash": "#expertise",
+   "exTop": 0
+  },
+  "exTop": 6912,
+  "exit": {
+   "atEnd": true,
+   "stageBottom": 1080,
+   "vh": 1080,
+   "footer": false
+  },
+  "perf": {
+   "avg": 38.6,
+   "p95": 44.3
+  },
+  "gl": {
+   "w": 1920,
+   "h": 1080
+  },
+  "errors": []
+ },
+ {
+  "size": "1728x892",
+  "reg": {
+   "hero": 0,
+   "s02": 0,
+   "s03": 0.15,
+   "s04": 0,
+   "s05": 0,
+   "s06_insurance": 0.05,
+   "s06_closing": 0.17,
+   "s07_discipline": 0.17,
+   "s07_closing": 0.17
+  },
+  "loadMs": 17,
+  "states": {
+   "transition": {
+    "ready": true,
+    "canvas": true,
+    "t": 0.07,
+    "light": 0.084,
+    "settle": 0,
+    "headlineShown": false,
+    "ledeOpacity": 0,
+    "btnOpacity": [
+     0,
+     0
+    ],
+    "actionsInert": true,
+    "primary": "https://www.scasadvisory.com/contact _blank",
+    "secondary": "#expertise",
+    "btnSize": "260x52,213x52",
+    "copyFits": false,
+    "copyClearCredit": true,
+    "noWrap": true,
+    "btnsOneRow": true,
+    "titlePx": 63,
+    "canvases": 6
+   },
+   "entering": {
+    "ready": true,
+    "canvas": true,
+    "t": 0.302,
+    "light": 0.483,
+    "settle": 0,
+    "headlineShown": false,
+    "ledeOpacity": 0,
+    "btnOpacity": [
+     0,
+     0
+    ],
+    "actionsInert": true,
+    "primary": "https://www.scasadvisory.com/contact _blank",
+    "secondary": "#expertise",
+    "btnSize": "260x52,213x52",
+    "copyFits": true,
+    "copyClearCredit": true,
+    "noWrap": true,
+    "btnsOneRow": true,
+    "titlePx": 63,
+    "canvases": 6
+   },
+   "conversation": {
+    "ready": true,
+    "canvas": true,
+    "t": 0.638,
+    "light": 1,
+    "settle": 0,
+    "headlineShown": true,
+    "ledeOpacity": 0.97,
+    "btnOpacity": [
+     0,
+     0
+    ],
+    "actionsInert": true,
+    "primary": "https://www.scasadvisory.com/contact _blank",
+    "secondary": "#expertise",
+    "btnSize": "260x52,213x52",
+    "copyFits": true,
+    "copyClearCredit": true,
+    "noWrap": true,
+    "btnsOneRow": true,
+    "titlePx": 63,
+    "canvases": 6
+   },
+   "cta": {
+    "ready": true,
+    "canvas": true,
+    "t": 0.906,
+    "light": 1,
+    "settle": 0,
+    "headlineShown": true,
+    "ledeOpacity": 1,
+    "btnOpacity": [
+     1,
+     1
+    ],
+    "actionsInert": false,
+    "primary": "https://www.scasadvisory.com/contact _blank",
+    "secondary": "#expertise",
+    "btnSize": "260x52,213x52",
+    "copyFits": true,
+    "copyClearCredit": true,
+    "noWrap": true,
+    "btnsOneRow": true,
+    "titlePx": 63,
+    "canvases": 6
+   },
+   "final": {
+    "ready": true,
+    "canvas": true,
+    "t": 1,
+    "light": 1,
+    "settle": 1,
+    "headlineShown": true,
+    "ledeOpacity": 1,
+    "btnOpacity": [
+     1,
+     1
+    ],
+    "actionsInert": false,
+    "primary": "https://www.scasadvisory.com/contact _blank",
+    "secondary": "#expertise",
+    "btnSize": "260x52,213x52",
+    "copyFits": true,
+    "copyClearCredit": true,
+    "noWrap": true,
+    "btnsOneRow": true,
+    "titlePx": 63,
+    "canvases": 6
+   }
+  },
+  "reverse": 0.01,
+  "jump": 0,
+  "pointerDiff": 12.79,
+  "hoverBg": "rgb(26, 139, 255)",
+  "anchor": {
+   "y": 5709,
+   "hash": "#expertise",
+   "exTop": 0
+  },
+  "exTop": 5709,
+  "exit": {
+   "atEnd": true,
+   "stageBottom": 892,
+   "vh": 892,
+   "footer": false
+  },
+  "perf": {
+   "avg": 30.6,
+   "p95": 37.7
+  },
+  "gl": {
+   "w": 1728,
+   "h": 892
+  },
+  "errors": []
+ },
+ {
+  "size": "1440x900",
+  "reg": {
+   "hero": 0.06,
+   "s02": 0,
+   "s03": 0.25,
+   "s04": 0,
+   "s05": 0,
+   "s06_insurance": 0.03,
+   "s06_closing": 0.09,
+   "s07_discipline": 0.08,
+   "s07_closing": 0.08
+  },
+  "loadMs": 12,
+  "states": {
+   "transition": {
+    "ready": true,
+    "canvas": true,
+    "t": 0.07,
+    "light": 0.084,
+    "settle": 0,
+    "headlineShown": false,
+    "ledeOpacity": 0,
+    "btnOpacity": [
+     0,
+     0
+    ],
+    "actionsInert": true,
+    "primary": "https://www.scasadvisory.com/contact _blank",
+    "secondary": "#expertise",
+    "btnSize": "246x48,199x48",
+    "copyFits": true,
+    "copyClearCredit": true,
+    "noWrap": true,
+    "btnsOneRow": true,
+    "titlePx": 58,
+    "canvases": 6
+   },
+   "entering": {
+    "ready": true,
+    "canvas": true,
+    "t": 0.302,
+    "light": 0.483,
+    "settle": 0,
+    "headlineShown": false,
+    "ledeOpacity": 0,
+    "btnOpacity": [
+     0,
+     0
+    ],
+    "actionsInert": true,
+    "primary": "https://www.scasadvisory.com/contact _blank",
+    "secondary": "#expertise",
+    "btnSize": "246x48,199x48",
+    "copyFits": true,
+    "copyClearCredit": true,
+    "noWrap": true,
+    "btnsOneRow": true,
+    "titlePx": 58,
+    "canvases": 6
+   },
+   "conversation": {
+    "ready": true,
+    "canvas": true,
+    "t": 0.638,
+    "light": 1,
+    "settle": 0,
+    "headlineShown": true,
+    "ledeOpacity": 0.97,
+    "btnOpacity": [
+     0,
+     0
+    ],
+    "actionsInert": true,
+    "primary": "https://www.scasadvisory.com/contact _blank",
+    "secondary": "#expertise",
+    "btnSize": "246x48,199x48",
+    "copyFits": true,
+    "copyClearCredit": true,
+    "noWrap": true,
+    "btnsOneRow": true,
+    "titlePx": 58,
+    "canvases": 6
+   },
+   "cta": {
+    "ready": true,
+    "canvas": true,
+    "t": 0.906,
+    "light": 1,
+    "settle": 0,
+    "headlineShown": true,
+    "ledeOpacity": 1,
+    "btnOpacity": [
+     1,
+     1
+    ],
+    "actionsInert": false,
+    "primary": "https://www.scasadvisory.com/contact _blank",
+    "secondary": "#expertise",
+    "btnSize": "246x48,199x48",
+    "copyFits": true,
+    "copyClearCredit": true,
+    "noWrap": true,
+    "btnsOneRow": true,
+    "titlePx": 58,
+    "canvases": 6
+   },
+   "final": {
+    "ready": true,
+    "canvas": true,
+    "t": 1,
+    "light": 1,
+    "settle": 1,
+    "headlineShown": true,
+    "ledeOpacity": 1,
+    "btnOpacity": [
+     1,
+     1
+    ],
+    "actionsInert": false,
+    "primary": "https://www.scasadvisory.com/contact _blank",
+    "secondary": "#expertise",
+    "btnSize": "246x48,199x48",
+    "copyFits": true,
+    "copyClearCredit": true,
+    "noWrap": true,
+    "btnsOneRow": true,
+    "titlePx": 58,
+    "canvases": 6
+   }
+  },
+  "reverse": 0.01,
+  "jump": 0,
+  "pointerDiff": 14.03,
+  "hoverBg": "rgb(26, 139, 255)",
+  "anchor": {
+   "y": 5760,
+   "hash": "#expertise",
+   "exTop": 0
+  },
+  "exTop": 5760,
+  "exit": {
+   "atEnd": true,
+   "stageBottom": 900,
+   "vh": 900,
+   "footer": false
+  },
+  "perf": {
+   "avg": 26.2,
+   "p95": 31.9
+  },
+  "gl": {
+   "w": 1440,
+   "h": 900
+  },
+  "errors": []
+ },
+ {
+  "size": "1366x768",
+  "reg": {
+   "hero": 0.08,
+   "s02": 0,
+   "s03": 0.12,
+   "s04": 0,
+   "s05": 0,
+   "s06_insurance": 0,
+   "s06_closing": 0,
+   "s07_discipline": 0,
+   "s07_closing": 0
+  },
+  "loadMs": 22,
+  "states": {
+   "transition": {
+    "ready": true,
+    "canvas": true,
+    "t": 0.07,
+    "light": 0.084,
+    "settle": 0,
+    "headlineShown": false,
+    "ledeOpacity": 0,
+    "btnOpacity": [
+     0,
+     0
+    ],
+    "actionsInert": true,
+    "primary": "https://www.scasadvisory.com/contact _blank",
+    "secondary": "#expertise",
+    "btnSize": "243x48,196x48",
+    "copyFits": false,
+    "copyClearCredit": true,
+    "noWrap": true,
+    "btnsOneRow": true,
+    "titlePx": 55,
+    "canvases": 6
+   },
+   "entering": {
+    "ready": true,
+    "canvas": true,
+    "t": 0.302,
+    "light": 0.484,
+    "settle": 0,
+    "headlineShown": false,
+    "ledeOpacity": 0,
+    "btnOpacity": [
+     0,
+     0
+    ],
+    "actionsInert": true,
+    "primary": "https://www.scasadvisory.com/contact _blank",
+    "secondary": "#expertise",
+    "btnSize": "243x48,196x48",
+    "copyFits": true,
+    "copyClearCredit": true,
+    "noWrap": true,
+    "btnsOneRow": true,
+    "titlePx": 55,
+    "canvases": 6
+   },
+   "conversation": {
+    "ready": true,
+    "canvas": true,
+    "t": 0.638,
+    "light": 1,
+    "settle": 0,
+    "headlineShown": true,
+    "ledeOpacity": 0.97,
+    "btnOpacity": [
+     0,
+     0
+    ],
+    "actionsInert": true,
+    "primary": "https://www.scasadvisory.com/contact _blank",
+    "secondary": "#expertise",
+    "btnSize": "243x48,196x48",
+    "copyFits": true,
+    "copyClearCredit": true,
+    "noWrap": true,
+    "btnsOneRow": true,
+    "titlePx": 55,
+    "canvases": 6
+   },
+   "cta": {
+    "ready": true,
+    "canvas": true,
+    "t": 0.906,
+    "light": 1,
+    "settle": 0,
+    "headlineShown": true,
+    "ledeOpacity": 1,
+    "btnOpacity": [
+     1,
+     1
+    ],
+    "actionsInert": false,
+    "primary": "https://www.scasadvisory.com/contact _blank",
+    "secondary": "#expertise",
+    "btnSize": "243x48,196x48",
+    "copyFits": true,
+    "copyClearCredit": true,
+    "noWrap": true,
+    "btnsOneRow": true,
+    "titlePx": 55,
+    "canvases": 6
+   },
+   "final": {
+    "ready": true,
+    "canvas": true,
+    "t": 1,
+    "light": 1,
+    "settle": 1,
+    "headlineShown": true,
+    "ledeOpacity": 1,
+    "btnOpacity": [
+     1,
+     1
+    ],
+    "actionsInert": false,
+    "primary": "https://www.scasadvisory.com/contact _blank",
+    "secondary": "#expertise",
+    "btnSize": "243x48,196x48",
+    "copyFits": true,
+    "copyClearCredit": true,
+    "noWrap": true,
+    "btnsOneRow": true,
+    "titlePx": 55,
+    "canvases": 6
+   }
+  },
+  "reverse": 0.01,
+  "jump": 0,
+  "pointerDiff": 12.9,
+  "hoverBg": "rgb(26, 139, 255)",
+  "anchor": {
+   "y": 4915,
+   "hash": "#expertise",
+   "exTop": 0
+  },
+  "exTop": 4915,
+  "exit": {
+   "atEnd": true,
+   "stageBottom": 768,
+   "vh": 768,
+   "footer": false
+  },
+  "perf": {
+   "avg": 21.6,
+   "p95": 28.1
+  },
+  "gl": {
+   "w": 1366,
+   "h": 768
+  },
+  "errors": []
+ }
+]

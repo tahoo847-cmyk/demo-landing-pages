@@ -1,0 +1,212 @@
+[
+ {
+  "size": "1440x900",
+  "heroRest": {
+   "meanDiff": 0.08,
+   "changedPct": 0.06
+  },
+  "heroEnd": {
+   "meanDiff": 28.92,
+   "changedPct": 35.8
+  },
+  "reverse": {
+   "meanDiff": 0,
+   "changedPct": 0
+  },
+  "backTop": {
+   "meanDiff": 0.09,
+   "changedPct": 0.22
+  },
+  "perf": {
+   "avg": 21,
+   "p95": 29.7
+  },
+  "states": {
+   "s1": {
+    "titleOneLine": true,
+    "titlePx": 48,
+    "ledeBottom": 307,
+    "cards": [
+     {
+      "left": 504,
+      "right": 936,
+      "top": 342,
+      "bottom": 731,
+      "opacity": 1,
+      "dim": 0,
+      "drawerOpen": 1,
+      "nameFits": true
+     },
+     {
+      "left": 569,
+      "right": 871,
+      "top": 342,
+      "bottom": 614,
+      "opacity": 0,
+      "dim": 0,
+      "drawerOpen": 0,
+      "nameFits": true
+     },
+     {
+      "left": 569,
+      "right": 871,
+      "top": 342,
+      "bottom": 614,
+      "opacity": 0,
+      "dim": 0,
+      "drawerOpen": 0,
+      "nameFits": true
+     }
+    ],
+    "inView": true,
+    "headClear": true,
+    "canvases": 3,
+    "focusTick": 0,
+    "p": [
+     0.57,
+     0,
+     0
+    ]
+   },
+   "s2": {
+    "titleOneLine": true,
+    "titlePx": 48,
+    "ledeBottom": 307,
+    "cards": [
+     {
+      "left": 163,
+      "right": 500,
+      "top": 342,
+      "bottom": 645,
+      "opacity": 1,
+      "dim": 0.5,
+      "drawerOpen": 0,
+      "nameFits": true
+     },
+     {
+      "left": 504,
+      "right": 936,
+      "top": 342,
+      "bottom": 731,
+      "opacity": 1,
+      "dim": 0,
+      "drawerOpen": 1,
+      "nameFits": true
+     },
+     {
+      "left": 569,
+      "right": 871,
+      "top": 342,
+      "bottom": 614,
+      "opacity": 0,
+      "dim": 0,
+      "drawerOpen": 0,
+      "nameFits": true
+     }
+    ],
+    "inView": true,
+    "headClear": true,
+    "canvases": 3,
+    "focusTick": 1,
+    "p": [
+     1,
+     0.54,
+     0
+    ]
+   },
+   "s3": {
+    "titleOneLine": true,
+    "titlePx": 48,
+    "ledeBottom": 307,
+    "cards": [
+     {
+      "left": 163,
+      "right": 500,
+      "top": 342,
+      "bottom": 645,
+      "opacity": 1,
+      "dim": 0.5,
+      "drawerOpen": 0,
+      "nameFits": true
+     },
+     {
+      "left": 552,
+      "right": 888,
+      "top": 342,
+      "bottom": 645,
+      "opacity": 1,
+      "dim": 0.5,
+      "drawerOpen": 0,
+      "nameFits": true
+     },
+     {
+      "left": 893,
+      "right": 1325,
+      "top": 342,
+      "bottom": 731,
+      "opacity": 1,
+      "dim": 0,
+      "drawerOpen": 1,
+      "nameFits": true
+     }
+    ],
+    "inView": true,
+    "headClear": true,
+    "canvases": 3,
+    "focusTick": 2,
+    "p": [
+     1,
+     1,
+     0.6
+    ]
+   },
+   "exit": {
+    "titleOneLine": true,
+    "titlePx": 48,
+    "ledeBottom": 307,
+    "cards": [
+     {
+      "left": 125,
+      "right": 497,
+      "top": 342,
+      "bottom": 676,
+      "opacity": 1,
+      "dim": 0,
+      "drawerOpen": 1,
+      "nameFits": true
+     },
+     {
+      "left": 534,
+      "right": 906,
+      "top": 342,
+      "bottom": 676,
+      "opacity": 1,
+      "dim": 0,
+      "drawerOpen": 1,
+      "nameFits": true
+     },
+     {
+      "left": 943,
+      "right": 1315,
+      "top": 342,
+      "bottom": 676,
+      "opacity": 1,
+      "dim": 0,
+      "drawerOpen": 1,
+      "nameFits": true
+     }
+    ],
+    "inView": true,
+    "headClear": true,
+    "canvases": 3,
+    "focusTick": 2,
+    "p": [
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  "errors": []
+ }
+]

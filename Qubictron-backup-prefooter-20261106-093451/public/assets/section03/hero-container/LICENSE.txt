@@ -1,0 +1,13 @@
+﻿40ft ISO General Container [Free Asset Pack] (40ft-iso-container-pack.glb)
+Source: https://sketchfab.com/3d-models/40ft-iso-general-container-free-asset-pack-92bf3d3d7ebc45ada55d46637b9b7586
+Creator: Lex713 (@LunarEclips3)
+License: Creative Commons Attribution (CC BY 4.0) - commercial use allowed, attribution REQUIRED.
+Required credit (shown on the site): "40ft ISO General Container [Free Asset Pack]" by Lex713 is licensed under Creative Commons Attribution.
+Downloaded: 2026-11-06 via Sketchfab "Download 3D Model" -> GLB (converted format, 1k textures).
+
+Files:
+- 40ft-iso-container-pack.glb : the original download (15 colour variants), kept unmodified. Not loaded by the site.
+- hero-container-40ft.glb      : optimized extract used by Section 03 - the plain blue variant (Container012_12) only,
+                                 re-centred on its floor, original PBR maps kept (colour/roughness re-encoded as JPEG).
+                                 The blue variant was chosen because most other variants carry real shipping-company
+                                 logos or fictional game brands, which must not appear on the site.

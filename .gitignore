@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.next/
+.vercel/
+.env
+.env.*
+*.zip
+.claude/
+**/.git-original/
+*.tsbuildinfo

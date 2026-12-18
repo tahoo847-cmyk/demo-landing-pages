@@ -1,0 +1,1317 @@
+[
+  {
+    "size": "1920x1080",
+    "heroRestDiff": {
+      "meanDiff": 0.12,
+      "changedPct": 0.16
+    },
+    "heroEndDiff": {
+      "meanDiff": 0.24,
+      "changedPct": 0.06
+    },
+    "backToTop": {
+      "meanDiff": 0.1,
+      "changedPct": 0.14
+    },
+    "reverseDiff": {
+      "meanDiff": 0,
+      "changedPct": 0
+    },
+    "maxChapters": 1,
+    "introOverlap": 0,
+    "perf": {
+      "avgFrameMs": 16.6,
+      "p95FrameMs": 17.1
+    },
+    "states": {
+      "intro": {
+        "canvasesInSection": 0,
+        "imagesLoaded": true,
+        "titleVisible": 1,
+        "ledeOpacity": 1,
+        "chapterVisible": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "chaptersShown": 0,
+        "windowClip": "inset(0% 0% 0% 93%)",
+        "plateClips": [
+          "none",
+          "inset(100% 0% 0%)",
+          "inset(100% 0% 0%)",
+          "inset(100% 0% 0%)"
+        ],
+        "active": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "fills": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "caption": "Plate 01 / 04",
+        "treatments": {
+          "stripsOffset": [
+            -180,
+            -180,
+            -180,
+            -180,
+            -180
+          ],
+          "winA": "inset(50% 72% 50% 28%)",
+          "focus": 0,
+          "nests": [
+            0,
+            0,
+            0
+          ]
+        },
+        "noWrap": true,
+        "window": {
+          "left": 902,
+          "right": 1786,
+          "top": 134,
+          "bottom": 960
+        },
+        "textClearOfWindow": true,
+        "textRight": 826,
+        "captionInView": true,
+        "indexInView": true
+      },
+      "ch1": {
+        "canvasesInSection": 0,
+        "imagesLoaded": true,
+        "titleVisible": 0,
+        "ledeOpacity": 0,
+        "chapterVisible": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "chaptersShown": 1,
+        "windowClip": "inset(0%)",
+        "plateClips": [
+          "none",
+          "inset(100% 0% 0%)",
+          "inset(100% 0% 0%)",
+          "inset(100% 0% 0%)"
+        ],
+        "active": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "fills": [
+          0.57,
+          0,
+          0,
+          0
+        ],
+        "caption": "Plate 01 / 04",
+        "treatments": {
+          "stripsOffset": [
+            -141,
+            -46,
+            -107,
+            -22,
+            -122
+          ],
+          "winA": "inset(50% 72% 50% 28%)",
+          "focus": 0,
+          "nests": [
+            0,
+            0,
+            0
+          ]
+        },
+        "noWrap": true,
+        "window": {
+          "left": 902,
+          "right": 1786,
+          "top": 134,
+          "bottom": 960
+        },
+        "textClearOfWindow": true,
+        "textRight": 826,
+        "captionInView": true,
+        "indexInView": true
+      },
+      "ch2": {
+        "canvasesInSection": 0,
+        "imagesLoaded": true,
+        "titleVisible": 0,
+        "ledeOpacity": 0,
+        "chapterVisible": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "chaptersShown": 1,
+        "windowClip": "inset(0%)",
+        "plateClips": [
+          "none",
+          "inset(0%)",
+          "inset(100% 0% 0%)",
+          "inset(100% 0% 0%)"
+        ],
+        "active": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "fills": [
+          1,
+          0.57,
+          0,
+          0
+        ],
+        "caption": "Plate 02 / 04",
+        "treatments": {
+          "stripsOffset": [
+            -172,
+            -68,
+            -135,
+            -37,
+            -156
+          ],
+          "winA": "inset(9% 50% 40% 7%)",
+          "focus": 0,
+          "nests": [
+            0,
+            0,
+            0
+          ]
+        },
+        "noWrap": true,
+        "window": {
+          "left": 902,
+          "right": 1786,
+          "top": 134,
+          "bottom": 960
+        },
+        "textClearOfWindow": true,
+        "textRight": 826,
+        "captionInView": true,
+        "indexInView": true
+      },
+      "ch3": {
+        "canvasesInSection": 0,
+        "imagesLoaded": true,
+        "titleVisible": 0,
+        "ledeOpacity": 0,
+        "chapterVisible": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "chaptersShown": 1,
+        "windowClip": "inset(0%)",
+        "plateClips": [
+          "none",
+          "inset(0%)",
+          "inset(0%)",
+          "inset(100% 0% 0%)"
+        ],
+        "active": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "fills": [
+          1,
+          1,
+          0.57,
+          0
+        ],
+        "caption": "Plate 03 / 04",
+        "treatments": {
+          "stripsOffset": [
+            -160,
+            -56,
+            -124,
+            -25,
+            -145
+          ],
+          "winA": "inset(9% 50% 40% 7%)",
+          "focus": 1,
+          "nests": [
+            0,
+            0,
+            0
+          ]
+        },
+        "noWrap": true,
+        "window": {
+          "left": 902,
+          "right": 1786,
+          "top": 134,
+          "bottom": 960
+        },
+        "textClearOfWindow": true,
+        "textRight": 826,
+        "captionInView": true,
+        "indexInView": true
+      },
+      "ch4": {
+        "canvasesInSection": 0,
+        "imagesLoaded": true,
+        "titleVisible": 0,
+        "ledeOpacity": 0,
+        "chapterVisible": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "chaptersShown": 1,
+        "windowClip": "inset(0%)",
+        "plateClips": [
+          "none",
+          "inset(0%)",
+          "inset(0%)",
+          "inset(0%)"
+        ],
+        "active": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "fills": [
+          1,
+          1,
+          1,
+          0.62
+        ],
+        "caption": "Plate 04 / 04",
+        "treatments": {
+          "stripsOffset": [
+            -148,
+            -44,
+            -111,
+            -13,
+            -132
+          ],
+          "winA": "inset(9% 50% 40% 7%)",
+          "focus": 1,
+          "nests": [
+            1,
+            1,
+            1
+          ]
+        },
+        "noWrap": true,
+        "window": {
+          "left": 902,
+          "right": 1786,
+          "top": 134,
+          "bottom": 960
+        },
+        "textClearOfWindow": true,
+        "textRight": 826,
+        "captionInView": true,
+        "indexInView": true
+      }
+    },
+    "errors": []
+  },
+  {
+    "size": "1728x892",
+    "heroRestDiff": {
+      "meanDiff": 0.06,
+      "changedPct": 0.07
+    },
+    "heroEndDiff": null,
+    "backToTop": {
+      "meanDiff": 0.02,
+      "changedPct": 0
+    },
+    "reverseDiff": {
+      "meanDiff": 0,
+      "changedPct": 0
+    },
+    "maxChapters": 1,
+    "introOverlap": 0,
+    "perf": {
+      "avgFrameMs": 16.7,
+      "p95FrameMs": 17.5
+    },
+    "states": {
+      "intro": {
+        "canvasesInSection": 0,
+        "imagesLoaded": true,
+        "titleVisible": 1,
+        "ledeOpacity": 1,
+        "chapterVisible": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "chaptersShown": 0,
+        "windowClip": "inset(0% 0% 0% 93%)",
+        "plateClips": [
+          "none",
+          "inset(100% 0% 0%)",
+          "inset(100% 0% 0%)",
+          "inset(100% 0% 0%)"
+        ],
+        "active": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "fills": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "caption": "Plate 01 / 04",
+        "treatments": {
+          "stripsOffset": [
+            -148,
+            -148,
+            -148,
+            -148,
+            -148
+          ],
+          "winA": "inset(50% 72% 50% 28%)",
+          "focus": 0,
+          "nests": [
+            0,
+            0,
+            0
+          ]
+        },
+        "noWrap": true,
+        "window": {
+          "left": 888,
+          "right": 1617,
+          "top": 111,
+          "bottom": 793
+        },
+        "textClearOfWindow": true,
+        "textRight": 682,
+        "captionInView": true,
+        "indexInView": true
+      },
+      "ch1": {
+        "canvasesInSection": 0,
+        "imagesLoaded": true,
+        "titleVisible": 0,
+        "ledeOpacity": 0,
+        "chapterVisible": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "chaptersShown": 1,
+        "windowClip": "inset(0%)",
+        "plateClips": [
+          "none",
+          "inset(100% 0% 0%)",
+          "inset(100% 0% 0%)",
+          "inset(100% 0% 0%)"
+        ],
+        "active": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "fills": [
+          0.57,
+          0,
+          0,
+          0
+        ],
+        "caption": "Plate 01 / 04",
+        "treatments": {
+          "stripsOffset": [
+            -117,
+            -38,
+            -88,
+            -18,
+            -101
+          ],
+          "winA": "inset(50% 72% 50% 28%)",
+          "focus": 0,
+          "nests": [
+            0,
+            0,
+            0
+          ]
+        },
+        "noWrap": true,
+        "window": {
+          "left": 888,
+          "right": 1617,
+          "top": 111,
+          "bottom": 793
+        },
+        "textClearOfWindow": true,
+        "textRight": 682,
+        "captionInView": true,
+        "indexInView": true
+      },
+      "ch2": {
+        "canvasesInSection": 0,
+        "imagesLoaded": true,
+        "titleVisible": 0,
+        "ledeOpacity": 0,
+        "chapterVisible": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "chaptersShown": 1,
+        "windowClip": "inset(0%)",
+        "plateClips": [
+          "none",
+          "inset(0%)",
+          "inset(100% 0% 0%)",
+          "inset(100% 0% 0%)"
+        ],
+        "active": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "fills": [
+          1,
+          0.57,
+          0,
+          0
+        ],
+        "caption": "Plate 02 / 04",
+        "treatments": {
+          "stripsOffset": [
+            -142,
+            -56,
+            -112,
+            -30,
+            -129
+          ],
+          "winA": "inset(9% 50% 40% 7%)",
+          "focus": 0,
+          "nests": [
+            0,
+            0,
+            0
+          ]
+        },
+        "noWrap": true,
+        "window": {
+          "left": 888,
+          "right": 1617,
+          "top": 111,
+          "bottom": 793
+        },
+        "textClearOfWindow": true,
+        "textRight": 682,
+        "captionInView": true,
+        "indexInView": true
+      },
+      "ch3": {
+        "canvasesInSection": 0,
+        "imagesLoaded": true,
+        "titleVisible": 0,
+        "ledeOpacity": 0,
+        "chapterVisible": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "chaptersShown": 1,
+        "windowClip": "inset(0%)",
+        "plateClips": [
+          "none",
+          "inset(0%)",
+          "inset(0%)",
+          "inset(100% 0% 0%)"
+        ],
+        "active": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "fills": [
+          1,
+          1,
+          0.57,
+          0
+        ],
+        "caption": "Plate 03 / 04",
+        "treatments": {
+          "stripsOffset": [
+            -132,
+            -46,
+            -102,
+            -21,
+            -119
+          ],
+          "winA": "inset(9% 50% 40% 7%)",
+          "focus": 1,
+          "nests": [
+            0,
+            0,
+            0
+          ]
+        },
+        "noWrap": true,
+        "window": {
+          "left": 888,
+          "right": 1617,
+          "top": 111,
+          "bottom": 793
+        },
+        "textClearOfWindow": true,
+        "textRight": 682,
+        "captionInView": true,
+        "indexInView": true
+      },
+      "ch4": {
+        "canvasesInSection": 0,
+        "imagesLoaded": true,
+        "titleVisible": 0,
+        "ledeOpacity": 0,
+        "chapterVisible": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "chaptersShown": 1,
+        "windowClip": "inset(0%)",
+        "plateClips": [
+          "none",
+          "inset(0%)",
+          "inset(0%)",
+          "inset(0%)"
+        ],
+        "active": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "fills": [
+          1,
+          1,
+          1,
+          0.62
+        ],
+        "caption": "Plate 04 / 04",
+        "treatments": {
+          "stripsOffset": [
+            -122,
+            -36,
+            -92,
+            -11,
+            -109
+          ],
+          "winA": "inset(9% 50% 40% 7%)",
+          "focus": 1,
+          "nests": [
+            1,
+            1,
+            1
+          ]
+        },
+        "noWrap": true,
+        "window": {
+          "left": 888,
+          "right": 1617,
+          "top": 111,
+          "bottom": 793
+        },
+        "textClearOfWindow": true,
+        "textRight": 682,
+        "captionInView": true,
+        "indexInView": true
+      }
+    },
+    "errors": []
+  },
+  {
+    "size": "1440x900",
+    "heroRestDiff": {
+      "meanDiff": 0.13,
+      "changedPct": 0.24
+    },
+    "heroEndDiff": {
+      "meanDiff": 0.33,
+      "changedPct": 0.12
+    },
+    "backToTop": {
+      "meanDiff": 0.2,
+      "changedPct": 0.3
+    },
+    "reverseDiff": {
+      "meanDiff": 0,
+      "changedPct": 0
+    },
+    "maxChapters": 1,
+    "introOverlap": 0,
+    "perf": {
+      "avgFrameMs": 17.2,
+      "p95FrameMs": 17.1
+    },
+    "states": {
+      "intro": {
+        "canvasesInSection": 0,
+        "imagesLoaded": true,
+        "titleVisible": 1,
+        "ledeOpacity": 1,
+        "chapterVisible": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "chaptersShown": 0,
+        "windowClip": "inset(0% 0% 0% 93%)",
+        "plateClips": [
+          "none",
+          "inset(100% 0% 0%)",
+          "inset(100% 0% 0%)",
+          "inset(100% 0% 0%)"
+        ],
+        "active": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "fills": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "caption": "Plate 01 / 04",
+        "treatments": {
+          "stripsOffset": [
+            -135,
+            -135,
+            -135,
+            -135,
+            -135
+          ],
+          "winA": "inset(50% 72% 50% 28%)",
+          "focus": 0,
+          "nests": [
+            0,
+            0,
+            0
+          ]
+        },
+        "noWrap": true,
+        "window": {
+          "left": 677,
+          "right": 1339,
+          "top": 146,
+          "bottom": 765
+        },
+        "textClearOfWindow": true,
+        "textRight": 619,
+        "captionInView": true,
+        "indexInView": true
+      },
+      "ch1": {
+        "canvasesInSection": 0,
+        "imagesLoaded": true,
+        "titleVisible": 0,
+        "ledeOpacity": 0,
+        "chapterVisible": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "chaptersShown": 1,
+        "windowClip": "inset(0%)",
+        "plateClips": [
+          "none",
+          "inset(100% 0% 0%)",
+          "inset(100% 0% 0%)",
+          "inset(100% 0% 0%)"
+        ],
+        "active": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "fills": [
+          0.57,
+          0,
+          0,
+          0
+        ],
+        "caption": "Plate 01 / 04",
+        "treatments": {
+          "stripsOffset": [
+            -106,
+            -35,
+            -80,
+            -16,
+            -92
+          ],
+          "winA": "inset(50% 72% 50% 28%)",
+          "focus": 0,
+          "nests": [
+            0,
+            0,
+            0
+          ]
+        },
+        "noWrap": true,
+        "window": {
+          "left": 677,
+          "right": 1339,
+          "top": 146,
+          "bottom": 765
+        },
+        "textClearOfWindow": true,
+        "textRight": 619,
+        "captionInView": true,
+        "indexInView": true
+      },
+      "ch2": {
+        "canvasesInSection": 0,
+        "imagesLoaded": true,
+        "titleVisible": 0,
+        "ledeOpacity": 0,
+        "chapterVisible": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "chaptersShown": 1,
+        "windowClip": "inset(0%)",
+        "plateClips": [
+          "none",
+          "inset(0%)",
+          "inset(100% 0% 0%)",
+          "inset(100% 0% 0%)"
+        ],
+        "active": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "fills": [
+          1,
+          0.57,
+          0,
+          0
+        ],
+        "caption": "Plate 02 / 04",
+        "treatments": {
+          "stripsOffset": [
+            -129,
+            -51,
+            -102,
+            -28,
+            -117
+          ],
+          "winA": "inset(9% 50% 40% 7%)",
+          "focus": 0,
+          "nests": [
+            0,
+            0,
+            0
+          ]
+        },
+        "noWrap": true,
+        "window": {
+          "left": 677,
+          "right": 1339,
+          "top": 146,
+          "bottom": 765
+        },
+        "textClearOfWindow": true,
+        "textRight": 619,
+        "captionInView": true,
+        "indexInView": true
+      },
+      "ch3": {
+        "canvasesInSection": 0,
+        "imagesLoaded": true,
+        "titleVisible": 0,
+        "ledeOpacity": 0,
+        "chapterVisible": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "chaptersShown": 1,
+        "windowClip": "inset(0%)",
+        "plateClips": [
+          "none",
+          "inset(0%)",
+          "inset(0%)",
+          "inset(100% 0% 0%)"
+        ],
+        "active": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "fills": [
+          1,
+          1,
+          0.57,
+          0
+        ],
+        "caption": "Plate 03 / 04",
+        "treatments": {
+          "stripsOffset": [
+            -120,
+            -42,
+            -93,
+            -19,
+            -108
+          ],
+          "winA": "inset(9% 50% 40% 7%)",
+          "focus": 1,
+          "nests": [
+            0,
+            0,
+            0
+          ]
+        },
+        "noWrap": true,
+        "window": {
+          "left": 677,
+          "right": 1339,
+          "top": 146,
+          "bottom": 765
+        },
+        "textClearOfWindow": true,
+        "textRight": 619,
+        "captionInView": true,
+        "indexInView": true
+      },
+      "ch4": {
+        "canvasesInSection": 0,
+        "imagesLoaded": true,
+        "titleVisible": 0,
+        "ledeOpacity": 0,
+        "chapterVisible": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "chaptersShown": 1,
+        "windowClip": "inset(0%)",
+        "plateClips": [
+          "none",
+          "inset(0%)",
+          "inset(0%)",
+          "inset(0%)"
+        ],
+        "active": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "fills": [
+          1,
+          1,
+          1,
+          0.62
+        ],
+        "caption": "Plate 04 / 04",
+        "treatments": {
+          "stripsOffset": [
+            -111,
+            -33,
+            -84,
+            -10,
+            -99
+          ],
+          "winA": "inset(9% 50% 40% 7%)",
+          "focus": 1,
+          "nests": [
+            1,
+            1,
+            1
+          ]
+        },
+        "noWrap": true,
+        "window": {
+          "left": 677,
+          "right": 1339,
+          "top": 146,
+          "bottom": 765
+        },
+        "textClearOfWindow": true,
+        "textRight": 619,
+        "captionInView": true,
+        "indexInView": true
+      }
+    },
+    "errors": []
+  },
+  {
+    "size": "1366x768",
+    "heroRestDiff": {
+      "meanDiff": 0.41,
+      "changedPct": 0.47
+    },
+    "heroEndDiff": {
+      "meanDiff": 1.15,
+      "changedPct": 0.21
+    },
+    "backToTop": {
+      "meanDiff": 0.08,
+      "changedPct": 0.06
+    },
+    "reverseDiff": {
+      "meanDiff": 0,
+      "changedPct": 0
+    },
+    "maxChapters": 1,
+    "introOverlap": 0,
+    "perf": {
+      "avgFrameMs": 16.6,
+      "p95FrameMs": 17.1
+    },
+    "states": {
+      "intro": {
+        "canvasesInSection": 0,
+        "imagesLoaded": true,
+        "titleVisible": 1,
+        "ledeOpacity": 1,
+        "chapterVisible": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "chaptersShown": 0,
+        "windowClip": "inset(0% 0% 0% 93%)",
+        "plateClips": [
+          "none",
+          "inset(100% 0% 0%)",
+          "inset(100% 0% 0%)",
+          "inset(100% 0% 0%)"
+        ],
+        "active": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "fills": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "caption": "Plate 01 / 04",
+        "treatments": {
+          "stripsOffset": [
+            -128,
+            -128,
+            -128,
+            -128,
+            -128
+          ],
+          "winA": "inset(50% 72% 50% 28%)",
+          "focus": 0,
+          "nests": [
+            0,
+            0,
+            0
+          ]
+        },
+        "noWrap": true,
+        "window": {
+          "left": 642,
+          "right": 1270,
+          "top": 96,
+          "bottom": 683
+        },
+        "textClearOfWindow": true,
+        "textRight": 587,
+        "captionInView": true,
+        "indexInView": true
+      },
+      "ch1": {
+        "canvasesInSection": 0,
+        "imagesLoaded": true,
+        "titleVisible": 0,
+        "ledeOpacity": 0,
+        "chapterVisible": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "chaptersShown": 1,
+        "windowClip": "inset(0%)",
+        "plateClips": [
+          "none",
+          "inset(100% 0% 0%)",
+          "inset(100% 0% 0%)",
+          "inset(100% 0% 0%)"
+        ],
+        "active": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "fills": [
+          0.57,
+          0,
+          0,
+          0
+        ],
+        "caption": "Plate 01 / 04",
+        "treatments": {
+          "stripsOffset": [
+            -100,
+            -33,
+            -76,
+            -16,
+            -87
+          ],
+          "winA": "inset(50% 72% 50% 28%)",
+          "focus": 0,
+          "nests": [
+            0,
+            0,
+            0
+          ]
+        },
+        "noWrap": true,
+        "window": {
+          "left": 642,
+          "right": 1270,
+          "top": 96,
+          "bottom": 683
+        },
+        "textClearOfWindow": true,
+        "textRight": 587,
+        "captionInView": true,
+        "indexInView": true
+      },
+      "ch2": {
+        "canvasesInSection": 0,
+        "imagesLoaded": true,
+        "titleVisible": 0,
+        "ledeOpacity": 0,
+        "chapterVisible": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "chaptersShown": 1,
+        "windowClip": "inset(0%)",
+        "plateClips": [
+          "none",
+          "inset(0%)",
+          "inset(100% 0% 0%)",
+          "inset(100% 0% 0%)"
+        ],
+        "active": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "fills": [
+          1,
+          0.57,
+          0,
+          0
+        ],
+        "caption": "Plate 02 / 04",
+        "treatments": {
+          "stripsOffset": [
+            -122,
+            -48,
+            -96,
+            -26,
+            -111
+          ],
+          "winA": "inset(9% 50% 40% 7%)",
+          "focus": 0,
+          "nests": [
+            0,
+            0,
+            0
+          ]
+        },
+        "noWrap": true,
+        "window": {
+          "left": 642,
+          "right": 1270,
+          "top": 96,
+          "bottom": 683
+        },
+        "textClearOfWindow": true,
+        "textRight": 587,
+        "captionInView": true,
+        "indexInView": true
+      },
+      "ch3": {
+        "canvasesInSection": 0,
+        "imagesLoaded": true,
+        "titleVisible": 0,
+        "ledeOpacity": 0,
+        "chapterVisible": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "chaptersShown": 1,
+        "windowClip": "inset(0%)",
+        "plateClips": [
+          "none",
+          "inset(0%)",
+          "inset(0%)",
+          "inset(100% 0% 0%)"
+        ],
+        "active": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "fills": [
+          1,
+          1,
+          0.57,
+          0
+        ],
+        "caption": "Plate 03 / 04",
+        "treatments": {
+          "stripsOffset": [
+            -114,
+            -40,
+            -88,
+            -18,
+            -103
+          ],
+          "winA": "inset(9% 50% 40% 7%)",
+          "focus": 1,
+          "nests": [
+            0,
+            0,
+            0
+          ]
+        },
+        "noWrap": true,
+        "window": {
+          "left": 642,
+          "right": 1270,
+          "top": 96,
+          "bottom": 683
+        },
+        "textClearOfWindow": true,
+        "textRight": 587,
+        "captionInView": true,
+        "indexInView": true
+      },
+      "ch4": {
+        "canvasesInSection": 0,
+        "imagesLoaded": true,
+        "titleVisible": 0,
+        "ledeOpacity": 0,
+        "chapterVisible": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "chaptersShown": 1,
+        "windowClip": "inset(0%)",
+        "plateClips": [
+          "none",
+          "inset(0%)",
+          "inset(0%)",
+          "inset(0%)"
+        ],
+        "active": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "fills": [
+          1,
+          1,
+          1,
+          0.62
+        ],
+        "caption": "Plate 04 / 04",
+        "treatments": {
+          "stripsOffset": [
+            -105,
+            -31,
+            -79,
+            -9,
+            -94
+          ],
+          "winA": "inset(9% 50% 40% 7%)",
+          "focus": 1,
+          "nests": [
+            1,
+            1,
+            1
+          ]
+        },
+        "noWrap": true,
+        "window": {
+          "left": 642,
+          "right": 1270,
+          "top": 96,
+          "bottom": 683
+        },
+        "textClearOfWindow": true,
+        "textRight": 587,
+        "captionInView": true,
+        "indexInView": true
+      }
+    },
+    "errors": []
+  },
+  {
+    "reducedMotion": {
+      "title": 1,
+      "errs": []
+    }
+  }
+]

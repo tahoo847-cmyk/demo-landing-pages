@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SCC website storyboard</title>
+<meta name="claude:search" content="Version three of a storyboard for a luxury sales consultant's website, built on research into the designer's past cinematic sites and two reference brands. It plans one continuous scroll film from harbour to open sea to sky to night, in seven chapters with illustrated keyframes, scroll beats, real program content and build notes. Deep navy, pearl white and signal red, like a film storyboard or creative direction deck.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400;6..96,500&family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#081726;--deep:#050f1a;--panel:#0d2236;--line:#1d3850;--ink:#f2f4f3;--mute:#9db1c0;--foam:#8fc9c4;--red:#e0492f;--d:"Bodoni Moda",Didot,Georgia,serif;--s:"Inter Tight",system-ui,sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 var(--s);overflow-x:clip}
+.band{padding-block:clamp(44px,7vw,104px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:auto}
+h1,h2,h3{font-family:var(--d);font-weight:400;line-height:1.04;margin:0}
+h1{font-size:clamp(42px,7vw,96px)}
+h2{font-size:clamp(32px,4.4vw,52px)}
+h3{font-size:24px}
+p{margin:0 0 1em;max-width:66ch}
+.mute{color:var(--mute)}
+a{color:var(--foam)}
+nav{position:sticky;top:0;z-index:9;background:color-mix(in srgb,var(--deep) 90%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .scroll{display:flex;gap:2px;padding:8px max(5vw,16px);overflow-x:auto}
+nav a{flex:none;color:var(--mute);text-decoration:none;padding:10px 12px;border-radius:8px;font-size:15px;min-height:44px;display:flex;align-items:center;gap:6px}
+nav a b{font-family:var(--d);font-weight:500;color:var(--red)}
+nav a:hover,nav a:focus-visible{color:var(--ink);background:var(--panel);outline:none}
+/* hero */
+.hero{padding:0;position:relative;overflow:hidden;min-height:88vh;display:flex;flex-direction:column;justify-content:flex-end}
+.hero svg{position:absolute;inset:0;width:100%;height:100%}
+.hero .in{position:relative;padding:0 max(5vw,16px) clamp(32px,5vw,64px);max-width:1240px;width:100%;margin:0 auto}
+.hero .tag{display:inline-block;background:var(--red);color:#fff;font-weight:600;font-size:14px;border-radius:999px;padding:5px 14px;margin-bottom:16px}
+.hero p{font-size:19px;color:#d6e2ea;max-width:52ch;margin-top:18px}
+/* journey strip */
+.strip{display:flex;height:64px;border-radius:6px;overflow:hidden;margin-top:28px}
+.strip a{display:flex;flex-direction:column;justify-content:center;padding:0 10px;color:#fff;text-decoration:none;font-size:13px;line-height:1.25;border-right:1px solid rgba(255,255,255,.25)}
+.strip a b{font-family:var(--d);font-size:17px;font-weight:500}
+.strip a:hover,.strip a:focus-visible{filter:brightness(1.25);outline:none}
+/* research */
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px;margin-top:32px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:24px}
+.card h3{margin-bottom:12px}
+.card ul{margin:0;padding-left:18px}
+.card li{margin:6px 0}
+.keep{color:var(--foam)}.drop{color:#f09a8a}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:8px;overflow:hidden;margin-top:24px}
+.facts div{background:var(--deep);padding:18px}
+.facts b{display:block;font-family:var(--d);font-weight:400;font-size:30px;line-height:1.1}
+.facts span{font-size:14px;color:var(--mute)}
+/* system */
+.type1{font-family:var(--d);font-size:clamp(40px,6vw,72px);line-height:1}
+.type2{font-family:var(--s);font-weight:600;font-size:28px}
+.sws{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:12px}
+.sw{border-radius:6px;padding:38px 10px 10px;font-size:13px;border:1px solid var(--line)}
+/* chapters */
+.ch{border-top:1px solid var(--line)}
+.ch:nth-of-type(even){background:var(--deep)}
+.chead{display:flex;gap:20px;align-items:baseline;flex-wrap:wrap}
+.chead .n{font-family:var(--d);font-size:64px;line-height:1;color:var(--red)}
+.chead .k{color:var(--mute);font-size:15px}
+.scene{margin:28px 0 0;border:1px solid var(--line);border-radius:8px;overflow:hidden;background:var(--deep)}
+.scene svg{display:block;width:100%;height:auto}
+.scene figcaption{font-size:14px;color:var(--mute);padding:10px 16px;border-top:1px solid var(--line)}
+.cgrid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);margin-top:28px}
+.beats{list-style:none;margin:0;padding:0}
+.beats li{display:grid;grid-template-columns:92px minmax(0,1fr);gap:14px;padding:13px 0;border-top:1px solid var(--line)}
+.beats li>span{font-size:14px;color:var(--foam);font-weight:600}
+.bar{height:4px;background:var(--line);border-radius:2px;position:relative;margin-top:8px}
+.bar i{position:absolute;top:0;height:100%;background:var(--red);border-radius:2px}
+.side h3{font-size:20px;margin:0 0 8px}
+.side .box{border-left:2px solid var(--foam);padding:2px 0 2px 16px;margin-bottom:22px;font-size:15px;color:var(--mute)}
+.side .box b{color:var(--ink);font-weight:600}
+.chip{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:14px;margin:0 6px 6px 0}
+footer{background:var(--deep);border-top:1px solid var(--line)}
+.ask{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:24px}
+@media(max-width:860px){.cgrid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.strip a{font-size:0;padding:0;align-items:center}.strip a b{font-size:15px}.beats li{grid-template-columns:minmax(0,1fr)}}
+.wake{animation:w 7s ease-in-out infinite alternate}@keyframes w{to{transform:translateX(-30px)}}
+@media(prefers-reduced-motion:reduce){.wake{animation:none}}
+</style>
+</head>
+<body>
+
+<nav aria-label="Storyboard"><div class="scroll">
+<a href="#research">Research</a><a href="#system">System</a>
+<a href="#c1"><b>I</b> Harbour</a><a href="#c2"><b>II</b> Logbook</a><a href="#c3"><b>III</b> Two waters</a><a href="#c4"><b>IV</b> Programs</a><a href="#c5"><b>V</b> The method</a><a href="#c6"><b>VI</b> Lift-off</a><a href="#c7"><b>VII</b> Night watch</a>
+</div></nav>
+
+<header class="hero">
+ <svg viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+  <defs>
+   <linearGradient id="hs" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b2741"/><stop offset=".55" stop-color="#3d6f8e"/><stop offset="1" stop-color="#d8c3b0"/></linearGradient>
+   <linearGradient id="hw" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c5675"/><stop offset="1" stop-color="#06131f"/></linearGradient>
+   <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset=".45" stop-color="#081726" stop-opacity="0"/><stop offset="1" stop-color="#081726"/></linearGradient>
+  </defs>
+  <rect width="1440" height="560" fill="url(#hs)"/>
+  <circle cx="1040" cy="540" r="70" fill="#f4dcc4" opacity=".85"/>
+  <path d="M0 560 L180 520 L330 545 L520 505 L700 548 L860 530 L1000 552 L1440 536 L1440 560Z" fill="#223f55" opacity=".7"/>
+  <rect y="558" width="1440" height="342" fill="url(#hw)"/>
+  <g class="wake" stroke="#7fb2c9" stroke-opacity=".35" fill="none"><path d="M0 600 Q200 592 400 600 T800 600 T1200 600 T1600 600"/><path d="M0 660 Q240 648 480 660 T960 660 T1440 660 T1920 660"/><path d="M0 750 Q260 734 520 750 T1040 750 T1560 750"/></g>
+  <g fill="#e9eef0"><rect x="380" y="430" width="3" height="128"/><rect x="460" y="460" width="2" height="98"/></g>
+  <path d="M300 560 L560 560 L540 588 L322 588Z" fill="#e9eef0"/><path d="M340 560 L372 536 L500 536 L520 560Z" fill="#cfd9de"/>
+  <g transform="translate(860 568)"><path d="M0 0 L170 0 L150 14 L16 14Z" fill="#f2f4f3"/><path d="M40 0 L70 -18 L130 -18 L142 0Z" fill="#d6e0e4"/><line x1="20" y1="14" x2="10" y2="34" stroke="#f2f4f3" stroke-width="3"/><line x1="140" y1="14" x2="150" y2="34" stroke="#f2f4f3" stroke-width="3"/><path d="M-60 36 Q40 30 200 36" stroke="#cfe6ee" stroke-opacity=".6" fill="none"/></g>
+  <g transform="translate(1180 300)" fill="#0d2236" opacity=".75"><ellipse rx="40" ry="7"/><rect x="-62" y="-3" width="124" height="3"/><circle cx="-58" cy="-6" r="8" fill="none" stroke="#0d2236"/><circle cx="58" cy="-6" r="8" fill="none" stroke="#0d2236"/></g>
+  <rect width="1440" height="900" fill="url(#fade)"/>
+ </svg>
+ <div class="in">
+  <span class="tag">Storyboard v3 · built from research</span>
+  <h1>One voyage, from<br>harbour to sky.</h1>
+  <p>This version comes from three sources: what you build and keep refining (AMRO, EYARA), Mathew’s real career and programs, and the parts of Feadship and Joby worth taking. The site is one continuous film. It leaves the harbour where his cruise and yacht career began, crosses the open sea of electric vessels, and lifts into the sky of air mobility before night falls on the contact section.</p>
+  <div class="strip" id="strip" aria-label="Continuous film: chapters by share of scroll"></div>
+ </div>
+</header>
+
+<section id="research" class="band"><div class="wrap">
+ <h2>What the research says</h2>
+ <p class="mute" style="margin-top:12px">Why versions 1 and 2 missed: they were diagrams of sections, while the work you build and keep iterating is <b style="color:var(--ink)">cinematic</b>. That means one real camera move, photographic layers, type placed inside the picture, and every frame scrubbed by scroll.</p>
+ <div class="cols">
+  <div class="card"><h3>From your own work</h3><ul>
+   <li><b>AMRO v4.3</b> (iterated to its fourth major version): seven chapters, a living panorama, a rotatable 3D object, a dive from surface to seabed. Deep navy, cyan and one industrial accent.</li>
+   <li><b>EYARA</b>: one pinned film, about six screens long, fully reversible. Words placed between image layers. Oversized service names used as navigation, with a clip-path image wipe. Three.js used only where it earns it.</li>
+   <li>Both refuse invented fleets, figures and logos.</li></ul></div>
+  <div class="card"><h3>From Feadship and Joby</h3><ul>
+   <li class="keep">Keep, Feadship: Roman-numeral nav, short 3 to 7 word headlines, a slow photo-led scroll, a scroll-progress cue, a numbered slider.</li>
+   <li class="keep">Keep, Joby: the Cruise/Vertical mode toggle, plain confident copy, spec callouts.</li>
+   <li class="drop">Drop, Joby: the carousel-and-app-cards stack at the top, partner logo walls and stat counters. That is the crowded opening you didn’t like.</li></ul></div>
+  <div class="card"><h3>From Mathew’s live site</h3><ul>
+   <li>Two audiences: luxury travel (advisors, agency owners, host agencies, suppliers) and marine and air mobility (operators, manufacturers).</li>
+   <li>Real programs and prices, a six-step growth method and a four-step mobility framework already exist.</li>
+   <li>His own tagline: <b>Navigate · Strategize · Accelerate</b>. The logo is navy.</li></ul></div>
+ </div>
+ <div class="facts" aria-label="Career figures stated on Mathew's site">
+  <div><b>15+ yrs</b><span>sales and business development</span></div>
+  <div><b>$1.48M</b><span>monthly sales record, Royal Caribbean and Celebrity</span></div>
+  <div><b>#1</b><span>sales rep, SeaDream Yacht Club</span></div>
+  <div><b>$900K</b><span>cruise charter, Victory Cruise Lines</span></div>
+  <div><b>+23%</b><span>yacht sales in 90 days, Exclusive Yachts</span></div>
+  <div><b>$27M</b><span>maritime pipeline, Navier</span></div>
+ </div>
+ <p class="mute" style="font-size:14px;margin-top:10px">These are quoted from sales-compass-consulting.com, and his site marks them as career achievements, not SCC client results. The storyboard keeps that wording. Mathew should reconfirm every figure before launch.</p>
+</div></section>
+
+<section id="system" class="band" style="background:var(--deep)"><div class="wrap">
+ <h2>Type, colour and motion</h2>
+ <div class="cols">
+  <div class="card"><div class="type1">Bodoni Moda</div><p class="mute" style="margin-top:12px">Statements and Roman numerals. This is high-fashion, yacht-builder contrast, the Feadship register, used only at large sizes and always upright.</p></div>
+  <div class="card"><div class="type2">Inter Tight 400 / 500 / 600</div><p class="mute" style="margin-top:12px">Everything functional: body, prices, program details, buttons. It is the family you already use in EYARA, so the build stays consistent with your toolkit.</p></div>
+  <div class="card"><h3>Palette</h3><div class="sws">
+   <div class="sw" style="background:#081726">SCC navy #081726</div>
+   <div class="sw" style="background:#f2f4f3;color:#081726">Pearl #f2f4f3</div>
+   <div class="sw" style="background:#8fc9c4;color:#081726">Sea foam #8fc9c4</div>
+   <div class="sw" style="background:#e0492f">Signal red #e0492f</div></div>
+   <p class="mute" style="font-size:14px;margin:10px 0 0">The navy comes from his logo. Signal red is a nautical flag colour, used only on numerals, the active mode and the main button.</p></div>
+ </div>
+ <div class="cols">
+  <div class="card"><h3>Camera rule</h3><p class="mute" style="margin:0">Each chapter has exactly one camera move: a dolly, a pan, a rise or a dive. Each move hands off to the next with no cut, so the whole page feels like one take.</p></div>
+  <div class="card"><h3>Stack</h3><p class="mute" style="margin:0">Vite and vanilla JS (or React, as in EYARA), GSAP ScrollTrigger with every value scrubbed, and Lenis. Three.js only for the water surface in I and VI. Everything else is layered photography with parallax.</p></div>
+  <div class="card"><h3>Phones</h3><p class="mute" style="margin:0">The film becomes still keyframes with cross-fades, horizontal pins become vertical stacks, and the WebGL water becomes a looping 6-second video. Reduced motion shows stills only.</p></div>
+ </div>
+</div></section>
+
+<main id="chapters"></main>
+
+<footer class="band"><div class="wrap">
+ <h2>Before I build</h2>
+ <div class="ask">
+  <div class="card"><h3>Needed from Mathew</h3><p class="mute" style="margin:0">A portrait (vertical), what CTIE stands for, the correct surname spelling (both D’Adesky and Dadesky appear), a reconfirmation of every career figure, and whether prices go on the site.</p></div>
+  <div class="card"><h3>Assets</h3><p class="mute" style="margin:0">Licensed photos for the harbour at dawn, open sea, an electric hydrofoil and an eVTOL in flight, plus his navy logo as an SVG. Unsplash placeholders are used until then, with no real tail numbers or vessel names.</p></div>
+  <div class="card"><h3>Your call</h3><p class="mute" style="margin:0">Tell me which chapters to keep or change. Once approved, I build the pinned film for I and II first, because they set the quality bar for everything after.</p></div>
+ </div>
+</div></footer>
+
+<script>
+{
+const C=[
+{n:"I",id:"c1",t:"Harbour",k:"Pinned film · personal opening",w:14,col:"#3d6f8e",
+ d:"Dawn in a quiet marina, where his career began on cruise ships and yachts. The camera sits at the bow. Only his name and his own three words, Navigate · Strategize · Accelerate, are on screen. As you scroll, the camera dollies out past the breakwater into open water. One move, no cards and no feature tiles.",
+ b:[["0–4%","Load: the horizon brightens; NAVIGATE, STRATEGIZE, ACCELERATE rise through line masks.",0,4],["4–12%","Dolly forward: the marina layers scale at different rates (true parallax); masts slide past the edges.",4,12],["12–14%","Hand-off: the breakwater leaves frame, the water opens, and the scroll continues straight into II.",12,14]],
+ ref:"EYARA’s window dolly, with harbour layers instead of a cabin. Feadship’s calm first screen.",
+ content:"Name, CTIE, tagline. Nav: About I · Programs II · Method III · Mobility IV · Insights V · Contact VI.",
+ svg:`<defs><linearGradient id="a1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b3f5c"/><stop offset="1" stop-color="#d9c4b1"/></linearGradient></defs><rect width="960" height="400" fill="url(#a1)"/><circle cx="700" cy="250" r="40" fill="#f4dcc4" opacity=".85"/><rect y="250" width="960" height="150" fill="#16344c"/><g fill="#e9eef0"><rect x="120" y="150" width="3" height="100"/><rect x="200" y="170" width="2" height="80"/><rect x="820" y="160" width="3" height="90"/></g><path d="M60 250 L280 250 L262 270 L80 270Z" fill="#e9eef0"/><path d="M760 250 L940 250 L924 268 L776 268Z" fill="#e9eef0"/><path d="M380 400 L480 300 L580 400Z" fill="#0b2235"/><text x="40" y="60" fill="#f2f4f3" font-family="Bodoni Moda,serif" font-size="28">Mathew D’Adesky</text><text x="40" y="86" fill="#cfe0ea" font-family="Inter Tight,sans-serif" font-size="13">CTIE · Founder, Sales Compass Consulting</text><text x="480" y="200" text-anchor="middle" fill="#f2f4f3" font-family="Bodoni Moda,serif" font-size="34">Navigate · Strategize · Accelerate</text><text x="900" y="40" text-anchor="end" fill="#cfe0ea" font-family="Bodoni Moda,serif" font-size="14">I  II  III  IV  V  VI</text>`},
+{n:"II",id:"c2",t:"Logbook",k:"Mathew’s career as a sea chart · 60% personal",w:16,col:"#2c5675",
+ d:"The camera tilts down from the open water onto a navigator’s chart. A red route line draws itself port by port through his real career: Royal Caribbean and Celebrity, SeaDream Yacht Club, Victory Cruise Lines, Exclusive Yachts, then Navier. At each port a small log card shows one verified figure. His portrait stands to the side like a captain’s photo pinned to the chart table.",
+ b:[["14–17%","Tilt: the sea surface rotates down and becomes the chart’s paper texture (one continuous move).",14,17],["17–28%","Pin and plot: the route line scrubs with scroll; each port marker fills red and its log card slides in.",17,28],["28–30%","Release: the route runs off the chart edge toward two diverging currents, which sets up III.",28,30]],
+ ref:"Feadship’s coordinate markers become real ports. AMRO’s chapter pacing.",
+ content:"15+ years. $1.48M monthly sales record. #1 SeaDream sales rep. $900K charter. +23% in 90 days. $27M Navier pipeline. The caveat line sits under the figures.",
+ svg:`<rect width="960" height="400" fill="#e9e4d8"/><g stroke="#c9c1b0" stroke-width="1">${Array.from({length:12},(_,i)=>`<line x1="${i*80}" y1="0" x2="${i*80}" y2="400"/>`).join('')}${Array.from({length:6},(_,i)=>`<line x1="0" y1="${i*80}" x2="960" y2="${i*80}"/>`).join('')}</g><path d="M80 320 C200 300 220 200 330 210 S470 300 560 230 S720 120 860 110" fill="none" stroke="#e0492f" stroke-width="3"/>${[[80,320,"Royal Caribbean"],[330,210,"SeaDream"],[560,230,"Victory"],[700,150,"Exclusive Yachts"],[860,110,"Navier"]].map(([x,y,l],i)=>`<circle cx="${x}" cy="${y}" r="7" fill="${i<3?'#e0492f':'#081726'}"/><text x="${x+12}" y="${y-10}" font-family="Inter Tight,sans-serif" font-size="14" fill="#081726">${l}</text>`).join('')}<rect x="390" y="270" width="150" height="70" rx="4" fill="#fff" stroke="#c9c1b0"/><text x="404" y="300" font-family="Bodoni Moda,serif" font-size="26" fill="#081726">$900K</text><text x="404" y="322" font-family="Inter Tight,sans-serif" font-size="12" fill="#5a6772">cruise charter contract</text><rect x="40" y="30" width="110" height="140" fill="#081726"/><circle cx="95" cy="80" r="24" fill="#2c5675"/><path d="M55 170 Q95 110 135 170Z" fill="#2c5675"/>`},
+{n:"III",id:"c3",t:"Two waters",k:"What SCC is · company, Joby mode toggle",w:12,col:"#3a7d86",
+ d:"The route splits into two currents. A single Joby-style toggle at the top reads Luxury Travel | Marine & Air Mobility. Switching it changes the whole scene, not just a tab panel: a resort harbour with a superyacht on one side, open water with an electric hydrofoil on the other. The headline, audience list and next button change with it. The choice stays set for the rest of the page.",
+ b:[["30–33%","Enter: the currents part and the toggle drops in at the centre, with Luxury Travel active.",30,33],["33–42%","Auto-preview: if untouched, the scene crossfades to Mobility halfway through, then back, so both are seen.",33,42],["on click","Switch: the scene cross-dissolves (600ms) and the toggle thumb travels like Joby’s 0°/90° mode change.",0,0]],
+ ref:"Joby’s Cruise/Vertical toggle, used as a scene change. Two audiences from his site.",
+ content:"Travel: advisors, agency owners, host agencies, suppliers. ‘Build the luxury travel business you dreamed of.’ Mobility: operators and destinations, manufacturers and technology. ‘You’ve built the technology. Build the market.’",
+ svg:`<rect width="960" height="400" fill="#0d2236"/><rect width="480" height="400" fill="#bcd3dd"/><rect y="260" width="480" height="140" fill="#3d6f8e"/><path d="M120 260 L360 260 L340 282 L140 282Z" fill="#f2f4f3"/><path d="M160 260 L190 236 L320 236 L336 260Z" fill="#dfe7ea"/><rect x="480" y="260" width="480" height="140" fill="#123049"/><g transform="translate(640 250)"><path d="M0 0 L160 0 L144 12 L14 12Z" fill="#f2f4f3"/><line x1="24" y1="12" x2="14" y2="34" stroke="#f2f4f3" stroke-width="3"/><line x1="136" y1="12" x2="146" y2="34" stroke="#f2f4f3" stroke-width="3"/></g><rect x="330" y="30" width="300" height="44" rx="22" fill="#081726" stroke="#1d3850"/><rect x="334" y="34" width="150" height="36" rx="18" fill="#e0492f"/><text x="409" y="57" text-anchor="middle" font-family="Inter Tight,sans-serif" font-size="13" fill="#fff">Luxury Travel</text><text x="556" y="57" text-anchor="middle" font-family="Inter Tight,sans-serif" font-size="13" fill="#9db1c0">Marine &amp; Air Mobility</text><text x="40" y="150" font-family="Bodoni Moda,serif" font-size="26" fill="#081726">Build the luxury</text><text x="40" y="182" font-family="Bodoni Moda,serif" font-size="26" fill="#081726">travel business…</text><text x="520" y="150" font-family="Bodoni Moda,serif" font-size="26" fill="#f2f4f3">Build the market.</text>`},
+{n:"IV",id:"c4",t:"Programs",k:"Feadship-style index · real offers",w:16,col:"#24506b",
+ d:"The programs set as a large Roman-numeral index: oversized names, one per line, thin rules between them, the inactive ones dimmed. The active name drives a large image on the right that changes with a clip-path wipe, the pattern from EYARA’s services. A 30 / 60 / 90-day switch (Joby’s spec toggle) updates the ‘from’ price in place. In Mobility mode the list swaps to the brief, the capabilities deck and operator support.",
+ b:[["42–44%","Enter: the rules draw left to right with a 70ms stagger, and the numerals I–VI fade up first.",42,44],["44–56%","Pinned scrub: scrolling moves the active line down the list; the right image wipes to match.",44,56],["on click","Duration switch: the price rolls to its new value with a vertical slot-roll, 300ms.",0,0]],
+ ref:"EYARA’s service list as navigation, Feadship’s numbered slider, Joby’s spec toggle.",
+ content:"I Client Acquisition Accelerator, from $1,959 (30d), $3,659 (60d), $4,559 (90d). II Luxury Business Growth Advisory, from $2,579 / $4,759 / $5,459. III Group Travel Sales Accelerator, private from $2,500. IV Luxury Travel Sales Academy, from $5,000. V US Sales & Distribution Representation, custom. VI Speaking & Workshops.",
+ svg:`<rect width="960" height="400" fill="#081726"/>${["Client Acquisition Accelerator","Luxury Business Growth Advisory","Group Travel Sales Accelerator","Luxury Travel Sales Academy","US Sales & Representation","Speaking & Workshops"].map((s,i)=>`<line x1="40" y1="${40+i*56}" x2="560" y2="${40+i*56}" stroke="#1d3850"/><text x="40" y="${76+i*56}" font-family="Bodoni Moda,serif" font-size="14" fill="#e0492f">${["I","II","III","IV","V","VI"][i]}</text><text x="80" y="${78+i*56}" font-family="Bodoni Moda,serif" font-size="24" fill="${i==1?'#f2f4f3':'#3e5a72'}">${s.replace('&','&amp;')}</text>`).join('')}<rect x="600" y="40" width="320" height="230" fill="#2c5675"/><path d="M600 270 L920 270 L920 200 Q760 160 600 230Z" fill="#3d6f8e"/><rect x="600" y="290" width="200" height="40" rx="20" fill="#0d2236" stroke="#1d3850"/><rect x="666" y="294" width="66" height="32" rx="16" fill="#e0492f"/><text x="633" y="315" text-anchor="middle" font-family="Inter Tight,sans-serif" font-size="12" fill="#9db1c0">30d</text><text x="699" y="315" text-anchor="middle" font-family="Inter Tight,sans-serif" font-size="12" fill="#fff">60d</text><text x="766" y="315" text-anchor="middle" font-family="Inter Tight,sans-serif" font-size="12" fill="#9db1c0">90d</text><text x="820" y="318" font-family="Bodoni Moda,serif" font-size="22" fill="#f2f4f3">$4,759</text>`},
+{n:"V",id:"c5",t:"The method",k:"SCC Luxury Travel Growth Method · horizontal voyage",w:14,col:"#1d4560",
+ d:"His six-step method as a voyage. The section pins, and scrolling down moves the camera sideways along a coastline. Each step is a lighthouse that switches on as you pass it: Positioning, Client Acquisition, Sales Conversion, Revenue Optimization, Client Retention, Business Scalability. In Mobility mode the same coastline shows his four steps: Market opportunity, Partnerships, Business model, Project roadmap.",
+ b:[["56–58%","Pin: the camera turns 90° to look along the coast; the first lighthouse is lit.",56,58],["58–68%","Pan: the track moves sideways; each lighthouse beam sweeps once as it reaches the centre and its step text rises.",58,68],["68–70%","Release: the last beam points up into the sky and pulls the camera upward into VI.",68,70]],
+ ref:"Feadship’s Imagine / Design / Build rhythm. AMRO’s panorama pan.",
+ content:"Six named steps with one sentence each, written with Mathew. The mobility toggle swaps in the 01–04 framework.",
+ svg:`<rect width="960" height="400" fill="#0b2235"/><rect y="250" width="960" height="150" fill="#081726"/><path d="M0 250 Q120 230 240 248 T480 244 T720 250 T960 240 L960 260 L0 260Z" fill="#14324a"/>${[0,1,2,3,4,5].map(i=>{const x=80+i*160,on=i<3;return `<rect x="${x-6}" y="${180-(i%2)*10}" width="12" height="${70+(i%2)*10}" fill="${on?'#f2f4f3':'#3e5a72'}"/>${on?`<path d="M${x} ${185-(i%2)*10} L${x+120} ${140-(i%2)*10} L${x+120} ${200-(i%2)*10}Z" fill="#f4dcc4" opacity=".25"/>`:''}<text x="${x}" y="300" text-anchor="middle" font-family="Bodoni Moda,serif" font-size="18" fill="${on?'#e0492f':'#3e5a72'}">${["I","II","III","IV","V","VI"][i]}</text><text x="${x}" y="324" text-anchor="middle" font-family="Inter Tight,sans-serif" font-size="12" fill="${on?'#f2f4f3':'#3e5a72'}">${["Positioning","Acquisition","Conversion","Revenue","Retention","Scalability"][i]}</text>`}).join('')}`},
+{n:"VI",id:"c6",t:"Lift-off",k:"Marine & air mobility · the sky chapter",w:16,col:"#4d7fa0",
+ d:"The camera rises from the sea. An electric hydrofoil cuts a white wake far below, then the clouds open and an eVTOL crosses the frame, passing in front of the giant words ‘Build the market.’ This is SCC’s second practice told as a film, not as a list. Three calm offers follow on the sky: the Mobility brief, the SCC capabilities deck and operator support.",
+ b:[["70–73%","Rise: the sea drops away (it scales down), the hydrofoil wake draws as a white line, and clouds pass the lens.",70,73],["73–82%","Crossing: the eVTOL grows from a dot to frame-wide and passes between the words’ layers, then lifts out of frame.",73,82],["82–86%","Settle: the sky dims a little and the three offers rise through masks with one short line each.",82,86]],
+ ref:"EYARA’s jet flyby with the word behind the aircraft. Joby’s aircraft without its B2C clutter.",
+ content:"‘A clearer route from innovation to operation.’ ‘The vessel is only part of the decision.’ Offers: Mobility brief (free), capabilities deck (PDF), operator support. Audiences: resorts, islands, cruise and ferry operators, municipalities, vessel, aircraft and charging makers.",
+ svg:`<defs><linearGradient id="a6" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5d8fb0"/><stop offset="1" stop-color="#cfe0ea"/></linearGradient></defs><rect width="960" height="400" fill="url(#a6)"/><rect y="330" width="960" height="70" fill="#1d4560"/><path d="M120 360 Q400 350 720 344" stroke="#f2f4f3" stroke-width="2" fill="none"/><path d="M700 340 L740 340 L734 346 L704 346Z" fill="#f2f4f3"/><text x="480" y="220" text-anchor="middle" font-family="Bodoni Moda,serif" font-size="88" fill="#f2f4f3" opacity=".9">Build the market.</text><g transform="translate(520 170)" fill="#081726"><ellipse rx="70" ry="12"/><rect x="-120" y="-5" width="240" height="5"/><circle cx="-112" cy="-10" r="14" fill="none" stroke="#081726" stroke-width="2"/><circle cx="112" cy="-10" r="14" fill="none" stroke="#081726" stroke-width="2"/></g><g fill="#fff" opacity=".7"><ellipse cx="160" cy="90" rx="90" ry="18"/><ellipse cx="820" cy="120" rx="110" ry="20"/></g>`},
+{n:"VII",id:"c7",t:"Night watch",k:"Contact · closing",w:12,col:"#0d2236",
+ d:"The sky falls into night. Stars come out and arrange into a compass rose that points at one button: Request a briefing. A side drawer opens with a short form: which water (travel or mobility, preset by the III toggle), the program of interest and a message. Below are his email and LinkedIn, and the footer repeats the I–VI index and Navigate · Strategize · Accelerate.",
+ b:[["86–90%","Dusk to night: the sky gradient darkens; stars fade in by depth layer.",86,90],["90–96%","Compass: about forty stars drift into a compass rose; the needle settles on the button.",90,96],["96–100%","Footer: the index numerals light in order, I to VI; the tagline sits last, small.",96,100]],
+ ref:"EYARA’s calm night close. The compass is kept only as a quiet gesture, not a 3D gadget.",
+ content:"Briefing drawer, email and LinkedIn (there is no address on his site, so no fake coordinates). The form wires to his CRM later.",
+ svg:`<rect width="960" height="400" fill="#050f1a"/>${Array.from({length:60},(_,i)=>`<circle cx="${(i*157)%960}" cy="${(i*89)%260}" r="${i%3?1:1.8}" fill="#f2f4f3" opacity="${.4+(i%5)/10}"/>`).join('')}<g transform="translate(480 170)" stroke="#8fc9c4" stroke-opacity=".6" fill="none"><circle r="70"/><line x1="0" y1="-90" x2="0" y2="90"/><line x1="-90" y1="0" x2="90" y2="0"/></g><path d="M480 100 L490 170 L480 180 L470 170Z" fill="#e0492f"/><rect x="400" y="280" width="160" height="44" rx="22" fill="#e0492f"/><text x="480" y="307" text-anchor="middle" font-family="Inter Tight,sans-serif" font-size="14" font-weight="600" fill="#fff">Request a briefing</text><text x="480" y="370" text-anchor="middle" font-family="Bodoni Moda,serif" font-size="14" fill="#9db1c0">I  II  III  IV  V  VI  ·  Navigate · Strategize · Accelerate</text>`}
+];
+document.getElementById('strip').innerHTML=C.map(c=>`<a href="#${c.id}" style="flex:${c.w};background:${c.col}"><b>${c.n}</b>${c.t}</a>`).join('');
+document.getElementById('chapters').innerHTML=C.map(c=>`
+<section class="band ch" id="${c.id}"><div class="wrap">
+ <div class="chead"><span class="n">${c.n}</span><div><h2>${c.t}</h2><div class="k">${c.k}</div></div></div>
+ <figure class="scene"><svg viewBox="0 0 960 400" role="img" aria-label="Keyframe for chapter ${c.n}, ${c.t}">${c.svg}</svg><figcaption>Chapter ${c.n} keyframe, at the moment the main beat lands.</figcaption></figure>
+ <div class="cgrid">
+  <div><p>${c.d}</p>
+   <ul class="beats">${c.b.map(([w,x,a,z])=>`<li><span>${w}${z?`<div class="bar" aria-hidden="true"><i style="left:${a}%;width:${z-a}%"></i></div>`:''}</span><div>${x}</div></li>`).join('')}</ul></div>
+  <div class="side">
+   <div class="box"><b>Real content:</b> ${c.content}</div>
+   <div class="box"><b>Borrowed from:</b> ${c.ref}</div>
+  </div>
+ </div>
+</div></section>`).join('');
+}
+</script>
+</body>
+</html>

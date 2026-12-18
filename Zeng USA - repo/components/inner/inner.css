@@ -1,0 +1,44 @@
+/* ==========================================================================
+   Inner pages (services, AI, company). Every selector is prefixed zi-.
+   Content is visible by default; motion only hides it once JS is running,
+   and a failsafe reveals the hero if the intro never starts.
+   ========================================================================== */
+
+.zi-mask { display: block; overflow: hidden; padding-bottom: 0.1em; margin-bottom: -0.1em; }
+.zi-mask > * { display: block; }
+
+html.js-motion .zi-hero-line { transform: translateY(112%); }
+html.js-motion .zi-hero-fade { opacity: 0; }
+html.js-motion .zi-hero-media { clip-path: inset(12% 8% 12% 8% round 28px); }
+html.js-motion .zi-root:not(.zi-live) .zi-hero-line,
+html.js-motion .zi-root:not(.zi-live) .zi-hero-fade,
+html.js-motion .zi-root:not(.zi-live) .zi-hero-media { animation: zi-failsafe 0.01s linear 3s forwards; }
+@keyframes zi-failsafe { to { transform: none; opacity: 1; clip-path: inset(0% 0% 0% 0% round 0px); } }
+
+/* Fine technical grid substrate */
+.zi-grid-bg {
+  background-image:
+    linear-gradient(to right, var(--color-line-soft) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--color-line-soft) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+/* Photo treatment: full colour, slightly richer */
+.zi-photo { filter: saturate(1.06) contrast(1.02); }
+
+/* Interactive step buttons */
+.zi-step[aria-selected="true"] .zi-step-n { background: var(--color-signal); color: #fff; border-color: var(--color-signal); }
+.zi-step[aria-selected="true"] .zi-step-t { color: var(--color-ink); }
+.zi-step[aria-selected="true"] .zi-step-bar { transform: scaleX(1); }
+
+/* Signal pulses along SVG paths */
+.zi-flow { stroke-dasharray: 6 10; animation: zi-flow 1.6s linear infinite; }
+@keyframes zi-flow { to { stroke-dashoffset: -32; } }
+.zi-pulse { animation: zi-pulse 2.2s ease-in-out infinite; }
+@keyframes zi-pulse { 0%, 100% { opacity: 0.35; } 50% { opacity: 1; } }
+.zi-blink { animation: zi-blink 1.8s steps(2, jump-none) infinite; }
+@keyframes zi-blink { 0%, 55% { opacity: 1; } 56%, 100% { opacity: 0.25; } }
+
+@media (prefers-reduced-motion: reduce) {
+  .zi-flow, .zi-pulse, .zi-blink { animation: none !important; }
+}

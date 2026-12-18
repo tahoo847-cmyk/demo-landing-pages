@@ -1,0 +1,6 @@
+﻿Container stacks (container-stacks.glb, downloaded as model.glb)
+Source: https://1designtool.com/3d/models/shipping-port-container-stacks
+Creator: 1DesignTool 3D library (Shipping Port kit, model #396)
+License: 1DesignTool 3D library license - free for personal and commercial use, modification allowed, no credit required.
+Restriction: do NOT re-sell or re-distribute the file on its own or inside a model pack.
+Downloaded: 2026-11-06 via the site's "Download GLB" button.

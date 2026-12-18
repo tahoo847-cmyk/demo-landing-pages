@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Buju Bites — "Every craving" section inspiration</title>
+<style>
+:root{--orange:#f36a3f;--forest:#23352b;--lime:#e6ed94;--cream:#f8f4ec;--rust:#b94320;--serif:Georgia,'Times New Roman',serif}
+*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--forest);font:16px/1.5 Arial,Helvetica,sans-serif}
+header{padding:64px clamp(20px,5vw,80px) 30px}
+header p.k{font-size:11px;letter-spacing:.18em;font-weight:800;color:var(--rust);margin:0 0 14px}
+h1{font-size:clamp(42px,6vw,88px);line-height:.95;letter-spacing:-.045em;margin:0}h1 em{font-family:var(--serif);font-weight:400;color:var(--rust)}
+header>p:last-child{max-width:640px;font-size:18px;margin-top:18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,520px),1fr));gap:28px;padding:20px clamp(20px,5vw,80px) 50px}
+.card{background:#fff;border-radius:20px;overflow:hidden;box-shadow:0 10px 30px #23352b14;display:flex;flex-direction:column}
+.demo{height:240px;position:relative;overflow:hidden}
+.body{padding:22px 24px 26px;display:flex;flex-direction:column;gap:10px;flex:1}
+.body h2{margin:0;font-size:28px;letter-spacing:-.03em;line-height:1.05}.body h2 small{display:block;font:italic 15px var(--serif);color:var(--rust);margin-bottom:6px;letter-spacing:0}
+.body p{margin:0}.body ul{margin:0;padding-left:18px}.body li{margin:3px 0}
+.refs{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:8px}
+.refs a{font-size:13px;font-weight:700;border:1px solid var(--forest);border-radius:99px;padding:6px 12px;color:inherit;text-decoration:none}.refs a:hover{background:var(--forest);color:var(--cream)}
+.tag{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.1em;background:var(--lime);border-radius:99px;padding:4px 10px;align-self:flex-start}
+.tag.hot{background:var(--orange)}
+section.more{padding:10px clamp(20px,5vw,80px) 80px}section.more h3{font-size:24px;margin:0 0 12px}section.more li{margin:6px 0}section.more a{color:var(--rust);font-weight:700}
+
+/* --- demo 1: sticker wall --- */
+.d1{background:var(--cream)}
+.d1 .st{position:absolute;width:110px;height:130px;background:#fff;padding:7px 7px 22px;box-shadow:0 8px 16px #23352b26;animation:pop 4s ease-in-out infinite}
+.d1 .st i{display:block;height:100%;border-radius:3px}
+.d1 .st:before{content:'';position:absolute;top:-8px;left:32%;width:36%;height:16px;background:#e6ed94e0;transform:rotate(-4deg)}
+.d1 .st:nth-child(1){left:8%;top:40px;--r:-9deg}.d1 .st:nth-child(1) i{background:var(--orange)}
+.d1 .st:nth-child(2){left:36%;top:70px;--r:6deg;animation-delay:.25s}.d1 .st:nth-child(2) i{background:var(--forest);border-radius:50%}
+.d1 .st:nth-child(3){left:64%;top:30px;--r:-4deg;animation-delay:.5s}.d1 .st:nth-child(3) i{background:var(--rust);border-radius:50% 50% 4px 4px}
+.d1 b{position:absolute;right:6%;bottom:14px;font:900 40px Arial;color:transparent;-webkit-text-stroke:1.5px var(--forest);transform:rotate(-6deg)}
+@keyframes pop{0%,100%{transform:rotate(var(--r)) scale(1)}50%{transform:rotate(calc(var(--r)*-1)) scale(1.06) translateY(-8px)}}
+
+/* --- demo 2: plate on stage --- */
+.d2{background:var(--forest);display:grid;place-items:center}
+.d2 .word{position:absolute;font:900 120px/1 Arial;color:#e6ed9422;white-space:nowrap;animation:slide 6s linear infinite}
+.d2 .plate{width:150px;height:150px;border-radius:50%;background:conic-gradient(var(--orange) 0 25%,var(--lime) 0 50%,var(--rust) 0 75%,#f8f4ec 0);border:8px solid var(--cream);box-shadow:0 20px 40px #0006;animation:spin 3s cubic-bezier(.7,0,.2,1) infinite}
+.d2 .n{position:absolute;left:20px;bottom:14px;font:italic 34px var(--serif);color:var(--cream)}
+@keyframes spin{0%{transform:translateX(220px) rotate(-180deg)}35%,65%{transform:none}100%{transform:translateX(-220px) rotate(180deg)}}
+@keyframes slide{from{transform:translateX(30%)}to{transform:translateX(-60%)}}
+
+/* --- demo 3: clip-path reveal --- */
+.d3{background:var(--cream);display:flex;align-items:center;gap:18px;padding:0 20px}
+.d3 .c{flex:0 0 120px;height:170px;border-radius:60px 60px 10px 10px;background:var(--orange);animation:clip 3.6s ease-in-out infinite}
+.d3 .c:nth-child(2){animation-delay:.4s;background:var(--forest)}.d3 .c:nth-child(3){animation-delay:.8s;background:var(--rust)}.d3 .c:nth-child(4){animation-delay:1.2s;background:#a9b14c}
+@keyframes clip{0%,100%{clip-path:circle(8% at 50% 50%);transform:scale(.9)}40%,60%{clip-path:circle(75% at 50% 50%);transform:scale(1)}}
+
+/* --- demo 4: colour-block panels --- */
+.d4{display:flex;animation:panels 6s cubic-bezier(.75,0,.2,1) infinite;width:400%}
+.d4>div{flex:1;display:grid;place-items:center;position:relative}
+.d4>div:nth-child(1){background:var(--orange)}.d4>div:nth-child(2){background:var(--lime)}.d4>div:nth-child(3){background:var(--forest);color:var(--cream)}.d4>div:nth-child(4){background:var(--rust);color:var(--cream)}
+.d4 span{font:900 64px/1 Arial;letter-spacing:-.04em}
+.d4 i{position:absolute;width:90px;height:90px;border-radius:50%;background:#fff8;right:14%;top:22%;border:5px solid currentColor}
+@keyframes panels{0%,20%{transform:translateX(0)}25%,45%{transform:translateX(-25%)}50%,70%{transform:translateX(-50%)}75%,95%{transform:translateX(-75%)}100%{transform:translateX(0)}}
+
+/* --- demo 5: infinite marquee + expand --- */
+.d5{background:var(--lime);display:flex;align-items:center}
+.d5 .row{display:flex;gap:14px;animation:loop 10s linear infinite;padding-left:14px}
+.d5 .row i{flex:0 0 110px;height:140px;border-radius:12px;background:var(--forest)}
+.d5 .row i:nth-child(3n+2){background:var(--orange);border-radius:50%;height:110px;flex-basis:110px}.d5 .row i:nth-child(3n){background:var(--rust);transform:rotate(-5deg)}
+.d5 .zoom{position:absolute;inset:0;background:var(--orange);clip-path:inset(30% 40% 30% 40% round 12px);animation:zoom 5s ease-in-out infinite;display:grid;place-items:center;font:900 44px Arial;color:var(--forest)}
+@keyframes loop{to{transform:translateX(-50%)}}
+@keyframes zoom{0%,55%,100%{clip-path:inset(30% 40% 30% 40% round 12px);opacity:0}65%,90%{clip-path:inset(0 0 0 0 round 0);opacity:1}}
+
+/* --- demo 6: menu-board list with hover image --- */
+.d6{background:var(--cream);padding:18px 24px}
+.d6 .li{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid #23352b30;padding:6px 0;font:900 26px/1.1 Arial;letter-spacing:-.03em}
+.d6 .li em{font:italic 14px var(--serif);color:var(--rust)}
+.d6 .li:nth-child(2){color:var(--orange)}
+.d6 .float{position:absolute;width:110px;height:130px;border-radius:55px 55px 8px 8px;background:var(--orange);right:30%;top:40px;transform:rotate(8deg);box-shadow:0 12px 24px #23352b33;animation:hov 3s ease-in-out infinite}
+@keyframes hov{50%{transform:rotate(-4deg) translate(20px,40px)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</head>
+<body>
+<header>
+<p class="k">BUJU BITES · SECTION 01 · INSPIRATION BOARD</p>
+<h1>Every craving. <em>Six ways to serve it.</em></h1>
+<p>Real reference sites for the "Taste" food gallery, each with a quick animated sketch in Buju Bites colours and what we'd borrow from it. Open the reference links to see the originals.</p>
+</header>
+
+<div class="grid">
+
+<article class="card">
+<div class="demo d1"><div class="st"><i></i></div><div class="st"><i></i></div><div class="st"><i></i></div><b>Pizza</b></div>
+<div class="body"><span class="tag hot">BEST FIT FOR THE BRAND</span>
+<h2><small>01 — Sticker wall / scrapbook</small>Food cards as stickers and polaroids</h2>
+<p>VICIO (smash-burger delivery, Awwwards Site of the Day) is built around stickers, a horizontal layout and hidden bits. Our page already has polaroids and tape, so we'd push that further.</p>
+<ul><li>Each card slaps in from off-screen with a random tilt as it enters, then wobbles slightly with scroll speed.</li><li>Tape strips, hand-drawn price-tag stickers and "Nº 01" stamps scattered between cards.</li><li>Outline titles (like "Pizza") fill with colour when their card reaches the centre.</li></ul>
+<div class="refs"><a href="https://www.awwwards.com/sites/vicio" target="_blank" rel="noopener">VICIO on Awwwards ↗</a></div></div>
+</article>
+
+<article class="card">
+<div class="demo d2"><div class="word">BURGERS · PIZZA · TACOS · DESSERTS ·</div><div class="plate"></div><div class="n">Nº 02</div></div>
+<div class="body"><span class="tag">BIG IMPACT</span>
+<h2><small>02 — One plate on stage</small>A single dish, centre stage, spinning in</h2>
+<p>Qissa's "Signature Plates in Motion" moves dish photography through a horizontal scroll gallery. Instead of three cards at once, show one hero dish at a time.</p>
+<ul><li>Pinned section; scrolling rolls the next plate in from the right with a rotation, like sliding it across a table.</li><li>A giant category word scrolls behind it in the opposite direction, plus a big italic "Nº 02".</li><li>Needs cut-out (transparent PNG) food images to look its best.</li></ul>
+<div class="refs"><a href="https://www.awwwards.com/inspiration/signature-plates-in-motion-qissa-a-tale-of-food" target="_blank" rel="noopener">Qissa — Plates in Motion ↗</a><a href="https://www.awwwards.com/inspiration/horizontal-scroll-with-parallax-balans-kitchen-1" target="_blank" rel="noopener">Balans Kitchen parallax ↗</a></div></div>
+</article>
+
+<article class="card">
+<div class="demo d3"><div class="c"></div><div class="c"></div><div class="c"></div><div class="c"></div></div>
+<div class="body"><span class="tag">EASY WIN WITH GSAP</span>
+<h2><small>03 — Clip-path reveals</small>Images open up as they hit the centre</h2>
+<p>Keep the current layout but make the motion richer: each photo starts as a small circle or arch and opens to full as it crosses the middle of the screen, with a little parallax inside the frame.</p>
+<ul><li>Uses GSAP's <code>containerAnimation</code>, so each card gets its own trigger inside the horizontal scroll.</li><li>The image moves slightly slower than its frame (inner parallax), which feels expensive.</li><li>The smallest change to what's already built.</li></ul>
+<div class="refs"><a href="https://codepen.io/GreenSock/pen/ByKebqJ" target="_blank" rel="noopener">GSAP pinned horizontal demo ↗</a><a href="https://webdesign.tutsplus.com/create-horizontal-scroll-animations-with-gsap-scrolltrigger--cms-108881t" target="_blank" rel="noopener">containerAnimation tutorial ↗</a><a href="https://tympanus.net/codrops/hub/author/moussa_mamadou" target="_blank" rel="noopener">Codrops horizontal clip-path demos ↗</a></div></div>
+</article>
+
+<article class="card">
+<div class="demo" style="overflow:hidden"><div class="d4"><div><span>Burgers</span><i></i></div><div><span>Pizza</span><i></i></div><div><span>Tacos</span><i></i></div><div><span>Desserts</span><i></i></div></div></div>
+<div class="body"><span class="tag">PLAYFUL</span>
+<h2><small>04 — Full-colour panels</small>Every craving gets its own colour</h2>
+<p>Crav Burgers (Awwwards Site of the Day, June 2026) is a playful ordering concept built on bold colour, GSAP motion and fun transitions. Turn each food category into a full-screen panel in one brand colour.</p>
+<ul><li>Panels slide past while you scroll; the background colour of the whole section blends from orange → lime → forest.</li><li>Huge type on each panel, food photo tilting with scroll speed.</li><li>Works well on mobile, since it's one panel per screen.</li></ul>
+<div class="refs"><a href="https://www.awwwards.com/sites/crav-burgers" target="_blank" rel="noopener">Crav Burgers on Awwwards ↗</a><a href="https://www.awwwards.com/sites/burgerfuel" target="_blank" rel="noopener">BurgerFuel ↗</a></div></div>
+</article>
+
+<article class="card">
+<div class="demo d5"><div class="row"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="zoom">Tacos</div></div>
+<div class="body"><span class="tag">INTERACTIVE</span>
+<h2><small>05 — Endless, draggable strip</small>A loop you can grab, then open</h2>
+<p>Codrops' infinite GSAP scroll gallery loops images with parallax and opens one fullscreen with a Flip transition. Drop the pinning: the strip loops forever, can be dragged, and a click expands a dish.</p>
+<ul><li>No long pinned scroll, which some visitors find frustrating.</li><li>Click a card → it grows to fill the screen with a short teaser ("Tacos — coming to your neighbourhood").</li></ul>
+<div class="refs"><a href="https://tympanus.net/codrops/?p=118084" target="_blank" rel="noopener">Codrops infinite gallery + Flip ↗</a></div></div>
+</article>
+
+<article class="card">
+<div class="demo d6"><div class="li">Burgers <em>Nº 01</em></div><div class="li">Pizza <em>Nº 02</em></div><div class="li">Tacos <em>Nº 03</em></div><div class="li">Desserts <em>Nº 04</em></div><div class="float"></div></div>
+<div class="body"><span class="tag">MINIMAL</span>
+<h2><small>06 — Menu-board list</small>Big type list, photo follows the cursor</h2>
+<p>Root Food's typography-led horizontal navigation and the menu cards of Quay House and 59 Yakiniku point to a quieter option: a stacked list of huge category names; hovering one floats its photo next to the cursor.</p>
+<ul><li>Very fast to load, very readable, feels like a chalkboard menu.</li><li>On phones it becomes a tap-to-show list.</li></ul>
+<div class="refs"><a href="https://www.awwwards.com/inspiration/navigation-scroll-root-food" target="_blank" rel="noopener">Root Food ↗</a><a href="https://www.awwwards.com/inspiration/food-menu-cards-quay-house" target="_blank" rel="noopener">Quay House menu cards ↗</a><a href="https://www.awwwards.com/inspiration/horizontal-menu-59-yakiniku" target="_blank" rel="noopener">59 Yakiniku ↗</a></div></div>
+</article>
+</div>
+
+<section class="more">
+<h3>Browse more</h3>
+<ul>
+<li><a href="https://www.awwwards.com/inspiration_search/food-drink/" target="_blank" rel="noopener">Awwwards — Food &amp; Drink elements</a> (filter by "Horizontal Layout")</li>
+<li><a href="https://vintage.agency/blog/12-yummy-examples-of-the-best-restaurant-websites" target="_blank" rel="noopener">Vintage Agency — 12 restaurant website examples</a></li>
+<li><a href="https://www.awwwards.com/sites/pizza-pizza" target="_blank" rel="noopener">Pizza Pizza on Awwwards</a> · <a href="https://www.awwwards.com/inspiration/blackpizza-website-blackpizza-r" target="_blank" rel="noopener">Blackpizza</a> · <a href="https://dgrees.studio/en/works/the-good-burger/" target="_blank" rel="noopener">The Good Burger case study</a></li>
+</ul>
+</section>
+</body>
+</html>

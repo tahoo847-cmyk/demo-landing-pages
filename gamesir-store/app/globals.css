@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { --brand: #cb272f; --brand-dark: #a91f26; --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; --font-display: var(--font-sans); }
+html { scroll-behavior: smooth; overflow-x: clip; color-scheme: dark; }
+body { overflow-x: clip; @apply bg-base font-sans text-ink antialiased; }
+*, ::before, ::after { border-color: rgba(255,255,255,.1); }
+select option { background: #1a1a1a; color: #f7f7f7; }
+
+@layer components {
+  .btn-primary { @apply inline-flex items-center justify-center rounded-full bg-white px-6 py-2.5 text-sm font-medium text-black shadow-sm transition hover:-translate-y-0.5 hover:bg-zinc-100 active:scale-[.97]; }
+  .btn-outline { @apply inline-flex items-center justify-center rounded-full border border-white/40 px-6 py-2.5 text-sm font-medium text-white backdrop-blur transition hover:-translate-y-0.5 hover:bg-white hover:text-black; }
+  .h-section { @apply text-2xl font-semibold tracking-tight text-ink; }
+  .wrap { @apply mx-auto max-w-site px-5 lg:px-10; }
+  .nav-link::after { content: ""; @apply absolute bottom-[-21px] left-3 right-3 h-[2px] origin-left scale-x-0 bg-brand transition-transform duration-300; }
+  .nav-link:hover::after, .nav-link.is-active::after { @apply scale-x-100; }
+}
+.hero-swiper .swiper-pagination-bullet { width: 24px; height: 3px; border-radius: 2px; background: #fff; opacity: .4; transition: all .3s; }
+.hero-swiper .swiper-pagination-bullet-active { opacity: 1; width: 40px; }
+.hero-swiper .swiper-pagination { bottom: 3% !important; }
+.no-scrollbar::-webkit-scrollbar { display: none; }

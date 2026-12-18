@@ -1,0 +1,6 @@
+﻿Data center rack (data-center-rack.glb)
+Source: https://sketchfab.com/3d-models/data-center-rack-f178ec0a9c5f4605a5acbaaeb52dc721
+Creator: Animase (@NodeStar)
+License: Sketchfab Free Standard - use worldwide in all types of media, commercially or not, and in derivative works.
+NoAI: this model may NOT be used in datasets for, in the development of, or as inputs to generative AI programs.
+Downloaded: 2026-11-06 via Sketchfab "Download 3D Model" -> GLB (converted format, 4k textures).

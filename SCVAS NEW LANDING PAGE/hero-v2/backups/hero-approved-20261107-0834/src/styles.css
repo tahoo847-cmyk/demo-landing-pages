@@ -1,0 +1,352 @@
+/* ==========================================================================
+   SCAS Advisory — Hero v2 (glass building)
+   1u = 1vw at 16:9 (height-limited on wider screens). All measurements are
+   taken from the approved 1672×941 reference (1u = 16.72px there).
+   ========================================================================== */
+:root {
+  --navy: #0a2342;
+  --navy-deep: #050f22;
+  --brand-blue: #003366;
+  --electric: #007bff;
+  --cyan: #66d9ef;
+  --white: #ffffff;
+  --u: min(1vw, 1.7778vh);
+  --ft: calc((100vh - var(--u) * 56.25) / 2); /* top of centred 16:9 frame */
+  --pad: calc(var(--u) * 7);
+  --font: 'Manrope Variable', 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+html,
+body {
+  margin: 0;
+  background: var(--navy-deep);
+  color: var(--white);
+  font-family: var(--font);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+body {
+  overflow-x: hidden;
+}
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* scroll scaffolding: 100vh stage pinned (sticky) through a short story */
+.hero-scroll {
+  position: relative;
+  height: 210vh;
+}
+.reduced .hero-scroll {
+  height: 100vh;
+}
+.stage {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+/* ---------------- atmosphere ---------------- */
+.atmo {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+}
+.atmo-base {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(70% 70% at 74% 46%, rgba(24, 74, 160, 0.42) 0%, rgba(10, 35, 66, 0) 62%),
+    radial-gradient(60% 50% at 10% 0%, rgba(14, 44, 92, 0.55) 0%, rgba(5, 15, 34, 0) 70%),
+    linear-gradient(180deg, #071630 0%, #0a2342 48%, #081c38 78%, #050f22 100%);
+}
+.atmo-layer {
+  position: absolute;
+  inset: -3%;
+  will-change: transform;
+}
+.atmo-grid {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(140, 180, 240, 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(140, 180, 240, 0.045) 1px, transparent 1px);
+  background-size: calc(var(--u) * 6) calc(var(--u) * 6);
+  mask-image: radial-gradient(60% 55% at 30% 30%, #000 0%, transparent 75%);
+  -webkit-mask-image: radial-gradient(60% 55% at 30% 30%, #000 0%, transparent 75%);
+}
+.atmo-arc {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.arc-line,
+.arc-glow {
+  stroke-dasharray: 1;
+}
+.atmo-vignette {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(120% 100% at 55% 45%, rgba(0, 0, 0, 0) 55%, rgba(2, 8, 20, 0.55) 100%);
+}
+
+/* ---------------- 3D layer ---------------- */
+.scene-layer {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+}
+.scene-layer canvas {
+  pointer-events: none !important;
+}
+.water-fade {
+  position: absolute;
+  inset: auto 0 0 0;
+  height: 18%;
+  z-index: 2;
+  pointer-events: none;
+  background: linear-gradient(180deg, rgba(5, 15, 34, 0) 0%, rgba(5, 15, 34, 0.4) 100%);
+}
+.fallback-still {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: url('/hero-poster.webp') right center / cover no-repeat;
+}
+.closing-veil {
+  position: absolute;
+  inset: 0;
+  z-index: 3; /* above the scene, below nav (10) */
+  pointer-events: none;
+  opacity: 0;
+  background:
+    linear-gradient(180deg, rgba(5, 15, 34, 0.82) 0%, rgba(5, 15, 34, 0) 20%),
+    linear-gradient(180deg, rgba(5, 15, 34, 0) 45%, rgba(5, 15, 34, 0.85) 100%),
+    radial-gradient(120% 90% at 60% 40%, rgba(0, 0, 0, 0) 50%, rgba(3, 10, 24, 0.6) 100%);
+}
+
+/* ---------------- navigation ---------------- */
+.nav {
+  position: absolute;
+  z-index: 10;
+  inset: 0 0 auto 0;
+  height: calc(var(--u) * 6);
+  padding: 0 calc(var(--u) * 4.7) 0 var(--pad);
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+}
+.nav-logo {
+  justify-self: start;
+  display: inline-flex;
+  height: calc(var(--u) * 3.4);
+}
+.nav-logo img {
+  height: 100%;
+  width: auto;
+  display: block;
+  user-select: none;
+  -webkit-user-drag: none;
+}
+.nav-center {
+  transform: translateX(calc(var(--u) * 0.6));
+}
+.nav-links {
+  display: flex;
+  gap: calc(var(--u) * 3.45);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.nav-link {
+  position: relative;
+  display: inline-block;
+  padding: calc(var(--u) * 0.55) 0;
+  font-size: calc(var(--u) * 1.02);
+  font-weight: 500;
+  letter-spacing: -0.005em;
+  color: rgba(255, 255, 255, 0.92);
+}
+.nav-link.is-active::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: calc(var(--u) * -0.3);
+  height: 2px;
+  border-radius: 2px;
+  background: var(--cyan);
+  box-shadow: 0 0 10px rgba(102, 217, 239, 0.6);
+}
+/* placeholders for sections not built yet: visibly present, not interactive */
+.nav-link.is-pending {
+  cursor: default;
+  color: rgba(255, 255, 255, 0.86);
+}
+.nav-cta {
+  justify-self: end;
+  display: inline-flex;
+  align-items: center;
+  gap: calc(var(--u) * 0.9);
+  height: calc(var(--u) * 3);
+  padding: 0 calc(var(--u) * 1.65);
+  border-radius: 999px;
+  border: 1.5px solid rgba(130, 190, 235, 0.55);
+  background: rgba(8, 26, 54, 0.35);
+  font-size: calc(var(--u) * 1.08);
+  font-weight: 500;
+  color: #fff;
+  transition: border-color 0.3s ease, background 0.3s ease;
+}
+.nav-cta:hover {
+  border-color: var(--cyan);
+  background: rgba(20, 60, 120, 0.45);
+}
+.ico-arrow {
+  width: 0.9em;
+  height: 0.9em;
+  flex: none;
+}
+
+/* ---------------- hero copy ---------------- */
+.copy {
+  position: absolute;
+  z-index: 5;
+  left: var(--pad);
+  top: calc(var(--ft) + var(--u) * 14.6);
+  width: calc(var(--u) * 46);
+}
+.eyebrow {
+  display: flex;
+  align-items: center;
+  gap: calc(var(--u) * 1.05);
+  margin: 0;
+  font-size: calc(var(--u) * 0.9);
+  font-weight: 600;
+  letter-spacing: 0.155em;
+  text-transform: uppercase;
+  line-height: 1;
+  color: rgba(255, 255, 255, 0.92);
+}
+.eyebrow i {
+  font-style: normal;
+  font-weight: 400;
+  color: #3f8cff;
+}
+.eyebrow-soft {
+  color: rgba(214, 228, 248, 0.66);
+}
+
+.headline {
+  margin: calc(var(--u) * 1.85) 0 0;
+  font-size: calc(var(--u) * 5.8);
+  line-height: 0.91;
+  font-weight: 400;
+  letter-spacing: -0.043em;
+  word-spacing: 0.04em;
+  color: #fff;
+}
+.hl-mask {
+  display: block;
+  overflow: hidden;
+  white-space: nowrap;
+  /* padding keeps descenders (g, y) and the full stop inside the mask */
+  padding: 0.04em 0.06em 0.17em 0;
+  margin: -0.04em -0.06em -0.17em 0;
+}
+.hl-line {
+  display: inline-block;
+  will-change: transform;
+}
+.headline em {
+  font-style: normal;
+  font-weight: 500;
+  color: var(--cyan);
+  background: linear-gradient(100deg, #7fe3f5 0%, #66d9ef 45%, #3fb4ef 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.lede {
+  margin: calc(var(--u) * 2.3) 0 0;
+  max-width: calc(var(--u) * 32.5);
+  font-size: calc(var(--u) * 1.32);
+  line-height: 1.36;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+  color: rgba(226, 235, 248, 0.86);
+}
+
+.cta {
+  display: inline-flex;
+  align-items: center;
+  gap: calc(var(--u) * 1.1);
+  height: calc(var(--u) * 3.05);
+  margin-top: calc(var(--u) * 2.25);
+  padding: 0 calc(var(--u) * 1.7) 0 calc(var(--u) * 1.75);
+  border-radius: 999px;
+  background: #fff;
+  color: var(--navy);
+  font-size: calc(var(--u) * 1.13);
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  box-shadow: 0 10px 30px rgba(0, 20, 60, 0.35);
+  transition: transform 0.35s cubic-bezier(0.2, 0.7, 0.2, 1), box-shadow 0.35s ease;
+}
+.cta:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 38px rgba(40, 120, 255, 0.35);
+}
+.nav-cta:focus-visible,
+.cta:focus-visible,
+.nav-link:focus-visible,
+.nav-logo:focus-visible {
+  outline: 2px solid var(--cyan);
+  outline-offset: 4px;
+}
+
+.model-credit {
+  position: absolute;
+  z-index: 11;
+  right: calc(var(--u) * 4.7);
+  bottom: calc(var(--u) * 1.4);
+  margin: 0;
+  font-size: max(10px, calc(var(--u) * 0.62));
+  letter-spacing: 0.02em;
+  color: rgba(200, 216, 240, 0.42);
+}
+.model-credit a {
+  color: rgba(200, 216, 240, 0.6);
+  text-decoration: underline;
+  text-decoration-color: rgba(200, 216, 240, 0.25);
+  text-underline-offset: 2px;
+}
+.model-credit a:hover {
+  color: var(--cyan);
+}
+
+/* pre-intro: hidden before GSAP takes over (no flash) */
+.preintro .nav [data-intro],
+.preintro .eyebrow,
+.preintro .lede,
+.preintro .cta,
+.preintro .atmo,
+.preintro .scene-layer {
+  opacity: 0;
+}
+.preintro .hl-line {
+  transform: translateY(115%);
+}

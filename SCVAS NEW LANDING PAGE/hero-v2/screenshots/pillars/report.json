@@ -1,0 +1,842 @@
+[
+ {
+  "size": "1920x1080",
+  "heroRest": {
+   "meanDiff": 0.04,
+   "changedPct": 0.05
+  },
+  "heroEnd": {
+   "meanDiff": 0.04,
+   "changedPct": 0.05
+  },
+  "reverse": {
+   "meanDiff": 0,
+   "changedPct": 0
+  },
+  "backTop": {
+   "meanDiff": 0.03,
+   "changedPct": 0
+  },
+  "perf": {
+   "avg": 25,
+   "p95": 49.3
+  },
+  "states": {
+   "s1": {
+    "titleOneLine": true,
+    "titlePx": 63,
+    "ledeBottom": 350,
+    "cards": [
+     {
+      "left": 672,
+      "right": 1248,
+      "top": 396,
+      "bottom": 914,
+      "opacity": 1,
+      "dim": 0,
+      "drawerOpen": 1,
+      "nameFits": true
+     },
+     {
+      "left": 758,
+      "right": 1162,
+      "top": 396,
+      "bottom": 759,
+      "opacity": 0,
+      "dim": 0,
+      "drawerOpen": 0,
+      "nameFits": true
+     },
+     {
+      "left": 758,
+      "right": 1162,
+      "top": 396,
+      "bottom": 759,
+      "opacity": 0,
+      "dim": 0,
+      "drawerOpen": 0,
+      "nameFits": true
+     }
+    ],
+    "inView": true,
+    "headClear": true,
+    "canvases": 3,
+    "focusTick": 0,
+    "p": [
+     0.57,
+     0,
+     0
+    ]
+   },
+   "s2": {
+    "titleOneLine": true,
+    "titlePx": 63,
+    "ledeBottom": 350,
+    "cards": [
+     {
+      "left": 217,
+      "right": 666,
+      "top": 396,
+      "bottom": 800,
+      "opacity": 1,
+      "dim": 0.5,
+      "drawerOpen": 0,
+      "nameFits": true
+     },
+     {
+      "left": 672,
+      "right": 1248,
+      "top": 396,
+      "bottom": 914,
+      "opacity": 1,
+      "dim": 0,
+      "drawerOpen": 1,
+      "nameFits": true
+     },
+     {
+      "left": 758,
+      "right": 1162,
+      "top": 396,
+      "bottom": 759,
+      "opacity": 0,
+      "dim": 0,
+      "drawerOpen": 0,
+      "nameFits": true
+     }
+    ],
+    "inView": true,
+    "headClear": true,
+    "canvases": 3,
+    "focusTick": 1,
+    "p": [
+     1,
+     0.54,
+     0
+    ]
+   },
+   "s3": {
+    "titleOneLine": true,
+    "titlePx": 63,
+    "ledeBottom": 350,
+    "cards": [
+     {
+      "left": 217,
+      "right": 666,
+      "top": 396,
+      "bottom": 800,
+      "opacity": 1,
+      "dim": 0.5,
+      "drawerOpen": 0,
+      "nameFits": true
+     },
+     {
+      "left": 735,
+      "right": 1185,
+      "top": 396,
+      "bottom": 800,
+      "opacity": 1,
+      "dim": 0.5,
+      "drawerOpen": 0,
+      "nameFits": true
+     },
+     {
+      "left": 1190,
+      "right": 1766,
+      "top": 396,
+      "bottom": 914,
+      "opacity": 1,
+      "dim": 0,
+      "drawerOpen": 1,
+      "nameFits": true
+     }
+    ],
+    "inView": true,
+    "headClear": true,
+    "canvases": 3,
+    "focusTick": 2,
+    "p": [
+     1,
+     1,
+     0.6
+    ]
+   },
+   "exit": {
+    "titleOneLine": true,
+    "titlePx": 63,
+    "ledeBottom": 350,
+    "cards": [
+     {
+      "left": 167,
+      "right": 662,
+      "top": 396,
+      "bottom": 842,
+      "opacity": 1,
+      "dim": 0,
+      "drawerOpen": 1,
+      "nameFits": true
+     },
+     {
+      "left": 712,
+      "right": 1208,
+      "top": 396,
+      "bottom": 842,
+      "opacity": 1,
+      "dim": 0,
+      "drawerOpen": 1,
+      "nameFits": true
+     },
+     {
+      "left": 1258,
+      "right": 1753,
+      "top": 396,
+      "bottom": 842,
+      "opacity": 1,
+      "dim": 0,
+      "drawerOpen": 1,
+      "nameFits": true
+     }
+    ],
+    "inView": true,
+    "headClear": true,
+    "canvases": 3,
+    "focusTick": 2,
+    "p": [
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  "errors": []
+ },
+ {
+  "size": "1728x892",
+  "heroRest": {
+   "meanDiff": 0,
+   "changedPct": 0
+  },
+  "heroEnd": {
+   "meanDiff": 0,
+   "changedPct": 0
+  },
+  "reverse": {
+   "meanDiff": 0,
+   "changedPct": 0
+  },
+  "backTop": {
+   "meanDiff": 0.11,
+   "changedPct": 0.22
+  },
+  "perf": {
+   "avg": 31.2,
+   "p95": 81.1
+  },
+  "states": {
+   "s1": {
+    "titleOneLine": true,
+    "titlePx": 52,
+    "ledeBottom": 289,
+    "cards": [
+     {
+      "left": 626,
+      "right": 1102,
+      "top": 327,
+      "bottom": 755,
+      "opacity": 1,
+      "dim": 0,
+      "drawerOpen": 1,
+      "nameFits": true
+     },
+     {
+      "left": 697,
+      "right": 1031,
+      "top": 327,
+      "bottom": 626,
+      "opacity": 0,
+      "dim": 0,
+      "drawerOpen": 0,
+      "nameFits": true
+     },
+     {
+      "left": 697,
+      "right": 1031,
+      "top": 327,
+      "bottom": 626,
+      "opacity": 0,
+      "dim": 0,
+      "drawerOpen": 0,
+      "nameFits": true
+     }
+    ],
+    "inView": true,
+    "headClear": true,
+    "canvases": 3,
+    "focusTick": 0,
+    "p": [
+     0.57,
+     0,
+     0
+    ]
+   },
+   "s2": {
+    "titleOneLine": true,
+    "titlePx": 52,
+    "ledeBottom": 289,
+    "cards": [
+     {
+      "left": 250,
+      "right": 621,
+      "top": 327,
+      "bottom": 661,
+      "opacity": 1,
+      "dim": 0.5,
+      "drawerOpen": 0,
+      "nameFits": true
+     },
+     {
+      "left": 626,
+      "right": 1102,
+      "top": 327,
+      "bottom": 755,
+      "opacity": 1,
+      "dim": 0,
+      "drawerOpen": 1,
+      "nameFits": true
+     },
+     {
+      "left": 697,
+      "right": 1031,
+      "top": 327,
+      "bottom": 626,
+      "opacity": 0,
+      "dim": 0,
+      "drawerOpen": 0,
+      "nameFits": true
+     }
+    ],
+    "inView": true,
+    "headClear": true,
+    "canvases": 3,
+    "focusTick": 1,
+    "p": [
+     1,
+     0.54,
+     0
+    ]
+   },
+   "s3": {
+    "titleOneLine": true,
+    "titlePx": 52,
+    "ledeBottom": 289,
+    "cards": [
+     {
+      "left": 250,
+      "right": 621,
+      "top": 327,
+      "bottom": 661,
+      "opacity": 1,
+      "dim": 0.5,
+      "drawerOpen": 0,
+      "nameFits": true
+     },
+     {
+      "left": 678,
+      "right": 1050,
+      "top": 327,
+      "bottom": 661,
+      "opacity": 1,
+      "dim": 0.5,
+      "drawerOpen": 0,
+      "nameFits": true
+     },
+     {
+      "left": 1054,
+      "right": 1530,
+      "top": 327,
+      "bottom": 755,
+      "opacity": 1,
+      "dim": 0,
+      "drawerOpen": 1,
+      "nameFits": true
+     }
+    ],
+    "inView": true,
+    "headClear": true,
+    "canvases": 3,
+    "focusTick": 2,
+    "p": [
+     1,
+     1,
+     0.6
+    ]
+   },
+   "exit": {
+    "titleOneLine": true,
+    "titlePx": 52,
+    "ledeBottom": 289,
+    "cards": [
+     {
+      "left": 209,
+      "right": 618,
+      "top": 327,
+      "bottom": 695,
+      "opacity": 1,
+      "dim": 0,
+      "drawerOpen": 1,
+      "nameFits": true
+     },
+     {
+      "left": 659,
+      "right": 1069,
+      "top": 327,
+      "bottom": 695,
+      "opacity": 1,
+      "dim": 0,
+      "drawerOpen": 1,
+      "nameFits": true
+     },
+     {
+      "left": 1110,
+      "right": 1519,
+      "top": 327,
+      "bottom": 695,
+      "opacity": 1,
+      "dim": 0,
+      "drawerOpen": 1,
+      "nameFits": true
+     }
+    ],
+    "inView": true,
+    "headClear": true,
+    "canvases": 3,
+    "focusTick": 2,
+    "p": [
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  "errors": []
+ },
+ {
+  "size": "1440x900",
+  "heroRest": {
+   "meanDiff": 0.08,
+   "changedPct": 0.06
+  },
+  "heroEnd": {
+   "meanDiff": 29.16,
+   "changedPct": 36.24
+  },
+  "reverse": {
+   "meanDiff": 0,
+   "changedPct": 0
+  },
+  "backTop": {
+   "meanDiff": 0.02,
+   "changedPct": 0
+  },
+  "perf": {
+   "avg": 21.1,
+   "p95": 31.7
+  },
+  "states": {
+   "s1": {
+    "titleOneLine": true,
+    "titlePx": 48,
+    "ledeBottom": 307,
+    "cards": [
+     {
+      "left": 504,
+      "right": 936,
+      "top": 342,
+      "bottom": 731,
+      "opacity": 1,
+      "dim": 0,
+      "drawerOpen": 1,
+      "nameFits": true
+     },
+     {
+      "left": 569,
+      "right": 871,
+      "top": 342,
+      "bottom": 614,
+      "opacity": 0,
+      "dim": 0,
+      "drawerOpen": 0,
+      "nameFits": true
+     },
+     {
+      "left": 569,
+      "right": 871,
+      "top": 342,
+      "bottom": 614,
+      "opacity": 0,
+      "dim": 0,
+      "drawerOpen": 0,
+      "nameFits": true
+     }
+    ],
+    "inView": true,
+    "headClear": true,
+    "canvases": 3,
+    "focusTick": 0,
+    "p": [
+     0.57,
+     0,
+     0
+    ]
+   },
+   "s2": {
+    "titleOneLine": true,
+    "titlePx": 48,
+    "ledeBottom": 307,
+    "cards": [
+     {
+      "left": 163,
+      "right": 500,
+      "top": 342,
+      "bottom": 645,
+      "opacity": 1,
+      "dim": 0.5,
+      "drawerOpen": 0,
+      "nameFits": true
+     },
+     {
+      "left": 504,
+      "right": 936,
+      "top": 342,
+      "bottom": 731,
+      "opacity": 1,
+      "dim": 0,
+      "drawerOpen": 1,
+      "nameFits": true
+     },
+     {
+      "left": 569,
+      "right": 871,
+      "top": 342,
+      "bottom": 614,
+      "opacity": 0,
+      "dim": 0,
+      "drawerOpen": 0,
+      "nameFits": true
+     }
+    ],
+    "inView": true,
+    "headClear": true,
+    "canvases": 3,
+    "focusTick": 1,
+    "p": [
+     1,
+     0.54,
+     0
+    ]
+   },
+   "s3": {
+    "titleOneLine": true,
+    "titlePx": 48,
+    "ledeBottom": 307,
+    "cards": [
+     {
+      "left": 163,
+      "right": 500,
+      "top": 342,
+      "bottom": 645,
+      "opacity": 1,
+      "dim": 0.5,
+      "drawerOpen": 0,
+      "nameFits": true
+     },
+     {
+      "left": 552,
+      "right": 888,
+      "top": 342,
+      "bottom": 645,
+      "opacity": 1,
+      "dim": 0.5,
+      "drawerOpen": 0,
+      "nameFits": true
+     },
+     {
+      "left": 893,
+      "right": 1325,
+      "top": 342,
+      "bottom": 731,
+      "opacity": 1,
+      "dim": 0,
+      "drawerOpen": 1,
+      "nameFits": true
+     }
+    ],
+    "inView": true,
+    "headClear": true,
+    "canvases": 3,
+    "focusTick": 2,
+    "p": [
+     1,
+     1,
+     0.6
+    ]
+   },
+   "exit": {
+    "titleOneLine": true,
+    "titlePx": 48,
+    "ledeBottom": 307,
+    "cards": [
+     {
+      "left": 125,
+      "right": 497,
+      "top": 342,
+      "bottom": 676,
+      "opacity": 1,
+      "dim": 0,
+      "drawerOpen": 1,
+      "nameFits": true
+     },
+     {
+      "left": 534,
+      "right": 906,
+      "top": 342,
+      "bottom": 676,
+      "opacity": 1,
+      "dim": 0,
+      "drawerOpen": 1,
+      "nameFits": true
+     },
+     {
+      "left": 943,
+      "right": 1315,
+      "top": 342,
+      "bottom": 676,
+      "opacity": 1,
+      "dim": 0,
+      "drawerOpen": 1,
+      "nameFits": true
+     }
+    ],
+    "inView": true,
+    "headClear": true,
+    "canvases": 3,
+    "focusTick": 2,
+    "p": [
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  "errors": []
+ },
+ {
+  "size": "1366x768",
+  "heroRest": {
+   "meanDiff": 0.07,
+   "changedPct": 0.08
+  },
+  "heroEnd": {
+   "meanDiff": 0.07,
+   "changedPct": 0.08
+  },
+  "reverse": {
+   "meanDiff": 0,
+   "changedPct": 0
+  },
+  "backTop": {
+   "meanDiff": 0.2,
+   "changedPct": 0.46
+  },
+  "perf": {
+   "avg": 19.6,
+   "p95": 25.9
+  },
+  "states": {
+   "s1": {
+    "titleOneLine": true,
+    "titlePx": 45,
+    "ledeBottom": 249,
+    "cards": [
+     {
+      "left": 478,
+      "right": 888,
+      "top": 281,
+      "bottom": 650,
+      "opacity": 1,
+      "dim": 0,
+      "drawerOpen": 1,
+      "nameFits": true
+     },
+     {
+      "left": 540,
+      "right": 826,
+      "top": 281,
+      "bottom": 539,
+      "opacity": 0,
+      "dim": 0,
+      "drawerOpen": 0,
+      "nameFits": true
+     },
+     {
+      "left": 540,
+      "right": 826,
+      "top": 281,
+      "bottom": 539,
+      "opacity": 0,
+      "dim": 0,
+      "drawerOpen": 0,
+      "nameFits": true
+     }
+    ],
+    "inView": true,
+    "headClear": true,
+    "canvases": 3,
+    "focusTick": 0,
+    "p": [
+     0.57,
+     0,
+     0
+    ]
+   },
+   "s2": {
+    "titleOneLine": true,
+    "titlePx": 45,
+    "ledeBottom": 249,
+    "cards": [
+     {
+      "left": 155,
+      "right": 474,
+      "top": 281,
+      "bottom": 569,
+      "opacity": 1,
+      "dim": 0.5,
+      "drawerOpen": 0,
+      "nameFits": true
+     },
+     {
+      "left": 478,
+      "right": 888,
+      "top": 281,
+      "bottom": 650,
+      "opacity": 1,
+      "dim": 0,
+      "drawerOpen": 1,
+      "nameFits": true
+     },
+     {
+      "left": 540,
+      "right": 826,
+      "top": 281,
+      "bottom": 539,
+      "opacity": 0,
+      "dim": 0,
+      "drawerOpen": 0,
+      "nameFits": true
+     }
+    ],
+    "inView": true,
+    "headClear": true,
+    "canvases": 3,
+    "focusTick": 1,
+    "p": [
+     1,
+     0.54,
+     0
+    ]
+   },
+   "s3": {
+    "titleOneLine": true,
+    "titlePx": 45,
+    "ledeBottom": 249,
+    "cards": [
+     {
+      "left": 155,
+      "right": 474,
+      "top": 281,
+      "bottom": 569,
+      "opacity": 1,
+      "dim": 0.5,
+      "drawerOpen": 0,
+      "nameFits": true
+     },
+     {
+      "left": 523,
+      "right": 843,
+      "top": 281,
+      "bottom": 569,
+      "opacity": 1,
+      "dim": 0.5,
+      "drawerOpen": 0,
+      "nameFits": true
+     },
+     {
+      "left": 847,
+      "right": 1256,
+      "top": 281,
+      "bottom": 650,
+      "opacity": 1,
+      "dim": 0,
+      "drawerOpen": 1,
+      "nameFits": true
+     }
+    ],
+    "inView": true,
+    "headClear": true,
+    "canvases": 3,
+    "focusTick": 2,
+    "p": [
+     1,
+     1,
+     0.6
+    ]
+   },
+   "exit": {
+    "titleOneLine": true,
+    "titlePx": 45,
+    "ledeBottom": 249,
+    "cards": [
+     {
+      "left": 119,
+      "right": 471,
+      "top": 281,
+      "bottom": 598,
+      "opacity": 1,
+      "dim": 0,
+      "drawerOpen": 1,
+      "nameFits": true
+     },
+     {
+      "left": 507,
+      "right": 859,
+      "top": 281,
+      "bottom": 598,
+      "opacity": 1,
+      "dim": 0,
+      "drawerOpen": 1,
+      "nameFits": true
+     },
+     {
+      "left": 895,
+      "right": 1247,
+      "top": 281,
+      "bottom": 598,
+      "opacity": 1,
+      "dim": 0,
+      "drawerOpen": 1,
+      "nameFits": true
+     }
+    ],
+    "inView": true,
+    "headClear": true,
+    "canvases": 3,
+    "focusTick": 2,
+    "p": [
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  "errors": []
+ }
+]

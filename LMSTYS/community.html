@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Community · LMSTYS</title>
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28'%3E%3Crect width='28' height='28' rx='8' fill='%230F1013'/%3E%3Cpath d='M7 20h4v-4h4v-4h3' fill='none' stroke='%23fff' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='20.6' cy='8.4' r='2.5' fill='%236A80FF'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="sections.css"><link rel="stylesheet" href="app.css">
+</head>
+<body class="app" data-page="community">
+  <div id="appNav"></div>
+  <main class="app-main" id="main">
+    <div class="container">
+      <div class="page-head">
+        <div>
+          <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span>/</span><span>Community</span></nav>
+          <h1 class="display">You’re not <em>the only one.</em></h1>
+          <p class="lede">Live rooms, discussions and solutions shared by people who’ve been stuck in the same phone tree.</p>
+        </div>
+        <span class="demo-tag">Simulated members and messages</span>
+      </div>
+      <div class="cm">
+        <aside class="cm-side" id="cmRooms">
+          <p class="dp-h">Live rooms</p>
+          <button type="button" class="cm-room is-on" data-room="billing"># billing-disputes<b>128</b></button>
+          <button type="button" class="cm-room" data-room="delivery"># missing-deliveries<b>86</b></button>
+          <button type="button" class="cm-room" data-room="travel"># airline-claims<b>64</b></button>
+          <p class="dp-h">House rules</p>
+          <p class="cm-guide t-muted">Be kind, be specific, and never post account numbers or personal details.</p>
+        </aside>
+        <div class="cm-main">
+          <div class="com-card lchat" id="cmChat" data-room="billing">
+            <div class="lchat__head"><span class="lchat__live"><i></i>Live</span><p class="lchat__room">#billing-disputes</p><span class="lchat__on"><b>128</b> online · demo</span></div>
+            <div class="lchat__list" aria-live="polite"></div>
+            <p class="lchat__typing"></p>
+            <form class="lchat__form" autocomplete="off"><input type="text" placeholder="Share what happened…" aria-label="Message the room"><button type="submit" aria-label="Send"><svg class="i"><use href="#i-send"/></svg></button></form>
+          </div>
+          <section class="panel">
+            <div class="panel__h"><h2>Discussions</h2></div>
+            <form class="cm-new" id="cmNew" autocomplete="off"><label class="sr-only" for="cmNewT">Discussion title</label><input id="cmNewT" type="text" placeholder="Start a discussion — what happened?"><button class="btn btn--ink btn--sm" type="submit">Post</button></form>
+            <div class="cm-topics" id="cmTopics" role="group" aria-label="Filter by topic"></div>
+            <div class="cm-threads" id="cmThreads"></div>
+          </section>
+        </div>
+        <aside class="cm-right">
+          <div class="com-card com-solutions">
+            <p class="com-side-h">Shared solutions</p>
+            <ol>
+              <li><span class="com-solutions__n">1</span><p>Ask “Who can approve this?” instead of “Can you approve this?”</p><small>92% helpful · demo</small></li>
+              <li><span class="com-solutions__n">2</span><p>Get a reference number before you hang up. Every time.</p><small>89% helpful · demo</small></li>
+              <li><span class="com-solutions__n">3</span><p>Follow every call with a short written recap.</p><small>87% helpful · demo</small></li>
+            </ol>
+          </div>
+          <article class="com-card com-story">
+            <span class="pill pill--ok pill--sm"><span class="dot"></span>Resolved · $612.40 reimbursed</span>
+            <h3 class="com-title com-title--sm">Four days without my luggage. Here’s the letter that got the airline to pay.</h3>
+            <div class="com-foot"><span class="com-author"><span class="avatar avatar--xs" style="--h:340">AB</span>Aisha B.</span><button type="button" class="vote vote--sm" aria-pressed="false" data-n="96"><svg class="i"><use href="#i-up"/></svg><span>96</span></button><button type="button" class="share-btn" data-share="Four days without my luggage. Here’s the letter that got the airline to pay." data-kind="story" aria-label="Share"><svg class="i"><use href="#i-share"/></svg><span>Share</span></button></div>
+          </article>
+          <div class="ap-free"><b>Free for consumers at launch</b>Joining rooms and posting discussions costs nothing.</div>
+        </aside>
+      </div>
+    </div>
+  </main>
+  <div id="appFoot"></div>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,4 @@
+GSAP (gsap@3.15.1) is distributed under the GreenSock "Standard No Charge" license.
+All GSAP plugins (ScrollTrigger, SplitText, Observer, etc.) are free for commercial use.
+Full text: https://gsap.com/standard-license
+The npm package ships no LICENSE file; this note records the licence that applies.

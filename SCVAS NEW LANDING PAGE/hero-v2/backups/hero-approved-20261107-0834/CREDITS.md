@@ -1,0 +1,42 @@
+# Credits & licensing
+
+## 3D model
+
+**"Building Modern Glass"** by **overfota1988**
+Source: https://sketchfab.com/3d-models/building-modern-glass-1f79bf7c0d2c4d55b9958596543411a8
+Author profile: https://sketchfab.com/overfota1988
+License: **Creative Commons Attribution 4.0 (CC BY 4.0)** — https://creativecommons.org/licenses/by/4.0/
+
+Verified via the Sketchfab public API on 2026-11-07: license "CC Attribution",
+downloadable, 25,222 vertices / 47,332 faces, 21 materials, 0 textures, no animation.
+
+Original download (glTF, as received from Sketchfab, incl. license.txt):
+`assets-src/sketchfab-building-modern-glass/`
+
+What the model contains: glass curtain walls, mullions, composite façade
+panels, floors, roofs, interior walls, doors, a staircase (treads/risers,
+supports) and glass balustrades. It has no textures, furniture, planting or
+light fixtures.
+
+Changes made for this website:
+- Optimized with gltf-transform (dedup, weld, prune, meshopt compression;
+  no simplification) → `public/models/building-modern-glass.glb` (3.52 MB → 626 KB).
+- All 21 original grey materials replaced at runtime by name: transparent
+  reflective glass, dark anodized metal frames, luminous warm ceilings.
+- Scaled, rotated and placed in the scene.
+
+Created for the website, not part of the model: warm interior point lights,
+reflective water, light spill on the water, sky arc, atmosphere and fog.
+
+Attribution is shown in the hero (bottom-right credit line), as required by
+CC BY 4.0.
+
+## Brand
+
+SCAS Advisory logo retrieved from https://www.scasadvisory.com/ (official
+asset). The reversed (white-text) variant on dark backgrounds keeps the
+official mark colours; only the wordmark is rendered white for contrast.
+
+## Fonts
+
+Manrope — SIL Open Font License 1.1 (via @fontsource-variable/manrope).

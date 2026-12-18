@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Bridge to Atlantis · Echo Featherston</title>
+  <meta name="description" content="Bridge to Atlantis: a digital sanctuary for the authentic optical photography of Echo Featherston. Spectral light, spiritual exploration and multidimensional art.">
+  <meta name="theme-color" content="#07070A">
+  <meta property="og:title" content="Bridge to Atlantis · Echo Featherston">
+  <meta property="og:description" content="A digital sanctuary for authentic optical photography.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/sofia-sans-condensed-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/inter-latin-200-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/video/hero-poster.jpg?v=3" as="image">
+  <link rel="preload" href="/fonts/spline-sans-mono-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <script>if ("scrollRestoration" in history) history.scrollRestoration = "manual";</script>
+  <link rel="stylesheet" href="/src/styles/main.css">
+</head>
+<body>
+  <a class="skip" href="#hero">Skip to content</a>
+
+
+  <div class="cursor" id="cursor" aria-hidden="true"></div>
+
+  <header class="site-header" id="header">
+    <div class="navbar">
+      <a class="brand" href="#hero" data-scroll aria-label="Bridge to Atlantis, back to top">
+        <span class="brand__name">Bridge to Atlantis</span>
+      </a>
+      <nav class="nav" id="nav" aria-label="Main">
+        <i class="nav__pill" id="navPill" aria-hidden="true"></i>
+        <a href="#hero" data-scroll>Home</a>
+        <a href="#manifesto" data-scroll>Practice</a>
+        <a href="#sanctuary" data-scroll>Gallery</a>
+        <a href="#pathways" data-scroll>Pathways</a>
+        <a href="#matrix" data-scroll>Matrix</a>
+        <a href="#artist" data-scroll>Artist</a>
+        <a href="#record" data-scroll>Record</a>
+        <span class="nav__actions-m">
+          <a class="nav-btn nav-btn--ghost" href="#enquire" data-scroll data-intent="membership">Membership</a>
+          <a class="nav-btn nav-btn--solid nav__enquire" href="#enquire" data-scroll>Enquire</a>
+        </span>
+      </nav>
+      <div class="nav-actions">
+        <a class="nav-btn nav-btn--ghost" href="#enquire" data-scroll data-intent="membership" data-cursor>Membership</a>
+        <a class="nav-btn nav-btn--solid" href="#enquire" data-scroll data-cursor>Enquire</a>
+      </div>
+      <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu"><i></i><i></i></button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- 01 · Hero -->
+    <section class="hero" id="hero" aria-labelledby="heroTitle">
+      <!-- Decorative motion only, not artwork by Echo Featherston.
+           Source: "Light Reflections Through Glass", Pexels (Pexels License, free commercial use)
+           https://www.pexels.com/video/6585633/ · re-encoded as an 11 s forward-and-back loop (original speed and colour) -->
+      <div class="hero__media" aria-hidden="true">
+        <video class="hero__video" id="heroVideo" autoplay muted loop playsinline preload="auto" poster="/video/hero-poster.jpg?v=3" disablepictureinpicture>
+          <source src="/video/hero-720.mp4?v=3" type="video/mp4" media="(max-width: 900px)">
+          <source src="/video/hero-1080.mp4?v=3" type="video/mp4">
+        </video>
+        <i class="hero__scrim"></i>
+        <i class="hero__fade"></i>
+      </div>
+      <div class="hero__copy">
+        <h1 class="hero__title" id="heroTitle"><span class="hero__line">Beyond</span> <span class="hero__line">the</span> <span class="hero__line">Visible</span></h1>
+        <p class="hero__sub">Where light becomes<br>a language of the soul.</p>
+        <a class="hero__cta" href="#sanctuary" data-scroll data-cursor>Explore the collection</a>
+      </div>
+      <div class="hero__count"><span id="heroIdx">01</span><i class="hero__bar"><b id="heroBar"></b></i></div>
+      <ul class="hero__tags"><li>Optical photography</li><li>Spectral light</li><li>Echo Featherston</li></ul>
+    </section>
+
+    <!-- 03 · Manifesto (pinned, buoyant words) -->
+    <section class="manifesto" id="manifesto" aria-label="Manifesto">
+      <div class="manifesto__pin">
+        <span class="label manifesto__label">The practice</span>
+        <p class="manifesto__words" id="floatWords"></p>
+      </div>
+    </section>
+
+    <!-- 04 · The Sanctuary: an editorial gallery wall -->
+    <section class="sanctuary" id="sanctuary" aria-labelledby="sanctTitle">
+      <header class="sanctuary__head">
+        <div class="sanctuary__heading">
+          <span class="label">The Sanctuary · free gallery</span>
+          <h2 class="sanctuary__title" id="sanctTitle">Enter the <em>Chamber</em></h2>
+        </div>
+        <div class="sanctuary__aside">
+          <p class="sanctuary__lede">A quiet room of light. Select any work to view it in full.</p>
+          <p class="label"><span id="workTotal">12</span> works · free to view</p>
+        </div>
+      </header>
+      <div class="reel" id="reel"><ul class="reel__track" id="wall"></ul></div>
+      <p class="sanctuary__note label">Photographs are shown unaltered.</p>
+    </section>
+
+    <!-- 05 · Pathways (business model) -->
+    <section class="pathways" id="pathways" aria-labelledby="pathTitle">
+      <div class="section-head">
+        <h2 id="pathTitle" class="section-title">Pathways</h2>
+        <p class="label">Five ways in, from open access to bespoke work</p>
+      </div>
+      <div class="pathways__cols" id="pathCols"></div>
+    </section>
+
+    <!-- 06 · Optical Matrix (teaser) -->
+    <section class="matrix" id="matrix" aria-labelledby="matrixTitle">
+      <div class="matrix__pin">
+        <canvas class="matrix__grid" id="matrixCanvas" aria-hidden="true"></canvas>
+        <div class="matrix__pulse" aria-hidden="true"></div>
+        <div class="matrix__content">
+          <span class="label">A future concept · in development</span>
+          <h2 class="matrix__title" id="matrixTitle">The Optical <em>Matrix</em></h2>
+          <form class="inline-form" id="matrixForm" novalidate>
+            <label class="sr" for="matrixEmail">Email address</label>
+            <input id="matrixEmail" name="email" type="email" autocomplete="email" placeholder="Your email" required>
+            <input type="hidden" name="intent" value="optical-matrix">
+            <button type="submit" class="pill-btn" data-cursor>Register interest</button>
+            <p class="form-msg label" role="status"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- 07 · The artist -->
+    <section class="artist" id="artist" aria-labelledby="artistTitle">
+      <h2 class="artist__title" id="artistTitle">The Artist</h2>
+      <div class="artist__grid">
+        <div class="artist__copy">
+          <p class="label">Echo Featherston</p>
+          <div class="artist__block"><h3 class="label">Practice</h3><p>Echo's practice centres on authentic optical photography: spectral light, reflection and refraction captured directly in camera.</p></div>
+          <div class="artist__block"><h3 class="label">Process</h3><p>Each image is made with light, lenses, glass and time. No generative tools and no digital manipulation are used to create the works.</p></div>
+          <div class="artist__block"><h3 class="label">Philosophy</h3><p>Photography as a bridge between the visible and the felt: a way of seeing more than one dimension at once.</p></div>
+        </div>
+        <figure class="artist__portrait art" data-kind="stock">
+          <picture>
+            <source type="image/avif" srcset="/artwork/ST-PORTRAIT-960.avif?v=2 960w, /artwork/ST-PORTRAIT-1600.avif?v=2 1600w" sizes="(min-width: 900px) 30vw, 80vw">
+            <img src="/artwork/ST-PORTRAIT-960.webp?v=2" srcset="/artwork/ST-PORTRAIT-960.webp?v=2 960w, /artwork/ST-PORTRAIT-1600.webp?v=2 1600w" sizes="(min-width: 900px) 30vw, 80vw" width="1284" height="1600" alt="Portrait of a woman with prism light across her face" loading="lazy" decoding="async">
+          </picture>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 08 · Record -->
+    <section class="record" id="record" aria-labelledby="recordTitle">
+      <div class="section-head">
+        <h2 id="recordTitle" class="section-title">Record</h2>
+        <p class="label">Exhibitions, installations, publications</p>
+      </div>
+      <div class="record__grid">
+        <ul class="record__list" id="recordList"></ul>
+        <div class="record__stack" id="recordStack" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <!-- 09 · Enquire -->
+    <section class="enquire" id="enquire" aria-labelledby="enqTitle">
+      <h2 class="enquire__title" id="enqTitle">Light finds those who <em>seek it</em></h2>
+      <form class="enquire__form" id="enquireForm" novalidate>
+        <fieldset class="pills">
+          <legend class="label">I'm interested in</legend>
+          <label><input type="radio" name="intent" value="membership" checked><span>Membership</span></label>
+          <label><input type="radio" name="intent" value="collect"><span>Collect</span></label>
+          <label><input type="radio" name="intent" value="installation"><span>Installation</span></label>
+          <label><input type="radio" name="intent" value="matrix"><span>Optical Matrix</span></label>
+          <label><input type="radio" name="intent" value="other"><span>Other</span></label>
+        </fieldset>
+        <div class="fields">
+          <label class="field"><span class="label">Name</span><input name="name" id="fName" autocomplete="name" required></label>
+          <label class="field"><span class="label">Email</span><input name="email" id="fEmail" type="email" autocomplete="email" required></label>
+          <label class="field field--wide"><span class="label">Message</span><textarea name="message" id="fMsg" rows="3"></textarea></label>
+        </div>
+        <button type="submit" class="pill-btn pill-btn--solid" data-cursor>Send enquiry <span aria-hidden="true">↗</span></button>
+        <p class="form-msg label" role="status"></p>
+      </form>
+    </section>
+  </main>
+  <dialog class="lightbox" id="lightbox" aria-label="Artwork viewer">
+    <figure class="lightbox__fig">
+      <img id="lbImg" alt="">
+      <figcaption class="lightbox__cap">
+        <span class="label" id="lbIdx">01</span>
+        <span class="lightbox__title" id="lbTitle"></span>
+        <span class="label" id="lbSeries"></span>
+      </figcaption>
+    </figure>
+    <button class="lightbox__btn lightbox__close label" id="lbClose" type="button" aria-label="Close">Close ✕</button>
+    <button class="lightbox__btn lightbox__prev" id="lbPrev" type="button" aria-label="Previous work">←</button>
+    <button class="lightbox__btn lightbox__next" id="lbNext" type="button" aria-label="Next work">→</button>
+  </dialog>
+
+  <footer class="site-footer">
+    <div class="footer__line" aria-hidden="true"></div>
+    <p class="footer__mark" aria-hidden="true">Bridge to <span>Atlantis</span></p>
+    <div class="footer__row label">
+      <span id="clock" hidden></span>
+      <nav class="footer__links" aria-label="Footer">
+        <a href="#sanctuary" data-scroll>Gallery</a><a href="#pathways" data-scroll>Pathways</a><a href="#artist" data-scroll>Artist</a><a href="#enquire" data-scroll>Enquire</a>
+      </nav>
+      <span id="socials"></span>
+    </div>
+    <div class="footer__row label footer__legal">
+      <span>© <span id="year"></span> Echo Featherston · Bridge to Atlantis · Original works, all rights reserved</span>
+    </div>
+  </footer>
+
+  <script>
+    // Opened by double-clicking the file: browsers block modules, fonts and WebGL textures on file://.
+    if (location.protocol === 'file:') document.addEventListener('DOMContentLoaded', function () {
+      document.body.innerHTML = '<div style="position:fixed;inset:0;display:grid;place-items:center;background:#07070A;color:#E9E8EE;font:16px/1.6 Georgia,serif;padding:24px;text-align:center"><div style="max-width:560px"><h1 style="font-weight:300;font-size:40px;margin:0 0 16px">Bridge to Atlantis</h1><p>This page must be opened through a local web server, not as a file.</p><p>Double-click <b>start-site.bat</b> in the project folder, or run <code>npm run dev</code>, then open <b>http://localhost:5179</b>.</p></div></div>';
+    });
+  </script>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

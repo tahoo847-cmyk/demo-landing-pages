@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI Assistant · LMSTYS</title>
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28'%3E%3Crect width='28' height='28' rx='8' fill='%230F1013'/%3E%3Cpath d='M7 20h4v-4h4v-4h3' fill='none' stroke='%23fff' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='20.6' cy='8.4' r='2.5' fill='%236A80FF'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="sections.css"><link rel="stylesheet" href="app.css">
+</head>
+<body class="app" data-page="assistant">
+  <div id="appNav"></div>
+  <main class="app-main" id="main">
+    <div class="container">
+      <div class="page-head">
+        <div>
+          <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span>/</span><span>AI Assistant</span></nav>
+          <h1 class="display">Know what to say. <em>Know where to go.</em></h1>
+          <p class="lede">Describe what happened in your own words. The assistant finds the company, the issue and the team that can actually resolve it.</p>
+        </div>
+        <span class="demo-tag">Simulated responses · no real AI</span>
+      </div>
+      <div class="ap">
+        <aside class="ap-side">
+          <button class="btn btn--ink btn--block" id="apNew" type="button"><svg class="i"><use href="#i-plus"/></svg>New conversation</button>
+          <p class="dp-h">Try a sample complaint</p>
+          <button type="button" class="ap-prompt" data-prompt="Verizon charged me a $35 upgrade fee twice on my October bill, and the credit the chat agent promised never appeared.">Verizon charged me a $35 upgrade fee twice…</button>
+          <button type="button" class="ap-prompt" data-prompt="My Amazon package was marked delivered 5 days ago but never arrived. It cost $348.">Amazon package marked delivered but missing…</button>
+          <button type="button" class="ap-prompt" data-prompt="Delta delayed my bag for 4 days and I spent $612.40 on essentials. No reply to my claim.">Delta delayed my bag for 4 days…</button>
+          <button type="button" class="ap-prompt" data-prompt="My Xfinity internet has been out for 6 days and two technicians didn't show up. I pay $89.99 a month.">Xfinity outage for 6 days…</button>
+          <p class="dp-h">Your open cases</p>
+          <a class="cp-sim" href="dashboard.html"><span class="lg lg--sm" data-d="xfinity.com" data-n="Xfinity"></span><span>Outage credit</span><b>L3</b></a>
+          <a class="cp-sim" href="dashboard.html"><span class="lg lg--sm" data-d="bestbuy.com" data-n="Best Buy"></span><span>Damaged item refund</span><b>L2</b></a>
+        </aside>
+        <div class="win asst-app ap-chat">
+          <div class="win__bar">
+            <span class="win__dots"><i></i><i></i><i></i></span>
+            <span class="asst-app__title"><span class="ai__icon"><svg viewBox="0 0 24 24"><path d="M12 3l1.9 5.6L19.5 10.5l-5.6 1.9L12 18l-1.9-5.6L4.5 10.5l5.6-1.9z"/></svg></span>LMSTYS Assistant</span>
+            <span class="pill pill--ok pill--sm asst-app__state"><span class="dot"></span>Demo</span>
+          </div>
+          <div class="asst-thread" id="apThread" aria-live="polite"></div>
+          <form class="asst-input" id="apForm" autocomplete="off">
+            <label class="sr-only" for="apQ">Describe your issue</label>
+            <input id="apQ" type="text" placeholder="Describe what happened…">
+            <button type="submit" aria-label="Send"><svg class="i"><use href="#i-send"/></svg></button>
+          </form>
+        </div>
+        <aside class="ap-route">
+          <div class="panel" id="apRoute" aria-live="polite"></div>
+          <div class="ap-free"><b>Free for consumers at launch</b>Routing, scripts and document drafts cost nothing during launch.</div>
+        </aside>
+      </div>
+    </div>
+  </main>
+  <div id="appFoot"></div>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

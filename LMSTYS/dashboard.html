@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dashboard · LMSTYS</title>
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28'%3E%3Crect width='28' height='28' rx='8' fill='%230F1013'/%3E%3Cpath d='M7 20h4v-4h4v-4h3' fill='none' stroke='%23fff' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='20.6' cy='8.4' r='2.5' fill='%236A80FF'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="sections.css"><link rel="stylesheet" href="app.css">
+</head>
+<body class="app" data-page="dashboard">
+  <div id="appNav"></div>
+  <main class="app-main" id="main">
+    <div class="container">
+      <div class="page-head">
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span>/</span><span>Dashboard</span></nav>
+        <span class="demo-tag">Demo account · sample cases</span>
+      </div>
+      <div class="dash dash--page" id="dash">
+        <aside class="dash-side">
+          <a class="dash-brand logo" href="index.html" aria-label="LMSTYS — home"><svg class="logo__mark" viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="8" fill="#0F1013"/><path d="M7 20h4v-4h4v-4h3" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="20.6" cy="8.4" r="2.5" fill="#6A80FF"/></svg><span class="logo__word">lmstys</span></a>
+          <a class="dash-new" href="assistant.html" style="text-decoration:none"><svg class="i"><use href="#i-plus"/></svg>New case</a>
+          <nav class="dash-nav" aria-label="Dashboard">
+            <a class="is-on" href="dashboard.html" aria-current="page"><svg class="i"><use href="#i-grid"/></svg>Overview</a>
+            <a href="#dbRows"><svg class="i"><use href="#i-folder"/></svg>Cases<b>5</b></a>
+            <a href="documents.html"><svg class="i"><use href="#i-doc"/></svg>Documents<b>9</b></a>
+            <a href="assistant.html"><svg class="i"><use href="#i-msg"/></svg>Assistant</a>
+            <a href="community.html"><svg class="i"><use href="#i-users"/></svg>Community</a>
+            <a href="company.html"><svg class="i"><use href="#i-search"/></svg>Companies</a>
+          </nav>
+          <div class="dash-tip"><p class="t-mono">Tip</p><p>Cases with a written recap after each call resolve faster. Upload yours under Documents.</p></div>
+          <div class="dash-me"><span class="avatar avatar--sm" style="--h:220">MC</span><div><p>Maya Chen</p><p>Free plan</p></div></div>
+        </aside>
+        <div class="dash-main">
+          <header class="dash-top">
+            <div><p class="dash-top__t">Good morning, Maya</p><p class="dash-top__s">Tuesday, December 9 · demo account</p></div>
+            <label class="dash-search"><svg class="i"><use href="#i-search"/></svg><input type="search" placeholder="Search cases, companies, documents…" aria-label="Search dashboard"></label>
+            <button type="button" class="dash-icon" id="dashBell" aria-haspopup="true" aria-expanded="false" aria-label="Notifications"><svg class="i"><use href="#i-bell"/></svg><span class="dash-badge" id="dashBadge">2</span></button>
+            <button type="button" class="dash-avatar" id="dashMe" aria-haspopup="true" aria-expanded="false" aria-label="Profile menu"><span class="avatar avatar--sm" style="--h:220">MC</span><svg class="i"><use href="#i-chev"/></svg></button>
+            <div class="dash-pop dash-notif" id="dashNotif" hidden>
+              <p class="dash-pop__h">Notifications <button type="button" id="dashMarkRead">Mark all read</button></p>
+              <ul>
+                <li class="is-new"><span class="lg lg--sm" data-d="xfinity.com" data-n="Xfinity"></span><div><p>Technician visit confirmed for <b>Dec 11</b></p><p>Case LM-30988 · 2 h ago</p></div></li>
+                <li class="is-new"><span class="lg lg--sm" data-d="bestbuy.com" data-n="Best Buy"></span><div><p>No reply from <b>Best Buy</b> in 5 days</p><p>Follow-up recommended · today</p></div></li>
+                <li><span class="lg lg--sm" data-d="verizon.com" data-n="Verizon"></span><div><p><b>Verizon</b> applied a $35.00 credit</p><p>Case LM-31027 · Dec 6</p></div></li>
+              </ul>
+            </div>
+            <div class="dash-pop dash-profile" id="dashProfile" hidden>
+              <div class="dash-profile__me"><span class="avatar avatar--sm" style="--h:220">MC</span><div><p>Maya Chen</p><p>maya.chen@example.com</p></div></div>
+              <a data-toast="Profile settings are part of the next build">Profile</a><a data-toast="Notification settings are part of the next build">Notification settings</a><a href="index.html" class="is-muted">Sign out</a>
+            </div>
+          </header>
+          <div class="dash-content">
+            <div class="dash-kpis" id="dbKpis"></div>
+            <div class="dash-grid">
+              <div class="dash-left">
+                <div class="dpanel dash-cases">
+                  <div class="dpanel__h"><p>Your cases</p><div class="dash-tabs" id="dbTabs"><button type="button" data-f="all" class="is-on">All</button><button type="button" data-f="open">Active</button><button type="button" data-f="done">Resolved</button></div></div>
+                  <div class="dtable" role="table" aria-label="Cases">
+                    <div class="dtr dtr--h" role="row"><span role="columnheader">Company</span><span role="columnheader">Issue</span><span role="columnheader">Status</span><span role="columnheader">Updated</span></div>
+                    <div id="dbRows" role="rowgroup"></div>
+                  </div>
+                </div>
+                <div class="dash-left-b">
+                  <div class="dpanel dash-next">
+                    <div class="dpanel__h"><p>Recommended next steps</p></div>
+                    <ul>
+                      <li><span class="lg lg--xs" data-d="bestbuy.com" data-n="Best Buy"></span><p>No reply in 5 days — send the firm follow-up</p><a class="mini-btn" href="documents.html?c=bestbuy&amp;type=email" style="display:inline-flex;align-items:center;text-decoration:none">Draft</a></li>
+                      <li><span class="lg lg--xs" data-d="xfinity.com" data-n="Xfinity"></span><p>Confirm the Dec 11 technician window</p><button type="button" class="mini-btn" data-toast="Added Dec 11, 8–10 AM to your calendar (demo)">Add</button></li>
+                    </ul>
+                  </div>
+                  <div class="dpanel dash-esc" id="dbEsc"></div>
+                </div>
+              </div>
+              <div class="dpanel dash-detail" id="dbDetail"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+  <div id="appFoot"></div>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

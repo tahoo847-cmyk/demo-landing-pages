@@ -1,0 +1,63 @@
+AfroBiome Hero — Asset Licences & Attribution
+Downloaded: 2026-11-11. All files are the original, unmodified downloads.
+
+============================================================
+01 — Small and large intestine (PRIMARY ASSET)
+============================================================
+Source:   https://sketchfab.com/3d-models/small-and-large-intestine-8a1ca8e3ca224cdeb9264674416bde38
+Author:   antonia.sundberg (https://sketchfab.com/antonia.sundberg)
+Licence:  CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+Requirements: Author must be credited. Commercial use allowed.
+Files:    small_and_large_intestine.glb (GLB, 4K textures embedded)
+          small_and_large_intestine_gltf.zip (glTF + bin + PNG textures)
+          small-and-large-intestine_source.zip (original upload + textures)
+Credit line:
+  This work is based on "Small and large intestine" (https://sketchfab.com/3d-models/small-and-large-intestine-8a1ca8e3ca224cdeb9264674416bde38) by antonia.sundberg (https://sketchfab.com/antonia.sundberg) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+============================================================
+02 — Bacterium
+============================================================
+Source:   https://sketchfab.com/3d-models/bacterium-75ae189551e94d59aedce00104217533
+Author:   andrewfrueh (https://sketchfab.com/andrewfrueh)
+Licence:  CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+Requirements: Author must be credited. Commercial use allowed.
+Files:    bacterium.glb (GLB, 1K textures embedded — max offered)
+          bacterium_gltf.zip (glTF + bin + PNG textures)
+          bacterium_source.zip (original Pseudomonas.fbx + 1K textures)
+Credit line:
+  This work is based on "Bacterium" (https://sketchfab.com/3d-models/bacterium-75ae189551e94d59aedce00104217533) by andrewfrueh (https://sketchfab.com/andrewfrueh) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+============================================================
+03 — microbe (Secondary Microbe)
+============================================================
+Source:   https://sketchfab.com/3d-models/microbe-61fe04a75c1647138399d19f0da98630
+Author:   asarin (https://sketchfab.com/asarin)
+Licence:  CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+Requirements: Author must be credited. Commercial use allowed.
+Files:    microbe.glb (GLB, 512px textures embedded — max offered)
+          microbe_gltf.zip (glTF + bin + PNG textures)
+          microbe_source.zip (original microbe.fbx + textures)
+Credit line:
+  This work is based on "microbe" (https://sketchfab.com/3d-models/microbe-61fe04a75c1647138399d19f0da98630) by asarin (https://sketchfab.com/asarin) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+============================================================
+04 — Ferndale Studio 05 HDRI (Primary lighting)
+============================================================
+Source:   https://polyhaven.com/a/ferndale_studio_05
+Authors:  Dimitrios Savva (photography), Jarod Guest (processing)
+Licence:  CC0 1.0 (public domain) — https://polyhaven.com/license
+Requirements: None. Attribution not required (credit to Poly Haven appreciated).
+File:     ferndale_studio_05_2k.hdr (Radiance HDR, 2K)
+
+============================================================
+05 — Ferndale Studio 10 HDRI (Alternative lighting)
+============================================================
+Source:   https://polyhaven.com/a/ferndale_studio_10
+Authors:  Dimitrios Savva (photography), Jarod Guest (processing)
+Licence:  CC0 1.0 (public domain) — https://polyhaven.com/license
+Requirements: None. Attribution not required (credit to Poly Haven appreciated).
+File:     ferndale_studio_10_2k.hdr (Radiance HDR, 2K)
+
+------------------------------------------------------------
+ACTION REQUIRED FOR LAUNCH: the three Sketchfab credit lines above
+must appear on the website (e.g. footer or credits page).

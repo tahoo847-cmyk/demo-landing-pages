@@ -1,0 +1,53 @@
+{
+ "top": 8512,
+ "metrics": [
+  {
+   "t": "AI Budgeting Tools",
+   "fs": "54px",
+   "fw": "600",
+   "lh": "64.8px",
+   "ls": "5.4px",
+   "ff": "Fahkwang",
+   "color": "rgb(219, 255, 77)",
+   "x": 373,
+   "y": 375,
+   "w": 695
+  },
+  {
+   "t": "Our suite of AI-powered budgetin",
+   "fs": "24px",
+   "fw": "400",
+   "lh": "33.6px",
+   "ls": "2.4px",
+   "ff": "\"Inter Tight\"",
+   "color": "rgb(204, 204, 204)",
+   "x": 431,
+   "y": 460,
+   "w": 579
+  },
+  {
+   "t": "Expense Tracking",
+   "fs": "20px",
+   "fw": "600",
+   "lh": "24px",
+   "ls": "2px",
+   "ff": "Fahkwang",
+   "color": "rgb(255, 255, 255)",
+   "x": 410,
+   "y": 1087,
+   "w": 141
+  },
+  {
+   "t": "Track expenses effortlessly. Gai",
+   "fs": "16px",
+   "fw": "400",
+   "lh": "22.4px",
+   "ls": "normal",
+   "ff": "\"Inter Tight\"",
+   "color": "rgb(204, 204, 204)",
+   "x": 410,
+   "y": 1102,
+   "w": 141
+  }
+ ]
+}

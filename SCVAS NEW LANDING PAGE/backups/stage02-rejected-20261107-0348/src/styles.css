@@ -1,0 +1,1045 @@
+/* ==========================================================================
+   SCAS Advisory — Stage 01 Hero
+   Desktop-first. Sizing unit --u keeps the reference proportions at any
+   desktop aspect: 1u = 1vw at 16:9, height-limited on wider/shorter screens.
+   ========================================================================== */
+
+:root {
+  --navy-900: #061a33;
+  --navy: #0a2342;
+  --brand-blue: #003366;
+  --electric: #007bff;
+  --cyan: #66d9ef;
+  --white: #ffffff;
+  --gray: #e0e0e0;
+
+  --font: 'Plus Jakarta Sans Variable', 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI',
+    Roboto, sans-serif;
+
+  --u: min(1vw, 1.7778vh);
+  --pad-x: calc(var(--u) * 7);
+  --nav-pad-x: calc(var(--u) * 5.25);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--navy-900);
+  color: var(--white);
+  font-family: var(--font);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* --------------------------------------------------------------------------
+   Scroll scaffolding: tall wrapper + sticky stage. The stage stays pinned
+   until the document ends, so the scroll story never cuts to blank space.
+   -------------------------------------------------------------------------- */
+.hero-scroll {
+  position: relative;
+  z-index: 1;
+  /* 160vh story + 100vh stage + 100vh runway for Section 02 to slide over */
+  height: 360vh;
+}
+.reduced .hero-scroll {
+  height: 100vh;
+}
+
+.hero-stage {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  width: 100%;
+  overflow: hidden;
+  isolation: isolate;
+  transform-origin: 50% 35%;
+}
+
+/* darkens the hero as Section 02 slides over it */
+.hero-dim {
+  position: absolute;
+  inset: 0;
+  z-index: 20;
+  background: #04122a;
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* --------------------------------------------------------------------------
+   Background
+   -------------------------------------------------------------------------- */
+.bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.bg-base {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(60% 55% at 12% 0%, rgba(30, 78, 150, 0.45) 0%, rgba(10, 35, 66, 0) 70%),
+    radial-gradient(55% 60% at 88% 18%, rgba(18, 60, 130, 0.35) 0%, rgba(10, 35, 66, 0) 70%),
+    linear-gradient(180deg, #0b2547 0%, #0a2342 38%, #081d3a 70%, #061730 100%);
+}
+
+.bg-grid {
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(rgba(170, 200, 255, 0.16) 1px, transparent 1.2px);
+  background-size: calc(var(--u) * 3.1) calc(var(--u) * 3.1);
+  background-position: calc(var(--u) * 1.2) calc(var(--u) * 0.6);
+  mask-image: radial-gradient(120% 90% at 40% 40%, #000 30%, transparent 85%);
+  -webkit-mask-image: radial-gradient(120% 90% at 40% 40%, #000 30%, transparent 85%);
+  opacity: 0.55;
+}
+
+.bg-guides .guide {
+  position: absolute;
+  background: rgba(150, 180, 230, 0.07);
+}
+.guide.v1 {
+  left: calc(var(--u) * 3.65);
+  top: 0;
+  bottom: 0;
+  width: 1px;
+}
+.guide.v2 {
+  left: 67.6%;
+  top: 0;
+  height: 70%;
+  width: 1px;
+}
+.guide.h1 {
+  left: 0;
+  right: 0;
+  top: 17.4%;
+  height: 1px;
+}
+.guide.h2 {
+  left: 0;
+  width: 40%;
+  top: 81.6%;
+  height: 1px;
+}
+
+.cross {
+  position: absolute;
+  width: calc(var(--u) * 1.1);
+  height: calc(var(--u) * 1.1);
+  transform: translate(-50%, -50%);
+  opacity: 0.55;
+}
+.cross::before,
+.cross::after {
+  content: '';
+  position: absolute;
+  background: rgba(200, 220, 255, 0.7);
+}
+.cross::before {
+  left: 50%;
+  top: 0;
+  bottom: 0;
+  width: 1px;
+}
+.cross::after {
+  top: 50%;
+  left: 0;
+  right: 0;
+  height: 1px;
+}
+.cross.c1 {
+  left: 67.6%;
+  top: 17.4%;
+}
+.cross.c2 {
+  left: calc(var(--u) * 3.65);
+  top: 81.6%;
+}
+
+.bg-arc {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.bg-floor {
+  position: absolute;
+  left: 50%;
+  right: -10%;
+  bottom: -8%;
+  height: 34%;
+  background:
+    radial-gradient(38% 42% at 58% 62%, rgba(70, 140, 255, 0.55) 0%, rgba(30, 90, 220, 0.18) 45%, rgba(10, 35, 66, 0) 75%),
+    radial-gradient(60% 30% at 55% 40%, rgba(120, 170, 255, 0.12) 0%, rgba(10, 35, 66, 0) 70%);
+  filter: blur(6px);
+}
+
+.bg-streak {
+  position: absolute;
+  left: 66%;
+  width: 34%;
+  top: 81.5%;
+  height: 2px;
+  background: linear-gradient(90deg, rgba(160, 200, 255, 0) 0%, rgba(190, 220, 255, 0.85) 35%, rgba(120, 170, 255, 0.4) 70%, rgba(120, 170, 255, 0) 100%);
+  filter: blur(1.2px);
+  box-shadow: 0 0 18px 3px rgba(80, 140, 255, 0.35);
+}
+
+.bg-vignette {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(180deg, rgba(5, 18, 38, 0) 70%, rgba(5, 18, 38, 0.55) 100%),
+    radial-gradient(140% 100% at 50% 50%, rgba(0, 0, 0, 0) 60%, rgba(3, 12, 28, 0.45) 100%);
+}
+
+/* --------------------------------------------------------------------------
+   3D canvas layer — never intercepts clicks
+   -------------------------------------------------------------------------- */
+.scene-layer {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.6s ease;
+}
+.scene-layer.is-ready {
+  opacity: 1;
+}
+.scene-layer canvas {
+  pointer-events: none !important;
+}
+
+.bar-anchor {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 0;
+  height: 0;
+  pointer-events: none;
+  will-change: transform;
+}
+/* Pillar labels — editorial index style: small cyan numeral, em-dash,
+   silver-white title, hairline rule ending in a node at the bar's edge. */
+.bar-label {
+  --label-title: clamp(16px, calc(var(--u) * 0.94), 18px);
+  --label-num: clamp(12px, calc(var(--u) * 0.68), 13px);
+  position: absolute;
+  display: flex;
+  align-items: center;
+  pointer-events: none;
+  white-space: nowrap;
+  /* sit just left of the bar edge; vertical centre on the bar face */
+  transform: translate(calc(-100% - 8px), -50%);
+  font-family: 'Manrope Variable', 'Manrope', var(--font);
+  line-height: 1;
+  text-transform: uppercase;
+  font-feature-settings: 'tnum' 1, 'lnum' 1;
+  text-shadow: 0 1px 14px rgba(3, 12, 30, 0.65);
+}
+.bl-num {
+  font-size: var(--label-num);
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  color: var(--cyan);
+}
+.bl-dash {
+  margin: 0 0.5em;
+  font-size: calc(var(--label-title) * 0.9);
+  font-weight: 300;
+  color: rgba(102, 217, 239, 0.7);
+}
+.bl-title {
+  display: inline-block;
+  overflow: hidden;
+  /* breathing room so the reveal mask never clips glyph edges */
+  padding: 0.18em 0.1em 0.18em 0;
+  margin: -0.18em -0.1em -0.18em 0;
+}
+.bl-title-inner {
+  display: inline-block;
+  font-size: var(--label-title);
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  color: #eef2f9;
+}
+.bl-rule {
+  position: relative;
+  display: inline-block;
+  width: clamp(26px, calc(var(--u) * 2.2), 42px);
+  height: 1px;
+  margin-left: 16px;
+  background: linear-gradient(90deg, rgba(170, 195, 235, 0.2), rgba(102, 217, 239, 0.85));
+  transform-origin: right center;
+}
+/* hidden until the scroll story reveals them (GSAP writes inline styles) */
+.bl-num,
+.bl-dash,
+.bl-title-inner,
+.bl-rule {
+  opacity: 0;
+}
+.bl-rule::after {
+  content: '';
+  position: absolute;
+  right: -2px;
+  top: 50%;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--cyan);
+  box-shadow: 0 0 8px 1px rgba(102, 217, 239, 0.7);
+  transform: translateY(-50%);
+}
+
+/* --------------------------------------------------------------------------
+   Navigation
+   -------------------------------------------------------------------------- */
+.nav {
+  position: absolute;
+  z-index: 10;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: calc(var(--u) * 6.1);
+  padding: 0 var(--nav-pad-x);
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+}
+
+.nav-logo {
+  display: inline-flex;
+  align-items: center;
+  justify-self: start;
+  height: calc(var(--u) * 3.5);
+}
+.nav-logo img {
+  display: block;
+  height: 100%;
+  width: auto;
+  user-select: none;
+  -webkit-user-drag: none;
+}
+
+.nav-links {
+  display: flex;
+  gap: calc(var(--u) * 3.6);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  /* reference centers the links slightly right of true center */
+  transform: translateX(calc(var(--u) * 0.6));
+}
+.nav-links a {
+  position: relative;
+  font-size: calc(var(--u) * 1.08);
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.92);
+  letter-spacing: -0.005em;
+  padding: 8px 0;
+  transition: color 0.25s ease;
+}
+.nav-links a::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 1px;
+  background: linear-gradient(90deg, var(--cyan), var(--electric));
+  transform: scaleX(0);
+  transform-origin: right;
+  transition: transform 0.35s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+.nav-links a:hover {
+  color: #fff;
+}
+.nav-links a:hover::after,
+.nav-links a:focus-visible::after {
+  transform: scaleX(1);
+  transform-origin: left;
+}
+
+.nav-cta {
+  justify-self: end;
+  display: inline-flex;
+  align-items: center;
+  height: calc(var(--u) * 3.05);
+  padding: 0 calc(var(--u) * 1.45);
+  border-radius: 999px;
+  background: #fff;
+  color: var(--navy);
+  font-size: calc(var(--u) * 1.02);
+  font-weight: 500;
+  letter-spacing: -0.005em;
+  box-shadow: 0 6px 24px rgba(0, 20, 60, 0.25);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.nav-cta:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 10px 30px rgba(60, 130, 255, 0.35);
+}
+
+/* --------------------------------------------------------------------------
+   Hero copy
+   -------------------------------------------------------------------------- */
+.hero-copy {
+  position: absolute;
+  z-index: 5;
+  left: var(--pad-x);
+  top: 46.2%;
+  transform: translateY(-50%);
+  width: calc(var(--u) * 56);
+}
+
+.eyebrow {
+  display: flex;
+  align-items: center;
+  gap: calc(var(--u) * 0.6);
+  margin: 0 0 calc(var(--u) * 2.15);
+  font-size: max(11px, calc(var(--u) * 0.86));
+  font-weight: 500;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: rgba(214, 226, 245, 0.92);
+  line-height: 1;
+}
+.eyebrow-line {
+  display: inline-block;
+  width: calc(var(--u) * 1.25);
+  height: 2px;
+  background: linear-gradient(90deg, var(--cyan), #3f9bff);
+  transform-origin: left center;
+}
+
+.lede {
+  margin: 0;
+  max-width: calc(var(--u) * 35);
+  font-size: calc(var(--u) * 1.33);
+  line-height: 1.39;
+  font-weight: 400;
+  color: rgba(222, 230, 244, 0.84);
+  letter-spacing: -0.006em;
+}
+
+.headline {
+  margin: calc(var(--u) * 2.95) 0 0;
+  font-size: calc(var(--u) * 7.06);
+  line-height: 0.975;
+  font-weight: 500;
+  letter-spacing: -0.042em;
+  color: #fff;
+}
+.headline .line {
+  display: block;
+  white-space: nowrap;
+}
+.headline .word {
+  display: inline-block;
+  /* padding prevents background-clip:text from clipping descenders (g, y) */
+  padding: 0.04em 0.02em 0.16em 0;
+  margin: -0.04em -0.02em -0.16em 0;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+  will-change: transform, opacity, filter;
+}
+.headline .word + .word {
+  margin-left: 0.2em;
+}
+.w-turning {
+  background-image: linear-gradient(180deg, #ffffff 0%, #f4f6fc 60%, #e2e8f6 100%);
+}
+.w-strategy {
+  background-image: linear-gradient(100deg, #f3f5fb 0%, #dfe4f4 45%, #b5c0e4 100%);
+}
+.w-into {
+  background-image: linear-gradient(180deg, #ffffff 0%, #e7ebf5 70%, #ccd4e8 100%);
+}
+.w-execution {
+  background-image: linear-gradient(100deg, #a9c2ff 0%, #7da0f5 40%, #5b84ea 75%, #4a73e0 100%);
+}
+
+.ctas {
+  display: flex;
+  align-items: center;
+  gap: calc(var(--u) * 1.8);
+  margin-top: calc(var(--u) * 4);
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: calc(var(--u) * 4.1);
+  border-radius: 999px;
+  font-size: calc(var(--u) * 1.15);
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+  transition: transform 0.35s cubic-bezier(0.2, 0.7, 0.2, 1), box-shadow 0.35s ease, background 0.35s ease,
+    border-color 0.35s ease;
+}
+
+.btn-primary {
+  gap: calc(var(--u) * 1.6);
+  padding: 0 calc(var(--u) * 0.5) 0 calc(var(--u) * 2.45);
+  background: #fff;
+  color: var(--navy);
+  box-shadow:
+    0 0 0 calc(var(--u) * 0.25) rgba(255, 255, 255, 0.12),
+    0 0 calc(var(--u) * 2.2) rgba(190, 215, 255, 0.35),
+    0 12px 36px rgba(0, 20, 60, 0.35);
+}
+.btn-primary .arrow {
+  display: grid;
+  place-items: center;
+  width: calc(var(--u) * 3.3);
+  height: calc(var(--u) * 3.3);
+  border-radius: 50%;
+  background: radial-gradient(120% 120% at 30% 20%, #4f8dff 0%, #2659d8 55%, #1a44b8 100%);
+  box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.35), 0 4px 14px rgba(30, 80, 220, 0.45);
+  transition: transform 0.35s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+.btn-primary .arrow svg {
+  width: 42%;
+  height: 42%;
+}
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow:
+    0 0 0 calc(var(--u) * 0.25) rgba(255, 255, 255, 0.16),
+    0 0 calc(var(--u) * 2.8) rgba(160, 200, 255, 0.5),
+    0 16px 40px rgba(0, 20, 60, 0.4);
+}
+.btn-primary:hover .arrow {
+  transform: rotate(45deg);
+}
+
+.btn-secondary {
+  padding: 0 calc(var(--u) * 2.6);
+  color: #fff;
+  background: rgba(8, 28, 58, 0.55);
+  border: 1px solid rgba(120, 155, 215, 0.42);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+}
+.btn-secondary:hover {
+  transform: translateY(-2px);
+  border-color: rgba(140, 190, 255, 0.8);
+  background: rgba(20, 55, 110, 0.55);
+}
+
+.btn:focus-visible,
+.nav-cta:focus-visible,
+.nav-links a:focus-visible,
+.nav-logo:focus-visible {
+  outline: 2px solid var(--cyan);
+  outline-offset: 4px;
+}
+
+/* --------------------------------------------------------------------------
+   Scroll hint
+   -------------------------------------------------------------------------- */
+.scroll-hint {
+  position: absolute;
+  z-index: 5;
+  left: var(--pad-x);
+  bottom: calc(var(--u) * 2.4);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: max(10px, calc(var(--u) * 0.7));
+  letter-spacing: 0.26em;
+  text-transform: uppercase;
+  color: rgba(200, 215, 240, 0.55);
+  pointer-events: none;
+}
+.scroll-hint .track {
+  position: relative;
+  width: 1px;
+  height: calc(var(--u) * 2.4);
+  background: rgba(200, 215, 240, 0.18);
+  overflow: hidden;
+}
+.scroll-hint .track::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: -40%;
+  width: 1px;
+  height: 40%;
+  background: var(--cyan);
+  animation: hint 2.2s cubic-bezier(0.6, 0, 0.3, 1) infinite;
+}
+@keyframes hint {
+  to {
+    top: 100%;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Pre-intro states (set before JS so nothing flashes). Removed in reduced
+   motion; GSAP animates from these.
+   -------------------------------------------------------------------------- */
+.preintro [data-intro] {
+  opacity: 0;
+}
+
+/* --------------------------------------------------------------------------
+   WebGL fallback: static CSS rendition of the four bars
+   -------------------------------------------------------------------------- */
+.fallback-bars {
+  position: absolute;
+  z-index: 1;
+  right: 10%;
+  top: 50%;
+  width: 26%;
+  height: 66%;
+  transform: translateY(-50%);
+  pointer-events: none;
+}
+.fallback-bars span {
+  position: absolute;
+  left: 0;
+  width: 100%;
+  height: 12%;
+  border-radius: 6px;
+  transform: skewY(-20deg);
+  box-shadow: 0 20px 40px rgba(0, 10, 40, 0.4), inset 0 1px 0 rgba(255, 255, 255, 0.5);
+}
+.fallback-bars span:nth-child(1) {
+  top: 14%;
+  background: linear-gradient(100deg, #9fb0cc, #e6edf8 45%, #b8c6de);
+}
+.fallback-bars span:nth-child(2) {
+  top: 35%;
+  background: linear-gradient(100deg, #1d5fd8, #4fa0ff 50%, #2a74ef);
+}
+.fallback-bars span:nth-child(3) {
+  top: 56%;
+  background: linear-gradient(100deg, #0a2a8a, #1f55e6 55%, #0d3cc0);
+}
+.fallback-bars span:nth-child(4) {
+  top: 77%;
+  background: linear-gradient(100deg, #8ea7d2, #3f7ff0 45%, #2b62d6);
+}
+
+/* ==========================================================================
+   Section 02 — The Execution Gap
+   A light editorial panel that slides over the pinned hero (negative top
+   margin = the hero's runway), then sticks while the challenges play out.
+   ========================================================================== */
+:root {
+  --paper: #f4f7fb;
+  --paper-2: #e9eff7;
+  --ink: #0a2342;
+  --ink-soft: rgba(10, 35, 66, 0.72);
+  --hair: rgba(10, 35, 66, 0.12);
+}
+
+.gap-scroll {
+  position: relative;
+  z-index: 2;
+  height: 520vh; /* 100vh stage + 420vh challenge sequence */
+  margin-top: -100vh;
+  background: var(--paper);
+  border-radius: calc(var(--u) * 2.2) calc(var(--u) * 2.2) 0 0;
+  overflow: clip; /* clips the rounded top without breaking sticky */
+  box-shadow: 0 -30px 90px rgba(2, 10, 28, 0.45);
+  color: var(--ink);
+}
+/* steel-blue wash at the panel's leading edge eases the navy → paper change */
+.gap-scroll::before {
+  content: '';
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 60vh;
+  background: linear-gradient(180deg, #d5e0ee 0%, rgba(244, 247, 251, 0) 100%);
+  pointer-events: none;
+}
+
+.gap-stage {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  width: 100%;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+/* ---- background architecture ---- */
+.gap-bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+}
+.gap-bg-drift {
+  position: absolute;
+  inset: -8% 0;
+}
+.gap-guide {
+  position: absolute;
+  background: rgba(10, 35, 66, 0.07);
+}
+.gap-guide.gv1 {
+  left: calc(var(--u) * 3.65);
+  top: 0;
+  bottom: 0;
+  width: 1px;
+}
+.gap-guide.gv2 {
+  left: 54%;
+  top: 0;
+  bottom: 0;
+  width: 1px;
+}
+.gap-guide.gh1 {
+  left: 0;
+  right: 0;
+  top: 38%;
+  height: 1px;
+}
+.gap-cross {
+  position: absolute;
+  width: calc(var(--u) * 1.1);
+  height: calc(var(--u) * 1.1);
+  transform: translate(-50%, -50%);
+}
+.gap-cross::before,
+.gap-cross::after {
+  content: '';
+  position: absolute;
+  background: rgba(10, 35, 66, 0.35);
+}
+.gap-cross::before {
+  left: 50%;
+  top: 0;
+  bottom: 0;
+  width: 1px;
+}
+.gap-cross::after {
+  top: 50%;
+  left: 0;
+  right: 0;
+  height: 1px;
+}
+.gap-cross.gc1 {
+  left: 54%;
+  top: 38%;
+}
+.gap-cross.gc2 {
+  left: calc(var(--u) * 3.65);
+  top: 88%;
+}
+.gap-dots {
+  position: absolute;
+  left: 54%;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  background-image: radial-gradient(rgba(10, 35, 66, 0.14) 1px, transparent 1.2px);
+  background-size: calc(var(--u) * 3.1) calc(var(--u) * 3.1);
+  mask-image: radial-gradient(70% 60% at 60% 62%, #000 20%, transparent 80%);
+  -webkit-mask-image: radial-gradient(70% 60% at 60% 62%, #000 20%, transparent 80%);
+}
+.gap-floor {
+  position: absolute;
+  left: 52%;
+  right: 0;
+  bottom: 6%;
+  height: 22%;
+  background: radial-gradient(45% 40% at 55% 60%, rgba(0, 123, 255, 0.12) 0%, rgba(0, 51, 102, 0.05) 45%, rgba(244, 247, 251, 0) 75%);
+}
+
+/* ---- 3D layer ---- */
+.gap-scene-layer {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.6s ease;
+}
+.gap-scene-layer.is-ready {
+  opacity: 1;
+}
+.gap-scene-layer canvas {
+  pointer-events: none !important;
+}
+.gap-tag {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 0;
+  height: 0;
+  pointer-events: none;
+  will-change: transform;
+}
+.gap-tag-in {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  transform: translate(calc(-100% - 6px), -50%);
+  font-family: 'Manrope Variable', 'Manrope', var(--font);
+  font-size: clamp(12px, calc(var(--u) * 0.68), 13px);
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  line-height: 1;
+  font-feature-settings: 'tnum' 1, 'lnum' 1;
+  opacity: calc(var(--e, 0) * (1 - 0.6 * var(--dim, 0)));
+}
+.gap-tag-in b {
+  font-weight: 600;
+  color: color-mix(in srgb, #007bff calc(var(--w, 0) * 100%), rgba(10, 35, 66, 0.55));
+}
+.gap-tag-in i {
+  display: inline-block;
+  width: calc(clamp(18px, calc(var(--u) * 1.4), 28px) * (0.5 + 0.5 * var(--w, 0)));
+  height: 1px;
+  background: linear-gradient(90deg, rgba(10, 35, 66, 0.15), #007bff);
+}
+
+/* ---- content ---- */
+.gap-content {
+  position: absolute;
+  z-index: 5;
+  inset: 0;
+  padding: calc(var(--u) * 7.2) var(--pad-x) 0;
+  pointer-events: none;
+}
+.gap-content a,
+.gap-content button {
+  pointer-events: auto;
+}
+
+.gap-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: calc(var(--u) * 0.6);
+  margin: 0 0 calc(var(--u) * 1.9);
+  font-size: max(11px, calc(var(--u) * 0.86));
+  font-weight: 600;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  line-height: 1;
+  color: rgba(10, 35, 66, 0.78);
+}
+.gap-eyebrow-line {
+  display: inline-block;
+  width: calc(var(--u) * 1.25);
+  height: 2px;
+  background: linear-gradient(90deg, var(--electric), var(--cyan));
+  transform-origin: left center;
+}
+
+.gap-title {
+  margin: 0;
+  font-size: calc(var(--u) * 4.5);
+  line-height: 1.04;
+  font-weight: 500;
+  letter-spacing: -0.04em;
+  color: var(--ink);
+}
+.gap-title .gl {
+  display: block;
+  white-space: nowrap;
+  overflow: hidden;
+  /* room for descenders (g, y) and the apostrophe inside the reveal mask */
+  padding: 0.06em 0.04em 0.16em 0;
+  margin: -0.06em -0.04em -0.16em 0;
+}
+.gap-title .gl-in {
+  display: inline-block;
+  will-change: transform;
+}
+.gap-title .gl-accent {
+  padding-right: 0.04em;
+  background-image: linear-gradient(100deg, #003366 0%, #0a4fb0 45%, #007bff 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+}
+
+.gap-body {
+  width: calc(var(--u) * 38);
+  margin-top: calc(var(--u) * 3);
+}
+
+/* lede and closing statement share one slot → no layout shift on swap */
+.gap-copy {
+  display: grid;
+}
+.gap-lede,
+.gap-closing {
+  grid-area: 1 / 1;
+  margin: 0;
+  max-width: calc(var(--u) * 35);
+}
+.gap-lede {
+  font-size: calc(var(--u) * 1.18);
+  line-height: 1.55;
+  color: var(--ink-soft);
+}
+.gap-closing {
+  position: relative;
+  padding-left: calc(var(--u) * 1.3);
+  font-size: calc(var(--u) * 1.24);
+  line-height: 1.5;
+  font-weight: 500;
+  color: var(--ink);
+  opacity: 0;
+}
+.gap-closing::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0.3em;
+  bottom: 0.3em;
+  width: 2px;
+  background: linear-gradient(180deg, var(--electric), var(--cyan));
+}
+
+.gap-list-wrap {
+  margin-top: calc(var(--u) * 2.8);
+}
+.gap-list {
+  --resolved: 0;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-bottom: 1px solid var(--hair);
+}
+.gap-item {
+  position: relative;
+  display: flex;
+  align-items: baseline;
+  padding: calc(var(--u) * 1.02) 0;
+  border-top: 1px solid var(--hair);
+  opacity: 0.32;
+  white-space: nowrap;
+}
+.gi-ind {
+  position: absolute;
+  left: calc(var(--u) * -3.1);
+  top: 50%;
+  width: calc(var(--u) * 2.2);
+  height: 2px;
+  background: linear-gradient(90deg, rgba(0, 123, 255, 0), var(--electric));
+  transform: scaleX(0);
+  transform-origin: right center;
+}
+.gi-num {
+  font-family: 'Manrope Variable', 'Manrope', var(--font);
+  font-size: clamp(12px, calc(var(--u) * 0.72), 14px);
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  font-feature-settings: 'tnum' 1, 'lnum' 1;
+  color: var(--electric);
+}
+.gi-dash {
+  margin: 0 calc(var(--u) * 0.6);
+  font-size: calc(var(--u) * 0.9);
+  color: rgba(0, 123, 255, 0.55);
+}
+.gi-title {
+  display: inline-block;
+  font-size: calc(var(--u) * 1.7);
+  line-height: 1.2;
+  font-weight: 500;
+  letter-spacing: -0.022em;
+  color: var(--ink);
+}
+
+.gap-counter {
+  position: absolute;
+  right: var(--pad-x);
+  top: calc(var(--u) * 7.2);
+  display: flex;
+  align-items: center;
+  gap: calc(var(--u) * 0.8);
+  font-family: 'Manrope Variable', 'Manrope', var(--font);
+  font-size: clamp(12px, calc(var(--u) * 0.72), 14px);
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  line-height: 1;
+  font-feature-settings: 'tnum' 1, 'lnum' 1;
+  color: rgba(10, 35, 66, 0.45);
+}
+.gap-counter .gc-cur {
+  color: var(--electric);
+}
+.gap-counter .gc-sep {
+  width: calc(var(--u) * 2.4);
+  height: 1px;
+  background: var(--hair);
+}
+
+/* light-panel variant of the static WebGL fallback */
+.gap-fallback {
+  right: 9%;
+  top: 64%;
+  width: 24%;
+  height: 46%;
+}
+
+/* ---- reduced motion: static, fully readable layout ---- */
+.reduced .gap-scroll {
+  height: auto;
+  margin-top: 0;
+  border-radius: 0;
+  box-shadow: none;
+}
+.reduced .gap-stage {
+  position: relative;
+  height: auto;
+  min-height: 100vh;
+}
+.reduced .gap-content {
+  position: relative;
+  padding-bottom: calc(var(--u) * 6);
+}
+.reduced .gap-body {
+  display: flex;
+  flex-direction: column;
+}
+.reduced .gap-copy {
+  display: contents;
+}
+.reduced .gap-closing {
+  order: 2;
+  opacity: 1;
+  margin-top: calc(var(--u) * 2.4);
+}
+.reduced .gap-item {
+  opacity: 1;
+}
+.reduced .gap-counter {
+  display: none;
+}

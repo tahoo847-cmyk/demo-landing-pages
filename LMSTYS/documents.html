@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Document Generator · LMSTYS</title>
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28'%3E%3Crect width='28' height='28' rx='8' fill='%230F1013'/%3E%3Cpath d='M7 20h4v-4h4v-4h3' fill='none' stroke='%23fff' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='20.6' cy='8.4' r='2.5' fill='%236A80FF'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="sections.css"><link rel="stylesheet" href="app.css">
+</head>
+<body class="app" data-page="documents">
+  <div id="appNav"></div>
+  <main class="app-main" id="main">
+    <div class="container">
+      <div class="page-head">
+        <div>
+          <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span>/</span><span>Document Generator</span></nav>
+          <h1 class="display">Turn frustration into <em>a professional document.</em></h1>
+          <p class="lede">Complaint letters, escalation emails, refund and compensation requests — structured, dated and ready to send.</p>
+        </div>
+        <span class="demo-tag">Sample data · nothing is sent</span>
+      </div>
+      <div class="dg">
+        <form class="ltr-form" id="dgForm" autocomplete="off">
+          <div class="field"><span class="field__l" id="dgTypeL">Document</span>
+            <div class="seg seg--sm seg--wrap" role="radiogroup" aria-labelledby="dgTypeL" data-seg="type">
+              <button type="button" role="radio" data-v="letter">Complaint letter</button><button type="button" role="radio" data-v="email">Escalation email</button>
+              <button type="button" role="radio" data-v="refund">Refund request</button><button type="button" role="radio" data-v="comp">Compensation request</button>
+            </div></div>
+          <div class="field"><label class="field__l" for="dgCompany">Company</label>
+            <div class="select"><span class="lg lg--sm" id="dgLogo"></span>
+              <select id="dgCompany"><option value="bestbuy">Best Buy</option><option value="amazon">Amazon</option><option value="delta">Delta Air Lines</option><option value="xfinity">Xfinity</option></select>
+              <svg class="i select__chev"><use href="#i-chev"/></svg></div></div>
+          <div class="field"><label class="field__l" for="dgIssue">What happened?</label><textarea id="dgIssue" rows="5" spellcheck="false"></textarea><div class="ltr-facts" id="dgFacts" aria-label="Details we found"></div></div>
+          <div class="field"><span class="field__l" id="dgResL">Desired resolution</span>
+            <div class="seg" role="radiogroup" aria-labelledby="dgResL" data-seg="res"><button type="button" role="radio" data-v="refund">Full refund</button><button type="button" role="radio" data-v="replace">Replacement</button><button type="button" role="radio" data-v="credit">Account credit</button></div></div>
+          <div class="field"><span class="field__l" id="dgToneL">Tone</span>
+            <div class="seg seg--sm" role="radiogroup" aria-labelledby="dgToneL" data-seg="tone"><button type="button" role="radio" data-v="polite">Polite</button><button type="button" role="radio" data-v="firm">Firm</button><button type="button" role="radio" data-v="final">Final notice</button></div></div>
+          <button type="submit" class="btn btn--ink btn--block">Generate document <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+          <div class="field"><span class="field__l">Recent documents</span>
+            <ul class="dg-recent" id="dgRecent">
+              <li><span class="lg lg--sm" data-d="verizon.com" data-n="Verizon"></span><div><p>Complaint letter — Verizon</p><small>Sent Dec 2</small></div></li>
+              <li><span class="lg lg--sm" data-d="xfinity.com" data-n="Xfinity"></span><div><p>Compensation request — Xfinity</p><small>Draft · Dec 3</small></div></li>
+            </ul></div>
+        </form>
+        <div class="ltr-out">
+          <div class="ltr-toolbar">
+            <span class="ltr-file"><svg class="i"><use href="#i-doc"/></svg><span><b class="dg-title" id="dgTitle"></b> · <span id="dgFile"></span></span></span>
+            <div class="ltr-actions">
+              <button type="button" id="dgEdit" aria-pressed="false"><svg class="i"><use href="#i-edit"/></svg><span>Edit</span></button>
+              <button type="button" id="dgCopy"><svg class="i"><use href="#i-copy"/></svg>Copy</button>
+              <button type="button" id="dgDownload"><svg class="i"><use href="#i-download"/></svg>Download</button>
+              <button type="button" id="dgSave"><svg class="i"><use href="#i-folder"/></svg>Save</button>
+            </div>
+          </div>
+          <div class="ltr-paper-wrap"><article class="ltr-doc" id="dgDoc" aria-label="Generated document"></article></div>
+          <p class="ltr-meta"><span id="dgWords"></span><span class="ltr-meta__ok"><svg class="i"><use href="#i-check"/></svg>Ready to send</span><a class="ltr-open" href="dashboard.html">View in dashboard →</a></p>
+        </div>
+      </div>
+    </div>
+  </main>
+  <div id="appFoot"></div>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

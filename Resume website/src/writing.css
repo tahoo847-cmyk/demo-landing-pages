@@ -1,0 +1,124 @@
+/* ── Selected Writing — "Chapter Four" ─────────────────────────────
+   Scoped to .wr. A pinned desk where newsprint clippings are laid down. */
+.wr {
+  --accent: #d89a5c;
+  --paper: #efe4d0;
+  --cw: min(540px, 38vw);              /* clipping width  */
+  --ch: calc(var(--cw) * .74);         /* clipping height */
+  position: relative;
+  height: calc(100vh + (var(--n) - 1) * 18vh + 10vh);
+}
+.wr-stage { position: sticky; top: 0; height: 100vh; height: 100svh; overflow: hidden; overflow: clip; }
+
+/* Publication name behind the desk */
+.wr-words { position: absolute; inset: 0; z-index: 0; pointer-events: none; will-change: transform; }
+.wr-word {
+  position: absolute; left: -10vw; right: -10vw; top: 50%; transform: translateY(-50%);
+  text-align: center; white-space: nowrap;
+  font-size: 12vw; font-weight: 900; line-height: .9; letter-spacing: -0.04em;
+  color: transparent; -webkit-text-stroke: 1px rgba(216,154,92,.2);
+  will-change: clip-path;
+}
+
+/* Side column */
+.wr-side {
+  position: absolute; z-index: 2; left: max(40px, calc(50% - 600px)); top: 50%; transform: translateY(-50%);
+  width: min(320px, 26vw);
+}
+.wr-kicker {
+  display: flex; align-items: center; gap: 14px; white-space: nowrap; margin-bottom: 20px;
+  font: 500 12px/1 Inter, sans-serif; letter-spacing: .26em; text-transform: uppercase; color: rgba(243,230,211,.7);
+}
+.wr-kicker span { color: var(--accent); }
+.wr-title { font-size: clamp(44px, 5vw, 80px); font-weight: 700; line-height: .92; letter-spacing: -0.03em; color: var(--accent); perspective: 600px; }
+.wr-title .ln { display: block; overflow: hidden; padding-bottom: .06em; }
+.wr-title .ln > span { display: inline-block; }
+
+.wr-srcs { list-style: none; margin-top: 44px; display: flex; flex-direction: column; gap: 4px; }
+.wr-src button {
+  all: unset; cursor: pointer; display: flex; align-items: center; gap: 14px; padding: 6px 0;
+  font: 500 12px/1.3 Inter, sans-serif; letter-spacing: .16em; text-transform: uppercase;
+  color: rgba(243,230,211,.32); transition: color .5s, transform .5s cubic-bezier(.2,.7,.2,1);
+}
+.wr-src i { font-style: normal; width: 22px; color: rgba(216,154,92,.4); transition: color .5s; }
+.wr-src button::before {
+  content: ''; width: 0; height: 1px; background: var(--accent); margin-right: -14px;
+  transition: width .6s cubic-bezier(.2,.7,.2,1), margin .6s cubic-bezier(.2,.7,.2,1);
+}
+.wr-src.on button { color: var(--ink); }
+.wr-src.on button::before { width: 22px; margin-right: 0; }
+.wr-src.on i { color: var(--accent); }
+.wr-src button:hover { color: var(--ink); transform: translateX(4px); }
+.wr-src button:focus-visible { outline: 1px solid var(--accent); outline-offset: 4px; }
+.wr-count { margin-top: 32px; font: 500 13px/1 Inter, sans-serif; letter-spacing: .2em; color: rgba(243,230,211,.45); }
+.wr-count-now { color: var(--ink); }
+
+/* Desk + clippings */
+.wr-desk {
+  position: absolute; z-index: 1; width: var(--cw); height: var(--ch);
+  left: calc(50% + min(150px, 10vw) - var(--cw) / 2); top: calc(50% - var(--ch) / 2 + 2vh);
+}
+.wr-desk-tilt { position: absolute; inset: 0; will-change: transform; }
+.wr-clip { position: absolute; inset: 0; display: block; will-change: transform; }
+.wr-paper {
+  position: absolute; inset: 0; display: flex; flex-direction: column; padding: 26px 30px 24px;
+  background: linear-gradient(176deg, #f3eadb, #e4d4b8);
+  color: #1c130d;
+  box-shadow: 0 1px 0 rgba(255,255,255,.4) inset, 0 22px 50px rgba(0,0,0,.45);
+  transition: transform .6s cubic-bezier(.2,.7,.2,1), box-shadow .6s;
+}
+.wr-mast {
+  display: flex; justify-content: space-between; align-items: baseline; gap: 16px;
+  padding-bottom: 12px; border-bottom: 3px double rgba(28,19,13,.55);
+}
+.wr-mast b { font: 600 11px/1.3 Inter, sans-serif; letter-spacing: .24em; text-transform: uppercase; }
+.wr-mast i { font: 400 11px/1 Inter, sans-serif; font-style: normal; letter-spacing: .14em; color: rgba(28,19,13,.55); white-space: nowrap; }
+.wr-head {
+  flex: 1; margin-top: 22px; overflow: hidden;
+  font-size: clamp(22px, 2.3vw, 36px); font-weight: 800; line-height: 1.06; letter-spacing: -0.02em;
+}
+.wr-read {
+  display: flex; align-items: center; gap: 8px; padding-top: 14px; border-top: 1px solid rgba(28,19,13,.18);
+  font: 600 11px/1 Inter, sans-serif; letter-spacing: .22em; text-transform: uppercase; color: #8a4f24;
+}
+.wr-read i { font-style: normal; display: inline-block; transition: transform .5s cubic-bezier(.2,.7,.2,1); }
+.wr-shade { position: absolute; inset: 0; background: #1c130d; opacity: 0; pointer-events: none; }
+@media (hover: hover) {
+  .wr-clip:hover .wr-paper { transform: translateY(-8px); box-shadow: 0 1px 0 rgba(255,255,255,.4) inset, 0 34px 70px rgba(0,0,0,.55); }
+  .wr-clip:hover .wr-read i { transform: translate(4px, -4px); }
+}
+.wr-clip:focus-visible { outline: 2px solid var(--accent); outline-offset: 6px; }
+
+/* Tablet */
+@media (max-width: 1199px) {
+  .wr { --cw: 48vw; }
+  .wr-side { left: 32px; }
+  .wr-desk { left: auto; right: 32px; }
+}
+
+/* Mobile */
+@media (max-width: 809px) {
+  .wr { --cw: 88vw; --ch: calc(var(--cw) * .9); height: calc(100vh + (var(--n) - 1) * 14vh + 8vh); }
+  .wr-side { left: 16px; right: 16px; width: auto; top: 9vh; transform: none; }
+  .wr-title { font-size: 40px; }
+  .wr-title .ln { display: inline-block; margin-right: .25em; }
+  .wr-srcs { display: none; }
+  .wr-count { margin-top: 12px; }
+  .wr-desk { left: 50%; right: auto; transform: translateX(-50%); top: auto; bottom: 8vh; }
+  .wr-paper { padding: 20px 20px 18px; }
+  .wr-head { font-size: 24px; }
+  .wr-word { font-size: 24vw; top: 46%; }
+}
+
+/* Reduced motion: clippings laid out in a simple column */
+@media (prefers-reduced-motion: reduce) {
+  .wr { height: auto; }
+  .wr-stage { position: relative; height: auto; overflow: visible; padding: 14vh 40px 8vh; max-width: 1280px; margin: 0 auto; }
+  .wr-words { display: none; }
+  .wr-side { position: relative; left: auto; top: auto; transform: none; width: auto; margin-bottom: 40px; }
+  .wr-srcs { display: none; }
+  .wr-desk { position: relative; left: auto; top: auto; transform: none; width: auto; height: auto; }
+  .wr-desk-tilt { position: relative; display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 20px; }
+  .wr-clip { position: relative; height: 240px; }
+  .wr-paper, .wr-read i, .wr-src button { transition: none; }
+}

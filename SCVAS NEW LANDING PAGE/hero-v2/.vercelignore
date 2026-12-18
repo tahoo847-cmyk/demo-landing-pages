@@ -1,0 +1,7 @@
+node_modules
+dist
+assets-src
+screenshots
+backups
+scripts
+*.log

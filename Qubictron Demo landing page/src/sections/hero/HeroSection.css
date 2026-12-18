@@ -1,0 +1,772 @@
+﻿/*
+ * SECTION 01 â€” desktop layout (1280â€“1920 wide). Mobile is a later stage.
+ *
+ * .hero          tall scroll track; its extra height is the scroll distance of
+ *                the cinematic journey (see --journey)
+ * .hero__sticky  full-viewport stage that stays pinned while the track scrolls
+ *
+ * Scroll-linked custom properties (written by HeroSection.tsx):
+ *   --text-o   copy opacity        1 â†’ 0
+ *   --scrim-o  readability overlay 1 â†’ 0
+ */
+.hero {
+  /* Delay before copy appears, synced with INTRO.content in cameraDirector.ts */
+  --reveal-base: 2.6s;
+  /* Scroll distance of the journey. Long enough that one flick can't skip it. */
+  /* Section 01 used 260vh; the Earth â†’ ocean â†’ ship stage extends the same
+     track (Section 01 occupies the first 34%, see STAGES in cameraDirector). */
+  --journey: 1285vh; /* + 520vh container story (Stage 02.2) */
+  --text-o: 1;
+  --scrim-o: 1;
+  --haze-o: 0;
+  position: relative;
+  height: calc(100vh + var(--journey));
+  width: 100%;
+  background: var(--space);
+  color: var(--ink);
+}
+
+.hero.is-instant {
+  --reveal-base: 0s;
+}
+
+.hero__sticky {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  min-height: 600px;
+  width: 100%;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+/* Bled past the edges so the CSS blur never shows soft borders. */
+.hero__stage {
+  position: absolute;
+  inset: -16px;
+  z-index: 0;
+  will-change: filter;
+}
+
+.hero__stage canvas {
+  display: block;
+}
+
+/* Permanent lens vignette (replaces the old post-processing pass; free to composite). */
+.hero__sticky::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background: radial-gradient(75% 80% at 50% 50%, rgba(0, 0, 0, 0) 55%, rgba(0, 1, 5, 0.55) 100%);
+}
+
+/* Readability overlay: a soft dark ellipse behind the copy + a gentle global dim.
+   Fades out with scroll as the Earth comes into focus. */
+.hero__scrim {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  opacity: var(--scrim-o);
+  background:
+    radial-gradient(52% 46% at 50% 50%, rgba(1, 3, 10, 0.62) 0%, rgba(1, 3, 10, 0.4) 46%, rgba(1, 3, 10, 0) 100%),
+    linear-gradient(rgba(1, 2, 8, 0.22), rgba(1, 2, 8, 0.22));
+}
+
+/* Cloud bank for the Earth â†’ ocean hand-off. Fully opaque only at the instant
+   the 3D world switches, so the change is never seen. Layered soft gradients
+   give it cloud-like variation instead of a flat fade. */
+.hero__haze {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  opacity: var(--haze-o);
+  background:
+    radial-gradient(60% 50% at 30% 35%, rgba(255, 255, 255, 0.55), rgba(255, 255, 255, 0) 70%),
+    radial-gradient(55% 45% at 72% 62%, rgba(236, 243, 252, 0.5), rgba(236, 243, 252, 0) 70%),
+    radial-gradient(80% 70% at 50% 50%, #d6e1ee, #b9c9db);
+}
+
+/* ---------- Container story (Stage 02.2) ----------
+   Positions/opacity are written per frame by ContainerStory.tsx. */
+.story {
+  --accent: #7fd6ff;
+  --alert: #ffb267;
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+  visibility: hidden;
+}
+
+.story__message {
+  position: absolute;
+  left: 0;
+  right: 0;
+  margin: 0;
+  text-align: center;
+  font-weight: 500;
+  letter-spacing: -0.03em;
+  color: var(--ink);
+  text-shadow: 0 2px 30px rgba(0, 4, 16, 0.6);
+  opacity: 0;
+  visibility: hidden;
+}
+
+.story__message--top {
+  top: 16vh;
+  font-size: clamp(2.2rem, 3.8vw, 4.2rem);
+}
+
+.story__message--end {
+  top: 13vh;
+  font-size: clamp(2.2rem, 3.6vw, 4rem);
+  line-height: 1.08;
+}
+
+.story__message--end span {
+  background: linear-gradient(100deg, #f4f7ff 10%, #bcd6ff 50%, #92d8ff 90%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.story__lines {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+.story__lines line {
+  stroke: var(--accent);
+  stroke-width: 1;
+  opacity: 0;
+}
+
+/* Anchor = the projected 3D point; children are offset from it. */
+.story__anchor {
+  position: absolute;
+  left: 0;
+  top: 0;
+  opacity: 0;
+  visibility: hidden;
+  will-change: transform, opacity;
+}
+
+.story__lines line.is-trail {
+  stroke: url(#story-trail);
+  stroke-width: 1.25;
+  filter: drop-shadow(0 0 4px rgba(127, 214, 255, 0.8));
+}
+
+/* ---------- Liquid-glass panel ----------
+   Scroll-scrubbed vars (set per frame by ContainerStory):
+   --r reveal 0→1 · --a delay state 0→1 · --s story progress (sheen drift)
+   Layers: backdrop diffusion → tinted body → lens edge (inset highlights)
+   → drifting specular sheen → cool/warm hairline rims → content. */
+.lg {
+  /* --r / --a / --s are inherited from the anchor (written by script) */
+  --ease-r: clamp(0, calc(var(--r) * 1.4), 1);
+  position: relative;
+  width: 400px;
+  padding: 26px 26px 20px;
+  border-radius: 28px;
+  transform: translateY(-50%);
+  color: #f5f8ff;
+  isolation: isolate;
+  overflow: hidden;
+  background:
+    linear-gradient(155deg, rgba(255, 255, 255, 0.14) 0%, rgba(255, 255, 255, 0.04) 34%, rgba(255, 255, 255, 0.015) 64%, rgba(170, 215, 255, 0.05) 100%),
+    rgba(9, 18, 34, 0.5);
+  -webkit-backdrop-filter: blur(20px) saturate(175%) brightness(1.06);
+  backdrop-filter: blur(20px) saturate(175%) brightness(1.06);
+  box-shadow:
+    inset 0 1.5px 0 rgba(255, 255, 255, 0.5),
+    inset 0 -1px 0 rgba(255, 255, 255, 0.1),
+    inset 14px 0 28px -22px rgba(255, 255, 255, 0.22),
+    inset -14px 0 28px -22px rgba(190, 225, 255, 0.18),
+    inset 0 -18px 30px -26px rgba(255, 255, 255, 0.25),
+    0 40px 90px -30px rgba(0, 5, 18, 0.75),
+    0 10px 30px -12px rgba(0, 5, 18, 0.45);
+  /* materialise with scroll */
+  opacity: var(--ease-r);
+  filter: blur(calc((1 - var(--ease-r)) * 12px));
+  scale: calc(0.95 + 0.05 * var(--ease-r));
+  transform-origin: 0% 50%;
+}
+
+.lg__sheen {
+  position: absolute;
+  inset: -50%;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    radial-gradient(30% 20% at 32% 26%, rgba(255, 255, 255, 0.2), transparent 70%),
+    linear-gradient(115deg, transparent 44%, rgba(255, 255, 255, 0.07) 50%, transparent 56%);
+  transform: translate3d(calc(var(--s) * 34% - 14%), calc(var(--s) * 18% - 6%), 0);
+}
+
+.lg__rim {
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  padding: 1px;
+  pointer-events: none;
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0);
+}
+
+.lg__rim--cool {
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.8), rgba(215, 228, 245, 0.18) 28%, rgba(150, 210, 255, 0.06) 58%, rgba(140, 215, 255, 0.55) 100%);
+  opacity: calc(1 - var(--a));
+}
+
+.lg__rim--warm {
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.75), rgba(240, 225, 210, 0.16) 28%, rgba(255, 190, 120, 0.06) 58%, rgba(255, 185, 115, 0.6) 100%);
+  opacity: var(--a);
+}
+
+/* staggered rows, scrubbed */
+.lg-row {
+  --ri: clamp(0, calc(var(--r) * 3.2 - var(--i) * 0.55), 1);
+  opacity: var(--ri);
+  transform: translateY(calc((1 - var(--ri)) * 10px));
+}
+
+.lg__head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.lg__eyebrow {
+  margin: 0 0 4px;
+  font-size: 0.66rem;
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: rgba(225, 235, 252, 0.62);
+}
+
+.lg__id {
+  margin: 0;
+  font-size: 1.6rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+
+.lg__swap {
+  display: grid;
+}
+
+.lg__swap > span {
+  grid-area: 1 / 1;
+}
+
+.lg__swap .is-normal {
+  opacity: calc(1 - var(--a));
+}
+
+.lg__swap .is-alert {
+  opacity: var(--a);
+}
+
+.lg__status {
+  margin-top: 2px;
+  font-size: 0.78rem;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.lg__status > span {
+  display: inline-flex;
+  align-items: center;
+  justify-self: end;
+  gap: 8px;
+  padding: 7px 12px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.lg__status .is-alert {
+  color: #ffd2a6;
+  background: rgba(255, 170, 90, 0.12);
+  border-color: rgba(255, 185, 115, 0.3);
+}
+
+.lg__dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+}
+
+.lg__dot--ok {
+  background: #7ce8b4;
+  box-shadow: 0 0 0 3px rgba(124, 232, 180, 0.16);
+}
+
+.lg__dot--warn {
+  background: #ffb36b;
+  box-shadow: 0 0 0 3px rgba(255, 179, 107, 0.18);
+}
+
+.lg__route {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: end;
+  gap: 16px;
+  margin: 24px 0 20px;
+  padding: 18px 18px 16px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.05);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.12), inset 0 0 0 1px rgba(255, 255, 255, 0.06);
+}
+
+.lg__port {
+  display: grid;
+  gap: 4px;
+}
+
+.lg__port--end {
+  text-align: right;
+}
+
+.lg__code {
+  font-size: 0.66rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  color: rgba(160, 215, 255, 0.95);
+}
+
+.lg__city {
+  font-size: 1.22rem;
+  font-weight: 500;
+  letter-spacing: -0.015em;
+  line-height: 1.1;
+}
+
+.lg__path {
+  position: relative;
+  height: 2px;
+  margin-bottom: 9px;
+  border-radius: 2px;
+  background: repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.3) 0 3px, transparent 3px 7px);
+}
+
+.lg__progress {
+  position: absolute;
+  inset: 0 42% 0 0;
+  border-radius: inherit;
+  background: linear-gradient(90deg, rgba(160, 215, 255, 0.25), rgba(185, 228, 255, 0.95));
+}
+
+.lg__vessel {
+  position: absolute;
+  left: 58%;
+  top: 50%;
+  width: 10px;
+  height: 10px;
+  translate: -50% -50%;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 0 0 4px rgba(160, 215, 255, 0.22);
+}
+
+.lg__grid {
+  margin: 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.lg__grid dt {
+  margin-bottom: 6px;
+  font-size: 0.66rem;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: rgba(225, 235, 252, 0.6);
+}
+
+.lg__grid dd {
+  margin: 0;
+  font-size: 1.02rem;
+  font-weight: 500;
+}
+
+.lg__warn {
+  color: #ffc792;
+}
+
+.lg__risk {
+  overflow: hidden;
+  max-height: calc(var(--a) * 9em);
+  opacity: var(--a);
+  margin-top: calc(var(--a) * 18px);
+  padding: calc(var(--a) * 14px) 16px;
+  border-radius: 16px;
+  background: rgba(255, 168, 88, 0.09);
+  box-shadow: inset 0 0 0 1px rgba(255, 185, 115, 0.22);
+  font-size: 0.84rem;
+}
+
+.lg__risk-head {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin: 0 0 10px;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #ffc792;
+}
+
+.lg__risk-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 3px 0;
+  color: rgba(240, 232, 225, 0.82);
+}
+
+.lg__risk-row s {
+  color: rgba(225, 225, 230, 0.55);
+}
+
+.lg__risk-row strong {
+  font-weight: 600;
+  color: #ffd2a6;
+}
+
+.lg__foot {
+  margin-top: 18px;
+  font-size: 0.64rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: rgba(215, 228, 248, 0.42);
+}
+
+.story__label {
+  transform: translate(-50%, -50%);
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  white-space: nowrap;
+  padding: 9px 16px 9px 12px;
+  border-radius: 999px;
+  background: rgba(6, 14, 28, 0.6);
+  border: 1px solid rgba(127, 214, 255, 0.35);
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+  color: var(--ink);
+  font-size: 0.86rem;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+}
+
+.story__label-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--accent);
+  box-shadow: 0 0 12px var(--accent);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .story__pulse {
+    animation: none;
+  }
+}
+
+/* ---------- Nav ---------- */
+.hero__nav {
+  position: absolute;
+  z-index: 3;
+  top: 0;
+  left: 0;
+  right: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: clamp(24px, 2.6vw, 44px) var(--gutter);
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--ink);
+  text-decoration: none;
+  font-size: 0.82rem;
+  font-weight: 600;
+  letter-spacing: 0.42em;
+  margin-right: -0.42em;
+}
+
+.brand__mark {
+  width: 14px;
+  height: 14px;
+  border: 1.5px solid rgba(190, 215, 255, 0.85);
+  transform: rotate(45deg);
+  position: relative;
+}
+
+.brand__mark::after {
+  content: '';
+  position: absolute;
+  inset: 3px;
+  background: linear-gradient(135deg, #cfe2ff, #6fb6ff);
+}
+
+/* ---------- Centred copy ---------- */
+.hero__content {
+  position: absolute;
+  z-index: 2;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 0 var(--gutter);
+  opacity: var(--text-o);
+  /* Drift up slightly as it fades; translate only (no scale) keeps glyphs crisp. */
+  transform: translateY(calc((1 - var(--text-o)) * -28px));
+}
+
+.hero[data-text-hidden='true'] .hero__content {
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.hero__eyebrow {
+  margin: 0 0 clamp(1.4rem, 2.4vh, 2rem);
+  display: inline-flex;
+  align-items: center;
+  gap: 16px;
+  font-size: 0.74rem;
+  font-weight: 500;
+  letter-spacing: 0.36em;
+  margin-right: -0.36em;
+  text-transform: uppercase;
+  color: rgba(214, 228, 252, 0.8);
+}
+
+.hero__eyebrow::before,
+.hero__eyebrow::after {
+  content: '';
+  width: 40px;
+  height: 1px;
+}
+
+.hero__eyebrow::before {
+  background: linear-gradient(90deg, rgba(140, 190, 255, 0), rgba(140, 190, 255, 0.85));
+}
+
+.hero__eyebrow::after {
+  background: linear-gradient(270deg, rgba(140, 190, 255, 0), rgba(140, 190, 255, 0.85));
+}
+
+.hero__title {
+  margin: 0;
+  font-size: clamp(3.4rem, 6.1vw, 7.4rem);
+  font-weight: 500;
+  line-height: 1;
+  letter-spacing: -0.042em;
+  text-shadow: 0 2px 40px rgba(0, 4, 16, 0.55);
+}
+
+.hero__title > span {
+  display: block;
+}
+
+.hero__title-accent {
+  background: linear-gradient(100deg, #f4f7ff 8%, #bcd6ff 50%, #92d8ff 92%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  padding-bottom: 0.08em;
+  /* text-shadow is invisible on clipped text; use a filter glow instead */
+  filter: drop-shadow(0 2px 30px rgba(0, 4, 16, 0.5));
+}
+
+.hero__lede {
+  margin: clamp(1.4rem, 2.8vh, 2.2rem) auto clamp(2rem, 4vh, 2.8rem);
+  max-width: 36rem;
+  font-size: clamp(1.05rem, 1.12vw, 1.25rem);
+  line-height: 1.6;
+  color: rgba(222, 232, 252, 0.84);
+  text-shadow: 0 1px 18px rgba(0, 4, 16, 0.7);
+}
+
+.cta {
+  --glow: rgba(110, 175, 255, 0);
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  padding: 16px 24px 16px 28px;
+  border-radius: 999px;
+  border: 1px solid rgba(170, 205, 255, 0.34);
+  background: rgba(10, 20, 42, 0.5);
+  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(14px);
+  color: var(--ink);
+  font-size: 0.98rem;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+  text-decoration: none;
+  box-shadow: 0 0 0 0 var(--glow), inset 0 1px 0 rgba(255, 255, 255, 0.07);
+  transition: border-color 0.4s ease, background-color 0.4s ease, box-shadow 0.5s ease;
+}
+
+.cta svg {
+  transition: transform 0.45s cubic-bezier(0.2, 0.7, 0.1, 1);
+}
+
+.cta:hover {
+  --glow: rgba(110, 175, 255, 0.22);
+  border-color: rgba(190, 220, 255, 0.62);
+  background: rgba(24, 44, 84, 0.58);
+  box-shadow: 0 0 34px 2px var(--glow), inset 0 1px 0 rgba(255, 255, 255, 0.1);
+}
+
+.cta:hover svg {
+  transform: translateX(4px);
+}
+
+.cta:focus-visible {
+  outline: 2px solid #9cc8ff;
+  outline-offset: 4px;
+}
+
+/* ---------- Footnotes ---------- */
+.hero__credit {
+  position: absolute;
+  z-index: 3;
+  right: var(--gutter);
+  bottom: clamp(16px, 2vw, 28px);
+  margin: 0;
+  font-size: 0.68rem;
+  letter-spacing: 0.02em;
+  color: rgba(200, 215, 240, 0.42);
+  text-align: right;
+}
+
+.hero__credit a {
+  color: inherit;
+  text-decoration: none;
+  border-bottom: 1px solid rgba(200, 215, 240, 0.2);
+}
+
+.hero__credit a:hover {
+  color: rgba(220, 232, 255, 0.8);
+}
+
+.hero__notice {
+  position: absolute;
+  z-index: 4;
+  left: 50%;
+  bottom: 56px;
+  transform: translateX(-50%);
+  margin: 0;
+  padding: 10px 16px;
+  border-radius: 8px;
+  font-size: 0.78rem;
+  color: #ffd9a8;
+  background: rgba(40, 24, 6, 0.6);
+  border: 1px solid rgba(255, 190, 110, 0.3);
+}
+
+.hero__boundary {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 1px;
+  height: 1px;
+}
+
+/* ---------- Load reveal choreography ---------- */
+.reveal {
+  opacity: 0;
+}
+
+.hero.is-revealed .reveal {
+  animation: hero-rise 1.6s cubic-bezier(0.16, 0.8, 0.12, 1) both;
+  animation-delay: calc(var(--reveal-base) + var(--d, 0s));
+}
+
+.hero.is-instant .reveal {
+  animation-duration: 0.9s;
+}
+
+@keyframes hero-rise {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 18px, 0);
+    filter: blur(6px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+    filter: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero.is-revealed .reveal {
+    animation-name: hero-fade;
+    animation-duration: 0.6s;
+  }
+  .cta svg,
+  .cta {
+    transition: none;
+  }
+}
+
+@keyframes hero-fade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* ---------- No-WebGL fallback ---------- */
+.hero__fallback {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(48vmin 48vmin at 50% 50%, rgba(70, 130, 255, 0.28), rgba(30, 60, 140, 0.08) 60%, transparent 72%),
+    radial-gradient(60vmax 40vmax at 20% 20%, rgba(90, 50, 160, 0.14), transparent 70%),
+    radial-gradient(1px 1px at 20% 30%, #fff, transparent),
+    radial-gradient(1px 1px at 80% 15%, #dfe9ff, transparent),
+    radial-gradient(1px 1px at 55% 80%, #fff, transparent),
+    radial-gradient(1px 1px at 35% 65%, #cfdcff, transparent),
+    radial-gradient(1px 1px at 90% 70%, #fff, transparent),
+    var(--space);
+}
+
+/* ---------- Shorter desktop screens (1366Ã—768, 1280Ã—720) ---------- */
+@media (max-height: 800px) {
+  .hero__title {
+    font-size: clamp(3.2rem, 5.4vw, 5.6rem);
+  }
+  .hero__lede {
+    margin-top: 1.3rem;
+    margin-bottom: 1.8rem;
+  }
+  .hero__eyebrow {
+    margin-bottom: 1.2rem;
+  }
+}

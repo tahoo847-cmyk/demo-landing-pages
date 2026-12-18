@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Qubictron — Global Logistics. Intelligent Decisions.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "./node_modules/three/build/three.module.js",
+      "three/addons/": "./node_modules/three/examples/jsm/",
+      "gsap": "./node_modules/gsap/index.js",
+      "gsap/ScrollTrigger": "./node_modules/gsap/ScrollTrigger.js"
+    }
+  }
+  </script>
+</head>
+<body>
+  <canvas id="scene"></canvas>
+  <div id="blackout"></div>
+
+  <header class="nav">
+    <a class="brand" href="#" aria-label="Qubictron home">
+      <svg class="mark" viewBox="0 0 32 32" aria-hidden="true">
+        <path d="M16 2.5 28 9.25v13.5L16 29.5 4 22.75V9.25z" fill="none" stroke="currentColor" stroke-width="2"/>
+        <path d="M16 2.5v13.5M16 16l12-6.75M16 16 4 9.25" fill="none" stroke="currentColor" stroke-width="2"/>
+        <path d="M16 16v13.5" stroke="#47b4ff" stroke-width="2.4"/>
+        <circle cx="16" cy="16" r="2.4" fill="#47b4ff"/>
+      </svg>
+      <span>QUBICTRON</span>
+    </a>
+    <nav class="links">
+      <a href="#">Platform <i></i></a>
+      <a href="#">Solutions <i></i></a>
+      <a href="#">Network <i></i></a>
+      <a href="#">Insights <i></i></a>
+      <a href="#">Company</a>
+    </nav>
+    <div class="ctas">
+      <a class="btn btn-accent" href="#">Book a demo</a>
+      <a class="btn btn-ghost" href="#">Contact</a>
+    </div>
+  </header>
+
+  <main id="opener">
+    <div class="stage">
+      <p class="eyebrow" id="eyebrow"><span class="dot"></span> Logistics intelligence platform</p>
+
+      <h1 class="headline" id="headline" aria-label="Global Logistics. Intelligent Decisions.">
+        <span class="line" data-text="Global Logistics."></span>
+        <span class="line" data-text="Intelligent Decisions."></span>
+      </h1>
+
+      <p class="support" id="support" aria-label="Turning logistics data into intelligent decisions.">
+        <span class="line" data-text="Turning logistics data"></span>
+        <span class="line" data-text="into intelligent decisions."></span>
+      </p>
+
+      <div class="cue" id="cue"><span>Scroll</span><i></i></div>
+    </div>
+  </main>
+
+  <!-- Section 02: scroll length only; visuals live in the shared WebGL scene + fixed overlay below -->
+  <section id="shipment" aria-label="Shipment intelligence"></section>
+
+  <div class="s2" aria-live="off">
+    <svg class="s2-link" id="s2-link" aria-hidden="true"><path id="link-path" /><circle id="link-dot" r="3.2" /></svg>
+
+    <div class="s2-msgs">
+      <div class="msg"><h2>Visibility Is Only the Beginning.</h2><p>One shipment, every signal that matters &mdash; in a single view.</p></div>
+      <div class="msg"><h2>Know Where Your Cargo Is.</h2><p>Live position and route progress for every container, from origin port to destination.</p></div>
+      <div class="msg"><h2>Know When It Will Arrive.</h2><p>Predictive ETAs adapt as conditions change, so your team can plan ahead of the delay.</p></div>
+      <div class="msg"><h2>Know What Needs Attention.</h2><p>Risks surface early, with a clear next step &mdash; not another screen to watch.</p></div>
+    </div>
+
+    <h2 class="s2-final" id="s2-final">One Intelligent Platform.<span>Every Shipment Connected.</span></h2>
+
+    <aside class="panel" id="panel" aria-label="Shipment QBC-001 (fictional demonstration data)">
+      <header>
+        <span class="tag live"><i></i>Shipment</span>
+        <span class="tag">Illustrative data</span>
+      </header>
+      <div class="ident">
+        <div><small>Container</small><strong>QBC-001</strong></div>
+        <div class="cargo"><small>Cargo</small><span>Electronics</span></div>
+      </div>
+      <nav class="tabs"><span class="on">Tracking</span><span>ETA</span><span>Risk</span></nav>
+
+      <div class="blk">
+        <div class="blk-h"><span>Shipment Tracking</span><span class="status"><i></i>In Transit</span></div>
+        <svg class="route" viewBox="0 0 320 92" aria-hidden="true">
+          <defs><linearGradient id="rg" x1="0" x2="1"><stop offset="0" stop-color="#cfe9ff" /><stop offset="1" stop-color="#47b4ff" /></linearGradient></defs>
+          <path class="route-base" d="M22 74 C 110 4, 210 4, 298 74" />
+          <path class="route-prog" id="route-prog" d="M22 74 C 110 4, 210 4, 298 74" />
+          <circle class="port" cx="22" cy="74" r="4" />
+          <circle class="port end" cx="298" cy="74" r="4" />
+          <g id="route-ship"><circle class="ship-halo" r="9" /><circle class="ship" r="3.4" /></g>
+        </svg>
+        <div class="ports"><span><b>Shanghai</b>CNSHA</span><span class="to">&rarr;</span><span><b>Los Angeles</b>USLAX</span></div>
+      </div>
+
+      <div class="blk">
+        <div class="blk-h"><span>Estimated Arrival</span></div>
+        <div class="eta"><span id="eta-old">November 18</span><span id="eta-new" class="amber">November 21</span></div>
+        <div class="delta" id="eta-delta"><span class="chip">+3 days</span>Revised from November 18</div>
+      </div>
+
+      <div class="blk">
+        <div class="blk-h"><span>Risk Monitoring</span></div>
+        <div id="risk-body">
+          <div class="risk-row"><span class="chip">Potential Delay</span><span class="att">Requires attention</span></div>
+          <div class="meter"><i id="risk-meter"></i></div>
+          <p class="action"><small>Suggested action</small>Review delivery planning.</p>
+        </div>
+      </div>
+
+      <footer>Fictional demonstration scenario &mdash; not live Qubictron shipment data.</footer>
+    </aside>
+  </div>
+
+  <!-- Section 03: network intelligence world (scroll length only; visuals in the shared WebGL scene) -->
+  <section id="network" aria-label="Connected logistics intelligence"></section>
+
+  <div class="s3" aria-live="off">
+    <svg class="s2-link" id="s3-link" aria-hidden="true"><path id="s3-link-path" /><circle id="s3-link-dot" r="3.2" /></svg>
+    <svg class="s3-stems" id="s3-stems" aria-hidden="true">
+      <g><path class="glow" /><path class="flow" /><circle r="3" /></g>
+      <g><path class="glow" /><path class="flow" /><circle r="3" /></g>
+      <g><path class="glow" /><path class="flow" /><circle r="3" /></g>
+    </svg>
+
+    <!-- Phase 01: one shipment per disconnected source (spatial labels anchored to the 3D containers, then flown into the panel) -->
+    <div class="dtag" data-src="a"><i class="sig"></i><div><small>Shipment A</small><b>Carrier Tracking</b><span>Carrier portal &middot; updated 6 h ago</span></div></div>
+    <div class="dtag" data-src="b"><i class="sig"></i><div><small>Shipment B</small><b>Vessel Schedule</b><span>Emailed PDF &middot; 2 days old</span></div></div>
+    <div class="dtag" data-src="c"><i class="sig"></i><div><small>Shipment C</small><b>Port Updates</b><span>Terminal website &middot; unconfirmed</span></div></div>
+
+    <div class="s2-msgs">
+      <div class="msg"><h2>From Fragmented Data to Clear Decisions.</h2><p>Hundreds of shipments. Schedules, updates and signals scattered across disconnected systems &mdash; and no clear view of what needs attention.</p></div>
+      <div class="msg"><h2>One Connected View of Your Logistics Operations.</h2><p>Qubictron connects shipments, schedules, and risk signals into one intelligent view.</p></div>
+      <div class="msg"><h2>One Shipment Requires Attention.</h2><p>A delay is predicted on a single shipment &mdash; surfaced before it becomes a bigger problem.</p></div>
+      <div class="msg"><h2>See What Matters. Act Earlier. Plan Better.</h2><p>Operations become proactive instead of reactive.</p></div>
+    </div>
+
+    <h2 class="s2-final" id="s3-final" aria-label="One Connected System. Smarter Logistics Decisions.">
+      <span class="ln"><span>One Connected System.</span></span>
+      <span class="ln l2"><span>Smarter Logistics Decisions.</span></span>
+    </h2>
+
+    <p class="s3-credit" id="s3-credit">3D: &ldquo;40ft ISO General Container&rdquo; by Lex713 (CC BY 4.0) &middot; Port terminal: Innerscene (CC0)</p>
+
+    <aside class="uv" id="panel3" aria-label="Qubictron connected view (fictional demonstration data)">
+      <header class="uv-head">
+        <h3><i></i>Connected view</h3>
+        <span class="uv-note">Illustrative data</span>
+      </header>
+      <div class="fold" id="srcs3"><div class="srcs">
+        <span><i></i>Carrier tracking</span><span><i></i>Vessel schedule</span><span><i></i>Port updates</span>
+      </div></div>
+      <div class="rows">
+        <div class="row"><div class="id"><b>QBC-231</b><span>Shanghai &rarr; Hamburg</span></div><span class="pill">On schedule</span></div>
+        <div class="row" id="row-b"><div class="id"><b>QBC-248</b><span>Singapore &rarr; Rotterdam</span></div><span class="pill st"><em class="ok">On schedule</em><em class="warn">Potential delay</em></span></div>
+        <div class="row"><div class="id"><b>QBC-265</b><span>Busan &rarr; Antwerp</span></div><span class="pill">On schedule</span></div>
+      </div>
+      <div class="fold" id="detail3"><div class="fold-in">
+        <div class="hs-head">
+          <div><small>Container</small><b>QBC-248</b></div>
+          <span class="pill">In transit</span>
+        </div>
+        <div class="hs-meta">
+          <div class="fld"><small>Cargo</small><span>Electronics</span></div>
+          <div class="fld"><small>Route</small><span>Singapore &rarr; Rotterdam</span></div>
+        </div>
+        <div class="eta3">
+          <div class="fld was"><small>Original ETA</small><s>November 18</s></div>
+          <svg class="arw" viewBox="0 0 24 12" aria-hidden="true"><path d="M1 6h20M16 1l5 5-5 5" /></svg>
+          <div class="fld now"><small>Updated ETA</small><b>November 21</b></div>
+        </div>
+        <div class="attn"><i></i><span>Risk status</span><b>Potential Delay</b></div>
+      </div></div>
+      <div class="fold" id="acts3"><div class="fold-in">
+        <small class="lbl">Possible next steps</small>
+        <ol class="steps">
+          <li class="step"><i>1</i>Review the delay</li>
+          <li class="step"><i>2</i>Adjust delivery planning</li>
+          <li class="step"><i>3</i>Inform the customer</li>
+        </ol>
+      </div></div>
+      <footer>Fictional demonstration scenario &mdash; not live Qubictron shipment data.</footer>
+    </aside>
+  </div>
+
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>

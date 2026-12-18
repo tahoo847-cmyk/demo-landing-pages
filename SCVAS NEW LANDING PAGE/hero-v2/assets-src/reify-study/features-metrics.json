@@ -1,0 +1,55 @@
+{
+ "top": 5272,
+ "metrics": [
+  [
+   {
+    "t": "Essential Features",
+    "fs": "54px",
+    "fw": "600",
+    "lh": "64.8px",
+    "ls": "5.4px",
+    "ff": "Fahkwang",
+    "color": "rgb(219, 255, 77)",
+    "x": 375,
+    "y": 375,
+    "w": 690
+   },
+   {
+    "t": "Discover the Key Features that",
+    "fs": "24px",
+    "fw": "400",
+    "lh": "33.6px",
+    "ls": "2.4px",
+    "ff": "\"Inter Tight\"",
+    "color": "rgb(204, 204, 204)",
+    "x": 432,
+    "y": 460,
+    "w": 575
+   },
+   {
+    "t": "Automated Portfolio Management",
+    "fs": "20px",
+    "fw": "600",
+    "lh": "24px",
+    "ls": "2px",
+    "ff": "Fahkwang",
+    "color": "rgb(0, 0, 0)",
+    "x": 96,
+    "y": 800,
+    "w": 252
+   },
+   {
+    "t": "Effortlessly manage your inves",
+    "fs": "16px",
+    "fw": "400",
+    "lh": "22.4px",
+    "ls": "normal",
+    "ff": "\"Inter Tight\"",
+    "color": "rgb(0, 0, 0)",
+    "x": 96,
+    "y": 977,
+    "w": 252
+   }
+  ]
+ ]
+}

@@ -1,0 +1,61 @@
+<!doctype html>
+<!-- Dev-only inspection page (not part of the site build): renders a GLB with optional material highlight. -->
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <style>html,body{margin:0;background:#111;overflow:hidden}canvas{display:block}</style>
+  </head>
+  <body>
+    <script type="module">
+      import * as THREE from 'three'
+      import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js'
+      import { MeshoptDecoder } from 'three/examples/jsm/libs/meshopt_decoder.module.js'
+      const P = new URLSearchParams(location.search)
+      const v3 = (s, d) => new THREE.Vector3(...(s || d).split(',').map(Number))
+      const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true })
+      renderer.setSize(innerWidth, innerHeight)
+      renderer.outputColorSpace = THREE.SRGBColorSpace
+      document.body.appendChild(renderer.domElement)
+      const scene = new THREE.Scene()
+      scene.background = new THREE.Color('#222')
+      const cam = new THREE.PerspectiveCamera(+(P.get('fov') || 50), innerWidth / innerHeight, 0.05, 100)
+      cam.position.copy(v3(P.get('cam'), '0.5,2.2,-3'))
+      cam.lookAt(v3(P.get('look'), '0.5,0.8,-14'))
+      scene.add(new THREE.HemisphereLight('#ffffff', '#555555', 2.2))
+      const d = new THREE.DirectionalLight('#ffffff', 1.5)
+      d.position.set(3, 6, -4)
+      scene.add(d)
+      const loader = new GLTFLoader().setMeshoptDecoder(MeshoptDecoder)
+      const hl = P.get('hl')
+      loader.load(P.get('src'), (g) => {
+        const stats = {}
+        g.scene.traverse((o) => {
+          if (!o.isMesh) return
+          const m = o.material
+          const n = m.name
+          const t = (o.geometry.index ? o.geometry.index.count : o.geometry.attributes.position.count) / 3
+          stats[n] = (stats[n] || 0) + t
+          if (hl) {
+            const on = hl.split('|').includes(n)
+            o.material = new THREE.MeshStandardMaterial({ color: on ? '#ff2a2a' : '#8a8a8a', emissive: on ? '#aa0000' : '#000', roughness: 0.8 })
+          }
+          if (P.get('hide') && P.get('hide').split('|').includes(n)) o.visible = false
+        })
+        scene.add(g.scene)
+        renderer.render(scene, cam)
+        // ?pick=x,y (pixels): report the material hit at that screen point
+        if (P.get('pick')) {
+          const rc = new THREE.Raycaster()
+          window.__pick = P.get('pick').split(';').map((s) => {
+            const [x, y] = s.split(',').map(Number)
+            rc.setFromCamera(new THREE.Vector2((x / innerWidth) * 2 - 1, -(y / innerHeight) * 2 + 1), cam)
+            const h = rc.intersectObject(g.scene, true).slice(0, 3)
+            return h.map((i) => `${i.object.material.name}@${i.distance.toFixed(2)} side:${i.object.material.side} op:${i.object.material.opacity}`).join(' | ')
+          })
+        }
+        window.__stats = stats
+        window.__ready = true
+      })
+    </script>
+  </body>
+</html>

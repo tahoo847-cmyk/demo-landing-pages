@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    @apply bg-cream text-ink font-sans text-body antialiased;
+    overflow-x: hidden;
+  }
+  h1, h2, h3, h4 { @apply font-serif font-normal; }
+  ::selection { background: #E98C80; color: #292822; }
+  :focus-visible { outline: 2px solid #B85D48; outline-offset: 3px; }
+  img { @apply block max-w-full; }
+}
+
+@layer components {
+  .wrap { @apply mx-auto w-full max-w-site px-5 sm:px-8 lg:px-12; }
+  .eyebrow { @apply font-sans text-[0.75rem] font-medium uppercase tracking-[0.18em] text-olive; }
+  .btn {
+    @apply inline-flex items-center gap-3 bg-ink px-7 py-4 text-ui font-medium uppercase text-cream transition-colors duration-300 hover:bg-terracotta;
+  }
+  .link-line {
+    @apply inline-flex items-center gap-2 border-b border-ink/40 pb-1 text-ui font-medium uppercase transition-colors duration-300 hover:border-terracotta hover:text-terracotta;
+  }
+  .line-mask { @apply block overflow-hidden pb-[0.08em]; }
+  .line-mask > span { @apply block; }
+}

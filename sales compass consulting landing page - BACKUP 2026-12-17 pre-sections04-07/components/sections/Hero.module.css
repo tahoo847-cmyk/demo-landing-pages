@@ -1,0 +1,24 @@
+.promise p {
+  font: 500 clamp(21px, 1.8vw, 34px)/1.25 var(--display);
+  letter-spacing: -.025em;
+}
+.promise em {
+  color: var(--champagne);
+  letter-spacing: -.02em;
+}
+.promise span {
+  display: block;
+  margin-top: .4em;
+  font-size: clamp(12px, .95vw, 17px);
+  letter-spacing: .012em;
+}
+@media (max-width: 900px) {
+  .promise span {
+    max-width: 27em;
+    margin-left: auto;
+  }
+}
+@media (max-width: 480px) {
+  .promise p { font-size: 5.1vw; }
+  .promise span { font-size: 12px; }
+}

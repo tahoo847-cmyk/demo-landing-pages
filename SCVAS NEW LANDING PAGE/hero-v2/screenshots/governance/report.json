@@ -1,0 +1,672 @@
+[
+ {
+  "size": "1728x892",
+  "reg": {
+   "hero": 0,
+   "s02": 0,
+   "s03": 0.15,
+   "s04_s1": 0,
+   "s04_s3": 0
+  },
+  "states": {
+   "governance": {
+    "framework": {
+     "l": 969,
+     "t": 287,
+     "r": 1489,
+     "b": 721
+    },
+    "frameworkInView": true,
+    "clearOfCopy": true,
+    "clearOfLegend": true,
+    "clearOfClose": true,
+    "closeClearOfCaps": true,
+    "copyFits": true,
+    "noWrap": true,
+    "capsOn": [
+     1,
+     0,
+     0
+    ],
+    "partsHl": [
+     0,
+     0,
+     1
+    ],
+    "partsDim": [
+     1,
+     1,
+     0
+    ],
+    "hoverAttr": "-1",
+    "hoveredPart": -1,
+    "titlePx": 56,
+    "capTextPx": 15,
+    "canvases": 5
+   },
+   "risk": {
+    "framework": {
+     "l": 963,
+     "t": 293,
+     "r": 1482,
+     "b": 721
+    },
+    "frameworkInView": true,
+    "clearOfCopy": true,
+    "clearOfLegend": true,
+    "clearOfClose": true,
+    "closeClearOfCaps": true,
+    "copyFits": true,
+    "noWrap": true,
+    "capsOn": [
+     0,
+     1,
+     0
+    ],
+    "partsHl": [
+     0,
+     1,
+     0
+    ],
+    "partsDim": [
+     1,
+     0,
+     0.5
+    ],
+    "hoverAttr": "-1",
+    "hoveredPart": -1,
+    "titlePx": 56,
+    "capTextPx": 15,
+    "canvases": 5
+   },
+   "regulation": {
+    "framework": {
+     "l": 965,
+     "t": 277,
+     "r": 1488,
+     "b": 735
+    },
+    "frameworkInView": true,
+    "clearOfCopy": true,
+    "clearOfLegend": true,
+    "clearOfClose": true,
+    "closeClearOfCaps": true,
+    "copyFits": true,
+    "noWrap": true,
+    "capsOn": [
+     0,
+     0,
+     1
+    ],
+    "partsHl": [
+     1,
+     0,
+     0
+    ],
+    "partsDim": [
+     0,
+     0.5,
+     0.5
+    ],
+    "hoverAttr": "-1",
+    "hoveredPart": -1,
+    "titlePx": 56,
+    "capTextPx": 15,
+    "canvases": 5
+   },
+   "closing": {
+    "framework": {
+     "l": 973,
+     "t": 283,
+     "r": 1480,
+     "b": 726
+    },
+    "frameworkInView": true,
+    "clearOfCopy": true,
+    "clearOfLegend": true,
+    "clearOfClose": true,
+    "closeClearOfCaps": true,
+    "copyFits": true,
+    "noWrap": true,
+    "capsOn": [
+     1,
+     1,
+     1
+    ],
+    "partsHl": [
+     1,
+     1,
+     1
+    ],
+    "partsDim": [
+     0,
+     0,
+     0
+    ],
+    "hoverAttr": "-1",
+    "hoveredPart": -1,
+    "titlePx": 56,
+    "capTextPx": 15,
+    "canvases": 5
+   }
+  },
+  "before": {
+   "framework": {
+    "l": 969,
+    "t": 287,
+    "r": 1489,
+    "b": 721
+   },
+   "frameworkInView": true,
+   "clearOfCopy": true,
+   "clearOfLegend": true,
+   "clearOfClose": true,
+   "closeClearOfCaps": true,
+   "copyFits": true,
+   "noWrap": true,
+   "capsOn": [
+    1,
+    0,
+    0
+   ],
+   "partsHl": [
+    0,
+    0,
+    1
+   ],
+   "partsDim": [
+    1,
+    1,
+    0
+   ],
+   "hoverAttr": "-1",
+   "hoveredPart": -1,
+   "titlePx": 56,
+   "capTextPx": 15,
+   "canvases": 5
+  },
+  "hovers": [
+   {
+    "framework": {
+     "l": 969,
+     "t": 287,
+     "r": 1489,
+     "b": 721
+    },
+    "frameworkInView": true,
+    "clearOfCopy": true,
+    "clearOfLegend": true,
+    "clearOfClose": true,
+    "closeClearOfCaps": true,
+    "copyFits": true,
+    "noWrap": true,
+    "capsOn": [
+     1,
+     0,
+     0
+    ],
+    "partsHl": [
+     0,
+     0,
+     1
+    ],
+    "partsDim": [
+     1,
+     1,
+     0
+    ],
+    "hoverAttr": "0",
+    "hoveredPart": 2,
+    "titlePx": 56,
+    "capTextPx": 15,
+    "canvases": 5
+   },
+   {
+    "framework": {
+     "l": 969,
+     "t": 287,
+     "r": 1489,
+     "b": 721
+    },
+    "frameworkInView": true,
+    "clearOfCopy": true,
+    "clearOfLegend": true,
+    "clearOfClose": true,
+    "closeClearOfCaps": true,
+    "copyFits": true,
+    "noWrap": true,
+    "capsOn": [
+     1,
+     0,
+     0
+    ],
+    "partsHl": [
+     0,
+     0,
+     1
+    ],
+    "partsDim": [
+     1,
+     1,
+     0
+    ],
+    "hoverAttr": "1",
+    "hoveredPart": 1,
+    "titlePx": 56,
+    "capTextPx": 15,
+    "canvases": 5
+   },
+   {
+    "framework": {
+     "l": 969,
+     "t": 287,
+     "r": 1489,
+     "b": 721
+    },
+    "frameworkInView": true,
+    "clearOfCopy": true,
+    "clearOfLegend": true,
+    "clearOfClose": true,
+    "closeClearOfCaps": true,
+    "copyFits": true,
+    "noWrap": true,
+    "capsOn": [
+     1,
+     0,
+     0
+    ],
+    "partsHl": [
+     0,
+     0,
+     1
+    ],
+    "partsDim": [
+     1,
+     1,
+     0
+    ],
+    "hoverAttr": "2",
+    "hoveredPart": 0,
+    "titlePx": 56,
+    "capTextPx": 15,
+    "canvases": 5
+   }
+  ],
+  "afterHover": {
+   "framework": {
+    "l": 969,
+    "t": 287,
+    "r": 1489,
+    "b": 721
+   },
+   "frameworkInView": true,
+   "clearOfCopy": true,
+   "clearOfLegend": true,
+   "clearOfClose": true,
+   "closeClearOfCaps": true,
+   "copyFits": true,
+   "noWrap": true,
+   "capsOn": [
+    1,
+    0,
+    0
+   ],
+   "partsHl": [
+    0,
+    0,
+    1
+   ],
+   "partsDim": [
+    1,
+    1,
+    0
+   ],
+   "hoverAttr": "-1",
+   "hoveredPart": -1,
+   "titlePx": 56,
+   "capTextPx": 15,
+   "canvases": 5
+  },
+  "reverse": 0,
+  "perf": {
+   "avg": 17.1,
+   "p95": 21
+  },
+  "errors": []
+ },
+ {
+  "size": "1440x900",
+  "reg": {
+   "hero": 0.06,
+   "s02": 0,
+   "s03": 0.25,
+   "s04_s1": 0,
+   "s04_s3": 0
+  },
+  "states": {
+   "governance": {
+    "framework": {
+     "l": 815,
+     "t": 305,
+     "r": 1288,
+     "b": 701
+    },
+    "frameworkInView": true,
+    "clearOfCopy": true,
+    "clearOfLegend": true,
+    "clearOfClose": true,
+    "closeClearOfCaps": true,
+    "copyFits": true,
+    "noWrap": true,
+    "capsOn": [
+     1,
+     0,
+     0
+    ],
+    "partsHl": [
+     0,
+     0,
+     1
+    ],
+    "partsDim": [
+     1,
+     1,
+     0
+    ],
+    "hoverAttr": "-1",
+    "hoveredPart": -1,
+    "titlePx": 50,
+    "capTextPx": 14,
+    "canvases": 5
+   },
+   "risk": {
+    "framework": {
+     "l": 810,
+     "t": 310,
+     "r": 1281,
+     "b": 700
+    },
+    "frameworkInView": true,
+    "clearOfCopy": true,
+    "clearOfLegend": true,
+    "clearOfClose": true,
+    "closeClearOfCaps": true,
+    "copyFits": true,
+    "noWrap": true,
+    "capsOn": [
+     0,
+     1,
+     0
+    ],
+    "partsHl": [
+     0,
+     1,
+     0
+    ],
+    "partsDim": [
+     1,
+     0,
+     0.5
+    ],
+    "hoverAttr": "-1",
+    "hoveredPart": -1,
+    "titlePx": 50,
+    "capTextPx": 14,
+    "canvases": 5
+   },
+   "regulation": {
+    "framework": {
+     "l": 812,
+     "t": 296,
+     "r": 1287,
+     "b": 713
+    },
+    "frameworkInView": true,
+    "clearOfCopy": true,
+    "clearOfLegend": true,
+    "clearOfClose": true,
+    "closeClearOfCaps": true,
+    "copyFits": true,
+    "noWrap": true,
+    "capsOn": [
+     0,
+     0,
+     1
+    ],
+    "partsHl": [
+     1,
+     0,
+     0
+    ],
+    "partsDim": [
+     0,
+     0.5,
+     0.5
+    ],
+    "hoverAttr": "-1",
+    "hoveredPart": -1,
+    "titlePx": 50,
+    "capTextPx": 14,
+    "canvases": 5
+   },
+   "closing": {
+    "framework": {
+     "l": 819,
+     "t": 302,
+     "r": 1279,
+     "b": 705
+    },
+    "frameworkInView": true,
+    "clearOfCopy": true,
+    "clearOfLegend": true,
+    "clearOfClose": true,
+    "closeClearOfCaps": true,
+    "copyFits": true,
+    "noWrap": true,
+    "capsOn": [
+     1,
+     1,
+     1
+    ],
+    "partsHl": [
+     1,
+     1,
+     1
+    ],
+    "partsDim": [
+     0,
+     0,
+     0
+    ],
+    "hoverAttr": "-1",
+    "hoveredPart": -1,
+    "titlePx": 50,
+    "capTextPx": 14,
+    "canvases": 5
+   }
+  },
+  "before": {
+   "framework": {
+    "l": 815,
+    "t": 305,
+    "r": 1288,
+    "b": 701
+   },
+   "frameworkInView": true,
+   "clearOfCopy": true,
+   "clearOfLegend": true,
+   "clearOfClose": true,
+   "closeClearOfCaps": true,
+   "copyFits": true,
+   "noWrap": true,
+   "capsOn": [
+    1,
+    0,
+    0
+   ],
+   "partsHl": [
+    0,
+    0,
+    1
+   ],
+   "partsDim": [
+    1,
+    1,
+    0
+   ],
+   "hoverAttr": "-1",
+   "hoveredPart": -1,
+   "titlePx": 50,
+   "capTextPx": 14,
+   "canvases": 5
+  },
+  "hovers": [
+   {
+    "framework": {
+     "l": 815,
+     "t": 305,
+     "r": 1288,
+     "b": 701
+    },
+    "frameworkInView": true,
+    "clearOfCopy": true,
+    "clearOfLegend": true,
+    "clearOfClose": true,
+    "closeClearOfCaps": true,
+    "copyFits": true,
+    "noWrap": true,
+    "capsOn": [
+     1,
+     0,
+     0
+    ],
+    "partsHl": [
+     0,
+     0,
+     1
+    ],
+    "partsDim": [
+     1,
+     1,
+     0
+    ],
+    "hoverAttr": "0",
+    "hoveredPart": 2,
+    "titlePx": 50,
+    "capTextPx": 14,
+    "canvases": 5
+   },
+   {
+    "framework": {
+     "l": 815,
+     "t": 305,
+     "r": 1288,
+     "b": 701
+    },
+    "frameworkInView": true,
+    "clearOfCopy": true,
+    "clearOfLegend": true,
+    "clearOfClose": true,
+    "closeClearOfCaps": true,
+    "copyFits": true,
+    "noWrap": true,
+    "capsOn": [
+     1,
+     0,
+     0
+    ],
+    "partsHl": [
+     0,
+     0,
+     1
+    ],
+    "partsDim": [
+     1,
+     1,
+     0
+    ],
+    "hoverAttr": "1",
+    "hoveredPart": 1,
+    "titlePx": 50,
+    "capTextPx": 14,
+    "canvases": 5
+   },
+   {
+    "framework": {
+     "l": 815,
+     "t": 305,
+     "r": 1288,
+     "b": 701
+    },
+    "frameworkInView": true,
+    "clearOfCopy": true,
+    "clearOfLegend": true,
+    "clearOfClose": true,
+    "closeClearOfCaps": true,
+    "copyFits": true,
+    "noWrap": true,
+    "capsOn": [
+     1,
+     0,
+     0
+    ],
+    "partsHl": [
+     0,
+     0,
+     1
+    ],
+    "partsDim": [
+     1,
+     1,
+     0
+    ],
+    "hoverAttr": "2",
+    "hoveredPart": 0,
+    "titlePx": 50,
+    "capTextPx": 14,
+    "canvases": 5
+   }
+  ],
+  "afterHover": {
+   "framework": {
+    "l": 815,
+    "t": 305,
+    "r": 1288,
+    "b": 701
+   },
+   "frameworkInView": true,
+   "clearOfCopy": true,
+   "clearOfLegend": true,
+   "clearOfClose": true,
+   "closeClearOfCaps": true,
+   "copyFits": true,
+   "noWrap": true,
+   "capsOn": [
+    1,
+    0,
+    0
+   ],
+   "partsHl": [
+    0,
+    0,
+    1
+   ],
+   "partsDim": [
+    1,
+    1,
+    0
+   ],
+   "hoverAttr": "-1",
+   "hoveredPart": -1,
+   "titlePx": 50,
+   "capTextPx": 14,
+   "canvases": 5
+  },
+  "reverse": 0.02,
+  "perf": {
+   "avg": 17.6,
+   "p95": 26
+  },
+  "errors": []
+ }
+]

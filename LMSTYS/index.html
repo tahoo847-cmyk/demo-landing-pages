@@ -1,0 +1,1218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>LMSTYS — Let Me Speak to Your Supervisor</title>
+  <meta name="description" content="Find the right people, escalate unresolved complaints and take control of your customer service experience.">
+  <meta name="theme-color" content="#F5F4F0">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28'%3E%3Crect width='28' height='28' rx='8' fill='%230F1013'/%3E%3Cpath d='M7 20h4v-4h4v-4h3' fill='none' stroke='%23fff' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='20.6' cy='8.4' r='2.5' fill='%236A80FF'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="img/hero.webp" fetchpriority="high">
+  <link rel="stylesheet" href="styles.css?v=20261209k">
+  <link rel="stylesheet" href="sections.css?v=20261209k">
+  <link rel="stylesheet" href="app.css?v=20261209k">
+  <script>
+    document.documentElement.classList.add('js');
+    setTimeout(function () { document.documentElement.classList.add('is-ready'); }, 3000);
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <!-- Icon sprite -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 4h3l2 5-2.5 1.5a11 11 0 005 5L14 13l5 2v3a2 2 0 01-2 2A15 15 0 013 6a2 2 0 012-2z"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><path d="M3 6h18v12H3z"/><path d="M3 7l9 6 9-6"/></symbol>
+    <symbol id="i-at" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M16 12v1.5a2.5 2.5 0 005 0V12a9 9 0 10-3.5 7.1"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4 4"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7"/></symbol>
+    <symbol id="i-bell" viewBox="0 0 24 24"><path d="M6 16v-5a6 6 0 0112 0v5l1.5 2h-15z"/><path d="M10 20.5a2 2 0 004 0"/></symbol>
+    <symbol id="i-doc" viewBox="0 0 24 24"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5M10 13h6M10 17h6"/></symbol>
+    <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 5l7 8h-4.5v6h-5v-6H5z"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><path d="M9 9h11v11H9z"/><path d="M5 15V4h11"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></symbol>
+    <symbol id="i-edit" viewBox="0 0 24 24"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13.5 6.5l4 4"/></symbol>
+    <symbol id="i-grid" viewBox="0 0 24 24"><path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z"/></symbol>
+    <symbol id="i-folder" viewBox="0 0 24 24"><path d="M3 6h7l2 2h9v11H3z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M3 20a6 6 0 0112 0M16 4.5a3.5 3.5 0 010 7M18 14a6 6 0 013 6"/></symbol>
+    <symbol id="i-gear" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/></symbol>
+    <symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 015 .4c0 1.8-2.5 2.1-2.5 3.6M12 17h.01"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></symbol>
+    <symbol id="i-flag" viewBox="0 0 24 24"><path d="M5 21V4M5 4h12l-2.5 4L17 12H5"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3l1.9 5.6 5.6 1.9-5.6 1.9L12 18l-1.9-5.6-5.6-1.9 5.6-1.9z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-send" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></symbol>
+    <symbol id="i-chev" viewBox="0 0 24 24"><path d="M7 10l5 5 5-5"/></symbol>
+    <symbol id="i-msg" viewBox="0 0 24 24"><path d="M4 5h16v11h-6l-4 4v-4H4z"/></symbol>
+    <symbol id="i-share" viewBox="0 0 24 24"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="M8.2 10.8l7.6-4.4M8.2 13.2l7.6 4.4"/></symbol>
+    <symbol id="i-cal" viewBox="0 0 24 24"><path d="M4 6h16v14H4zM4 10h16M8 3v5M16 3v5"/></symbol>
+  </svg>
+
+  <!-- ============ NAVIGATION ============ -->
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a class="logo" href="#" aria-label="LMSTYS — home">
+        <svg class="logo__mark" viewBox="0 0 28 28" aria-hidden="true">
+          <rect width="28" height="28" rx="8" fill="#0F1013"/>
+          <path d="M7 20h4v-4h4v-4h3" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="20.6" cy="8.4" r="2.5" fill="#6A80FF"/>
+        </svg>
+        <span class="logo__word">lmstys</span>
+      </a>
+
+      <nav class="nav__links" aria-label="Primary">
+        <a href="#companies" data-scroll>Find a Company</a>
+        <a href="#assistant" data-scroll>AI Assistant <span class="tag">New</span></a>
+        <a href="#community" data-scroll>Community</a>
+        <a href="#how-it-works" data-scroll>How It Works</a>
+        <a href="#about" data-scroll>About</a>
+      </nav>
+
+      <div class="nav__actions">
+        <a class="nav__signin" href="#">Sign In</a>
+        <a class="btn btn--ink btn--sm" href="#search" data-focus-search>Get Help</a>
+        <button class="nav__burger" type="button" aria-expanded="false" aria-controls="mnav" aria-label="Open menu">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mnav" id="mnav" hidden>
+      <a href="#companies" data-scroll>Find a Company</a>
+      <a href="#assistant" data-scroll>AI Assistant <span class="tag">New</span></a>
+      <a href="#community" data-scroll>Community</a>
+      <a href="#how-it-works" data-scroll>How It Works</a>
+      <a href="#about" data-scroll>About</a>
+      <div class="mnav__foot">
+        <a class="btn btn--ghost" href="#">Sign In</a>
+        <a class="btn btn--ink" href="#search" data-focus-search>Get Help</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============ PROLOGUE · We've all been there (dark hero) ============ -->
+    <section class="pro" id="prologue" aria-labelledby="pro-title">
+      <div class="pro__sticky">
+        <div class="pro__bg" aria-hidden="true"><div class="pro__grid"></div><div class="pro__vignette"></div></div>
+        <figure class="pro__photo"><img src="img/hero.webp" alt="A woman on the phone at her desk, exasperated after another transfer" fetchpriority="high" decoding="async"></figure>
+        <div class="pro__inner">
+          <div class="pro__copy">
+            <h2 class="pro__title" id="pro-title">We’ve all <em>been there.</em></h2>
+            <ul class="pro__pains" aria-label="Familiar frustrations">
+              <li>Endless transfers</li><li>Automated responses</li><li>Hours on hold</li>
+            </ul>
+            <p class="pro__sub"><span class="pro__turn">It’s time to find a <em>better way.</em></span> Find the right people and get real answers — free for consumers at launch.</p>
+            <form class="pro-search" id="proSearch" role="search" autocomplete="off" novalidate>
+              <label for="proQ" class="sr-only">Which company do you need help with?</label>
+              <svg class="pro-search__icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4 4"/></svg>
+              <input id="proQ" type="text" spellcheck="false" placeholder="Which company do you need help with?">
+              <button type="submit" class="btn btn--accent pro-search__btn">Get Help <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+            </form>
+            <p class="pro__meta"><span><svg class="i" aria-hidden="true"><use href="#i-users"/></svg>Community-powered</span><span><svg class="i" aria-hidden="true"><use href="#i-shield"/></svg>Free for consumers at launch</span><a href="#hero" data-pro-skip>See how it works</a></p>
+          </div>
+
+          <div class="pro__stage">
+            <div class="pro__ghost" aria-hidden="true"></div>
+            <figure class="pro__call" aria-label="A familiar customer service call">
+              <div class="call__head">
+                <div class="call__who">
+                  <p class="call__kicker">Live call</p>
+                  <p class="call__dept"><span class="call__dept-a">Customer Care Line</span><span class="call__dept-b" aria-hidden="true">Accounts Department</span></p>
+                </div>
+                <span class="call__chip"><span class="call__dot" aria-hidden="true"></span><span id="callStatus">On hold</span></span>
+                <button class="call__sound" type="button" id="holdSound" aria-pressed="false" aria-label="Play hold music (muted by default)">
+                  <svg class="call__sound-off" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg>
+                  <svg class="call__sound-on" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z" fill="currentColor"/></svg>
+                </button>
+              </div>
+              <div class="call__main">
+                <div class="orb">
+                  <svg class="orb__ring" viewBox="0 0 200 200" aria-hidden="true"><circle class="orb__track" cx="100" cy="100" r="94"/><circle class="orb__ticks" cx="100" cy="100" r="84"/><circle class="orb__seg" cx="100" cy="100" r="94" pathLength="100" stroke-dasharray="22 78" stroke-dashoffset="0"/><circle class="orb__seg" cx="100" cy="100" r="94" pathLength="100" stroke-dasharray="22 78" stroke-dashoffset="-25"/><circle class="orb__seg" cx="100" cy="100" r="94" pathLength="100" stroke-dasharray="22 78" stroke-dashoffset="-50"/><circle class="orb__seg" cx="100" cy="100" r="94" pathLength="100" stroke-dasharray="22 78" stroke-dashoffset="-75"/></svg>
+                  <div class="call__wave" aria-hidden="true"><canvas></canvas></div>
+                  <div class="orb__core">
+                    <span class="orb__label">Duration</span>
+                    <span class="call__timer" id="callTimer">00:47:12</span>
+                    <span class="orb__tx">Transfer <b id="callTransfers">1 of 4</b></span>
+                  </div>
+                </div>
+                <div class="call__body">
+                  <ol class="call__log">
+                    <li class="clr"><div class="ln ln--bot"><p class="ln__who">Assistant<time>10:57</time></p><p class="ln__text">“Your call is important to us. Please listen carefully, as our menu options have changed.”</p></div></li>
+                    <li class="clr"><div class="ln ln--me"><p class="ln__who">You<time>10:58</time></p><p class="ln__text">Agent.</p></div></li>
+                    <li class="clr"><div class="ln ln--bot"><p class="ln__who">Assistant<time>10:58</time></p><p class="ln__text">“I can help with that. In a few words, tell me why you’re calling.”</p></div></li>
+                    <li class="clr"><div class="ln ln--me"><p class="ln__who">You<time>11:02</time></p><p class="ln__text">Representative!</p></div></li>
+                    <li class="clr is-current"><div class="ln ln--bot"><p class="ln__who">Assistant<time>11:02</time></p><p class="ln__text">“Sorry, I didn’t catch that. Did you say… billing?”</p></div></li>
+                    <li class="clr clr--x clr--sep"><p class="ln-sep"><svg class="i" aria-hidden="true"><use href="#i-share"/></svg>Transferred to <b>Accounts</b></p></li>
+                    <li class="clr clr--x"><div class="ln ln--me"><p class="ln__who">You<time>11:26</time></p><p class="ln__text">I want a live person!</p></div></li>
+                    <li class="clr clr--x"><div class="ln ln--bot"><p class="ln__who">Assistant<time>11:26</time></p><p class="ln__text">“All of our agents are currently assisting other customers. Please continue to hold.”</p></div></li>
+                    <li class="clr clr--x clr--sep"><p class="ln-sep"><svg class="i" aria-hidden="true"><use href="#i-share"/></svg>Transfer <b>4 of 4</b> · est. wait 52 min</p></li>
+                    <li class="clr clr--x clr--big"><div class="ln ln--me ln--big"><p class="ln__who">You<time>11:58</time></p><p class="ln__text">Let me speak to your <em>supervisor!</em></p></div></li>
+                  </ol>
+                  <div class="call__solve" aria-label="The LMSTYS way">
+                  <p class="solve__head"><span class="solve__mark" aria-hidden="true"><svg viewBox="4 4 20 20"><path d="M7 20h4v-4h4v-4h3" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="20.6" cy="8.4" r="2.5" fill="#fff"/></svg></span>There’s a better route<span class="solve__tag">LMSTYS</span></p>
+                  <p class="solve__title">Stop getting transferred. <em>Start getting answers.</em></p>
+                  <ul class="solve__list">
+                    <li><span class="solve__ic"><svg class="i"><use href="#i-flag"/></svg></span><div><b>The right department</b><small>Billing Disputes — skip the general queue</small></div></li>
+                    <li><span class="solve__ic"><svg class="i"><use href="#i-up"/></svg></span><div><b>A clear escalation path</b><small>When and how to ask for a supervisor</small></div></li>
+                    <li><span class="solve__ic"><svg class="i"><use href="#i-users"/></svg></span><div><b>What worked for others</b><small>Tips shared by consumers with the same issue</small></div></li>
+                  </ul>
+                  <a class="btn btn--accent solve__cta" href="#hero" data-pro-skip>Get Help <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+                </div>
+                </div>
+              </div>
+            </figure>
+          </div>
+        </div>
+        <div class="pro__cue" aria-hidden="true"><span></span>Scroll</div>
+      </div>
+    </section>
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="hero" aria-labelledby="hero-title">
+      <div class="hero__bg" aria-hidden="true">
+        <div class="hero__grid"></div>
+        <div class="hero__glow"></div>
+      </div>
+
+      <div class="hero__inner">
+        <!-- Left column: hero copy + scroll chapters (stacked in one grid cell) -->
+        <div class="hero__copy-col" id="how">
+          <div class="hero__copy" id="heroCopy">
+            <p class="eyebrow"><span class="eyebrow__dot" aria-hidden="true"></span>Community-powered consumer advocacy</p>
+
+            <h1 class="headline" id="hero-title">
+              <span class="line line--muted"><span class="line__in">Stop Getting Transferred.</span></span>
+              <span class="line"><span class="line__in">Start Getting <em>Answers.</em></span></span>
+            </h1>
+
+            <p class="hero__sub">Find the right escalation channels, learn from consumers who solved the same problem and take practical next steps — together.</p>
+
+            <form class="search" id="search" role="search" autocomplete="off" novalidate>
+              <label for="q" class="sr-only">Which company do you need help with?</label>
+              <div class="search__field">
+                <svg class="search__icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4 4"/></svg>
+                <span class="search__logo" id="selLogo" hidden></span>
+                <input id="q" name="company" type="text" spellcheck="false"
+                       placeholder="Which company do you need help with?"
+                       role="combobox" aria-expanded="false" aria-controls="suggest" aria-autocomplete="list">
+                <kbd class="search__kbd" aria-hidden="true">/</kbd>
+                <button type="submit" class="btn btn--ink search__btn">
+                  Get Help
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                </button>
+              </div>
+              <div class="suggest" id="suggest" role="listbox" aria-label="Company suggestions" data-lenis-prevent hidden></div>
+            </form>
+
+            <div class="quick" id="quick">
+              <span class="quick__label">Popular</span>
+            </div>
+            <p class="result" id="result" aria-live="polite" hidden></p>
+
+            <div class="hero__ctas">
+              <button class="link-cta" type="button" id="explore">
+                <span class="link-cta__ic" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></svg>
+                </span>
+                Explore How It Works
+              </button>
+              <p class="trust"><strong>Free</strong> for consumers at launch <span aria-hidden="true">·</span> Preview with sample data</p>
+            </div>
+          </div>
+
+          <!-- Scroll chapters -->
+          <div class="chapter" data-c="2" aria-hidden="true">
+            <p class="chapter__kicker"><span>02</span>The runaround</p>
+            <h2 class="chapter__title">Four transfers. Three ticket numbers. <em>Still no answer.</em></h2>
+            <p class="chapter__body">Most complaints never reach anyone who can fix them.</p>
+          </div>
+
+          <div class="chapter" data-c="3" aria-hidden="true">
+            <p class="chapter__kicker"><span>03</span>The pathway</p>
+            <h2 class="chapter__title">We map who can <em>actually</em> fix it.</h2>
+            <p class="chapter__body">We map the escalation path inside each company.</p>
+          </div>
+
+          <div class="chapter" data-c="4" aria-hidden="true">
+            <p class="chapter__kicker"><span>04</span>Resolution</p>
+            <h2 class="chapter__title">Clarity, control and a <em>real answer.</em></h2>
+            <p class="chapter__body">Clear status. The right contact. Next steps.</p>
+            <div class="chapter__cta">
+              <a class="btn btn--ink" href="#search" data-focus-search tabindex="-1">
+                Get Help
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </a>
+              <span class="chapter__note">Free for consumers at launch</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right column: the stage -->
+        <div class="hero__stage-col" id="stageCol">
+          <div class="hero-shots" aria-hidden="true">
+            <figure class="hero-shot is-on"><img src="img/ch1.webp" alt="" decoding="async"><figcaption><b>Day 23</b><span>Still unresolved</span></figcaption></figure>
+            <figure class="hero-shot"><img src="img/ch2.webp" alt="" decoding="async" loading="lazy"><figcaption><b>4 transfers</b><span>Zero answers</span></figcaption></figure>
+            <figure class="hero-shot"><img src="img/ch3.webp" alt="" decoding="async" loading="lazy"><figcaption><b>Right contact</b><span>Customer Relations</span></figcaption></figure>
+            <figure class="hero-shot"><img src="img/ch4.webp" alt="" decoding="async" loading="lazy"><figcaption><b>Resolved</b><span>Refund approved</span></figcaption></figure>
+            <p class="hero-shots__note">Sample case</p>
+          </div>
+          <div class="stage-wrap" id="stageWrap" aria-hidden="true">
+            <div class="stage" id="stage">
+              <div class="stage__3d" id="stage3d">
+
+                <!-- ===== STAGE 1 · The case ===== -->
+                <div class="layer layer--s1">
+                  <div class="s1el s1-sup">
+                    <div class="card sup">
+                      <div class="sup__row">
+                        <span class="avatar">DW</span>
+                        <div>
+                          <p class="t-strong">Dana Whitfield</p>
+                          <p class="t-muted">Customer Relations Supervisor</p>
+                        </div>
+                      </div>
+                      <div class="sup__foot">
+                        <span class="pill pill--open"><span class="dot"></span>Not reachable by phone tree</span>
+                        <span class="t-mono">L3</span>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="s1el s1-case">
+                    <div class="card case">
+                      <div class="case__head">
+                        <div class="co">
+                          <span class="co__mark"><svg viewBox="0 0 32 32"><path d="M10.5 22V10l11 12V10"/></svg></span>
+                          <div>
+                            <p class="t-strong">Northline Air</p>
+                            <p class="t-muted">Case LM-20418</p>
+                          </div>
+                        </div>
+                        <span class="pill pill--open"><span class="dot"></span>Unresolved · Day 23</span>
+                      </div>
+                      <p class="case__title">Refund for cancelled flight NL 2207</p>
+                      <p class="case__amount">$842.60 owed · Filed Nov 9</p>
+                      <div class="case__stats">
+                        <div><span>Transfers</span><strong>4</strong></div>
+                        <div><span>Tickets</span><strong>3</strong></div>
+                        <div><span>On hold</span><strong>6h 12m</strong></div>
+                      </div>
+                      <div class="case__track">
+                        <i class="x"></i><i class="x"></i><i></i><i class="x"></i><i></i><i class="x"></i><i class="x"></i><i></i>
+                      </div>
+                      <div class="case__trackmeta"><span>Contact attempts</span><span>Nov 9 → Dec 1</span></div>
+                    </div>
+                  </div>
+
+                  <div class="s1el s1-chat">
+                    <div class="card chat">
+                      <div class="chat__head">
+                        <span class="co__mark co__mark--sm"><svg viewBox="0 0 32 32"><path d="M10.5 22V10l11 12V10"/></svg></span>
+                        <p>Northline Support</p>
+                        <span class="t-mono">47:12</span>
+                      </div>
+                      <p class="chat__sys">Transferred · Billing → Refunds → Billing</p>
+                      <div class="msg msg--agent">I understand your frustration. Let me transfer you to the right department.</div>
+                      <div class="msg msg--me">That’s the fourth transfer today.</div>
+                      <div class="msg msg--agent msg--typing"><i></i><i></i><i></i></div>
+                    </div>
+                  </div>
+
+                  <div class="s1el s1-ai">
+                    <div class="card ai">
+                      <div class="ai__head">
+                        <span class="ai__icon"><svg viewBox="0 0 24 24"><path d="M12 3l1.9 5.6L19.5 10.5l-5.6 1.9L12 18l-1.9-5.6L4.5 10.5l5.6-1.9z"/></svg></span>
+                        <p>LMSTYS Assistant</p>
+                        <span class="t-mono">Suggestion</span>
+                      </div>
+                      <p class="ai__text">Skip the front line. <strong>Customer Relations</strong> resolves refund disputes at Northline 3.2× faster.</p>
+                      <div class="ai__actions">
+                        <span class="chip chip--accent">Escalate now</span>
+                        <span class="chip">View path</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- ===== STAGE 2 · The runaround ===== -->
+                <div class="layer layer--s2">
+                  <div class="s2-ring">
+                    <svg class="s2-ring__spin" viewBox="0 0 460 460">
+                      <circle cx="230" cy="230" r="220" class="ring-outer"/>
+                      <circle cx="230" cy="230" r="150" class="ring-inner"/>
+                      <path d="M224 4l9 6-9 6" class="ring-arrow"/>
+                      <path d="M236 444l-9 6 9 6" class="ring-arrow"/>
+                      <path d="M450 224l6 9 6-9" class="ring-arrow" transform="translate(-6 0)"/>
+                      <path d="M4 236l6-9 6 9" class="ring-arrow" transform="translate(0 0)"/>
+                    </svg>
+                  </div>
+
+                  <div class="card s2-core">
+                    <p class="t-mono">Case LM-20418</p>
+                    <p class="core__num"><span id="dayCount">23</span><small>days</small></p>
+                    <p class="t-muted">unresolved and counting</p>
+                    <div class="core__row"><span>0 answers</span><span>7 contacts</span></div>
+                  </div>
+
+                  <div class="frag" data-r="-3" data-to="1" style="left:210px;top:28px">
+                    <p class="frag__meta"><span>Phone · IVR</span><span>Nov 9</span></p>
+                    Your call is important to us. Estimated wait: 52 minutes.
+                  </div>
+                  <div class="frag frag--sys" data-r="3" style="left:428px;top:116px">
+                    <p class="frag__meta"><span>Email</span><span>Nov 12</span></p>
+                    Ticket #48213 has been closed.
+                  </div>
+                  <div class="frag" data-r="-2" data-to="2" style="left:444px;top:262px">
+                    <p class="frag__meta"><span>Live chat</span><span>Nov 18</span></p>
+                    Transferring you to another department…
+                  </div>
+                  <div class="frag" data-r="4" style="left:404px;top:418px">
+                    <p class="frag__meta"><span>Phone</span><span>Nov 21</span></p>
+                    We have no record of that request.
+                  </div>
+                  <div class="frag frag--sys" data-r="-3" data-to="3" style="left:218px;top:500px">
+                    <p class="frag__meta"><span>Phone</span><span>Nov 24</span></p>
+                    Call disconnected after 47:12 on hold.
+                  </div>
+                  <div class="frag" data-r="2" style="left:12px;top:420px">
+                    <p class="frag__meta"><span>Social DM</span><span>Nov 26</span></p>
+                    Please email support instead.
+                  </div>
+                  <div class="frag" data-r="-4" data-to="4" style="left:0px;top:262px">
+                    <p class="frag__meta"><span>Live chat</span><span>Nov 29</span></p>
+                    Escalations aren’t available at this time.
+                  </div>
+                  <div class="frag frag--sys" data-r="3" style="left:30px;top:114px">
+                    <p class="frag__meta"><span>Auto-reply</span><span>Dec 1</span></p>
+                    Reference #NL-99120. Please allow 7–10 days.
+                  </div>
+                </div>
+
+                <!-- ===== STAGE 3 · The pathway ===== -->
+                <div class="layer layer--s3">
+                  <div class="s3-path">
+                    <div class="s3-head">
+                      <span class="t-mono">Escalation path · Northline</span>
+                      <span class="t-mono s3-head__r">4 levels</span>
+                    </div>
+                    <svg class="s3-line" viewBox="0 0 640 600">
+                      <path d="M58 118V466" class="s3-line__base"/>
+                      <path d="M58 118V350" class="s3-line__draw" pathLength="1"/>
+                      <circle cx="58" cy="118" r="6" class="s3-dot s3-dot--x"/>
+                      <circle cx="58" cy="234" r="6" class="s3-dot s3-dot--x"/>
+                      <circle cx="58" cy="350" r="8" class="s3-dot s3-dot--rec"/>
+                      <circle cx="58" cy="350" r="14" class="s3-dot s3-dot--halo"/>
+                      <circle cx="58" cy="466" r="6" class="s3-dot"/>
+                    </svg>
+
+                    <div class="node node--1 node--dim">
+                      <span class="node__lvl">L1</span>
+                      <div class="node__body"><p class="node__role">Frontline support</p><p class="node__meta">Tried 4× · 52 min avg. hold</p></div>
+                      <span class="pill pill--open">Exhausted</span>
+                    </div>
+                    <div class="node node--2 node--dim">
+                      <span class="node__lvl">L2</span>
+                      <div class="node__body"><p class="node__role">Support team lead</p><p class="node__meta">Can’t approve refunds over $500</p></div>
+                      <span class="pill pill--open">Skip</span>
+                    </div>
+                    <div class="node node--3 node--rec">
+                      <span class="node__lvl">L3</span>
+                      <div class="node__body"><p class="node__role">Customer Relations</p><p class="node__meta">Dana Whitfield · Supervisor</p></div>
+                      <span class="pill pill--ok">Recommended</span>
+                    </div>
+                    <div class="node node--4">
+                      <span class="node__lvl">L4</span>
+                      <div class="node__body"><p class="node__role">Executive office</p><p class="node__meta">Fallback after 7 days</p></div>
+                      <span class="pill pill--open">Backup</span>
+                    </div>
+                  </div>
+
+                  <div class="card s3-ai">
+                    <div class="ai__head">
+                      <span class="ai__icon"><svg viewBox="0 0 24 24"><path d="M12 3l1.9 5.6L19.5 10.5l-5.6 1.9L12 18l-1.9-5.6L4.5 10.5l5.6-1.9z"/></svg></span>
+                      <p>Why this path</p>
+                    </div>
+                    <dl class="kv">
+                      <div><dt>Resolution rate</dt><dd>68%</dd></div>
+                      <div><dt>First response</dt><dd>1.8 days</dd></div>
+                      <div><dt>Refund authority</dt><dd>$5,000</dd></div>
+                    </dl>
+                    <div class="draft">
+                      <p class="t-mono">Escalation letter · drafted</p>
+                      <i style="width:92%"></i><i style="width:78%"></i><i style="width:86%"></i><i style="width:54%"></i>
+                    </div>
+                    <span class="chip chip--accent chip--block">Send to Customer Relations</span>
+                  </div>
+                </div>
+
+                <!-- ===== STAGE 4 · Resolution ===== -->
+                <div class="layer layer--s4">
+                  <div class="card s4-panel">
+                    <div class="panel__head">
+                      <div class="co">
+                        <span class="co__mark"><svg viewBox="0 0 32 32"><path d="M10.5 22V10l11 12V10"/></svg></span>
+                        <div>
+                          <p class="t-strong">Refund for cancelled flight NL 2207</p>
+                          <p class="t-muted">Northline Air · Case LM-20418</p>
+                        </div>
+                      </div>
+                      <span class="pill pill--ok pill--lg">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg>Resolved
+                      </span>
+                    </div>
+
+                    <div class="panel__grid">
+                      <div class="steps-wrap">
+                      <span class="steps__rail"><span class="steps__fill"></span></span>
+                      <ol class="steps">
+                        <li>
+                          <span class="step__ic"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span>
+                          <div><p class="step__t">Case documented</p><p class="step__m">6 attachments · timeline rebuilt</p></div>
+                          <span class="step__d">Dec 1</span>
+                        </li>
+                        <li>
+                          <span class="step__ic"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span>
+                          <div><p class="step__t">Escalated to L3</p><p class="step__m">Skipped the frontline queue</p></div>
+                          <span class="step__d">Dec 2</span>
+                        </li>
+                        <li>
+                          <span class="step__ic"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span>
+                          <div><p class="step__t">Supervisor connected</p><p class="step__m">Dana Whitfield responded</p></div>
+                          <span class="step__d">Dec 3</span>
+                        </li>
+                        <li class="is-final">
+                          <span class="step__ic"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span>
+                          <div><p class="step__t">Refund approved</p><p class="step__m">Full amount, no voucher</p></div>
+                          <span class="step__d">Dec 5</span>
+                        </li>
+                      </ol>
+                      </div>
+
+                      <div class="s4-side">
+                        <div class="sup4">
+                          <div class="sup__row">
+                            <span class="avatar">DW</span>
+                            <div>
+                              <p class="t-strong">Dana Whitfield</p>
+                              <p class="t-muted">Customer Relations · L3</p>
+                            </div>
+                            <span class="pill pill--ok pill--sm"><span class="dot dot--live"></span>Connected</span>
+                          </div>
+                          <p class="sup4__msg">“I’ve reviewed your case and approved a full refund of $842.60. Sorry it took this long to reach us.”</p>
+                        </div>
+                        <div class="refund">
+                          <p class="t-mono">Refund</p>
+                          <p class="refund__amt">$842.60</p>
+                          <div class="refund__bar"><i></i></div>
+                          <p class="refund__meta"><span>Approved Dec 5</span><span>Visa •• 4417</span></p>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="panel__foot">
+                      <div><strong>4 days</strong><span>to resolution</span></div>
+                      <div><strong>0 min</strong><span>on hold</span></div>
+                      <div><strong>1</strong><span>escalation needed</span></div>
+                    </div>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Progress / chapter navigation -->
+        <ol class="progress" id="progress" aria-label="How it works">
+          <li class="is-active"><button type="button" data-go="1"><span>01</span> The case</button></li>
+          <li><button type="button" data-go="2"><span>02</span> The runaround</button></li>
+          <li><button type="button" data-go="3"><span>03</span> The pathway</button></li>
+          <li><button type="button" data-go="4"><span>04</span> Resolution</button></li>
+        </ol>
+
+        <div class="scroll-cue" aria-hidden="true"><span class="scroll-cue__line"></span>Scroll to follow a case</div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         02 · FIND A COMPANY
+         ================================================================ -->
+    <section class="section dir" id="companies" aria-labelledby="dir-title">
+      <div class="container">
+        <header class="sec-head sec-head--split">
+          <div>
+            <p class="kicker"><span>02</span>Find a company</p>
+            <h2 class="display" id="dir-title" data-split>Find the Right People. <em>Get the Right Answers.</em></h2>
+          </div>
+          <div class="sec-head__aside">
+            <p class="lede">Channels, escalation contacts and community ratings — per company.</p>
+            <label class="dir-search">
+              <span class="sr-only">Search the company directory</span>
+              <svg class="i"><use href="#i-search"/></svg>
+              <input type="search" id="dirSearch" placeholder="Search companies" autocomplete="off">
+              <span class="dir-search__count" id="dirCount">9 shown</span>
+            </label>
+          </div>
+        </header>
+
+        <div class="dir-filters" id="dirFilters" role="group" aria-label="Filter by category">
+          <button type="button" class="dir-filter is-on" data-cat="All">All</button>
+          <button type="button" class="dir-filter" data-cat="Retail">Retail</button>
+          <button type="button" class="dir-filter" data-cat="Tech">Tech</button>
+          <button type="button" class="dir-filter" data-cat="Telecom">Telecom</button>
+          <button type="button" class="dir-filter" data-cat="Travel">Travel</button>
+          <button type="button" class="dir-filter" data-cat="Finance">Finance</button>
+        </div>
+
+        <div class="dir-body">
+          <div class="dir-grid-wrap">
+            <div class="dir-grid" id="dirGrid"></div>
+            <button type="button" class="btn btn--ghost btn--block dir-more" id="dirMore">Show all 9 companies</button>
+          </div>
+          <aside class="dir-profile" id="dirProfile" aria-live="polite"></aside>
+        </div>
+        <p class="dir-empty" id="dirEmpty" hidden>No matches in this preview — the full directory will cover many more companies.</p>
+        <p class="fine"><svg class="i"><use href="#i-info"/></svg>Community scores, wait times and resolution rates are illustrative sample data, not verified ratings.</p>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         03 · HOW IT WORKS (pinned walkthrough)
+         ================================================================ -->
+    <section class="section kb" id="knowledge" aria-labelledby="kb-title">
+      <div class="container">
+        <header class="sec-head sec-head--split">
+          <div>
+            <p class="kicker"><span>03</span>Knowledge base</p>
+            <h2 class="display" id="kb-title" data-split>Know the Rules <em>Before You Call.</em></h2>
+          </div>
+          <div class="sec-head__aside">
+            <p class="lede">Policies, contacts and what actually works. Searchable in seconds.</p>
+            <label class="dir-search">
+              <span class="sr-only">Search the knowledge base</span>
+              <svg class="i"><use href="#i-search"/></svg>
+              <input type="search" id="kbSearch" placeholder="Try “refund”, “Verizon” or “baggage”" autocomplete="off">
+              <span class="dir-search__count" id="kbCount"></span>
+            </label>
+          </div>
+        </header>
+        <div class="kb-app" id="kbApp">
+          <nav class="kb-cats" aria-label="Knowledge base categories"></nav>
+          <div class="kb-list" role="listbox" aria-label="Articles"></div>
+          <article class="kb-read" aria-live="polite"></article>
+        </div>
+        <p class="fine"><svg class="i"><use href="#i-info"/></svg>Policy and contact summaries are illustrative sample content. Always confirm current terms with the company.</p>
+      </div>
+    </section>
+
+    <section class="section hiw" id="how-it-works" aria-labelledby="hiw-title">
+      <div class="container hiw-inner">
+        <div class="hiw-copy">
+          <p class="kicker"><span>04</span>How it works</p>
+          <h2 class="display display--md" id="hiw-title" data-split>From Frustration <em>to Resolution.</em></h2>
+          <div class="hiw-bars" aria-hidden="true"><i></i><i></i><i></i></div>
+          <ol class="hiw-steps" id="hiwSteps">
+            <li class="is-on"><span class="hiw-steps__n">01</span><div><p class="hiw-steps__t">Find the company</p><p class="hiw-steps__d">Search the directory and see exactly who handles what.</p></div></li>
+            <li><span class="hiw-steps__n">02</span><div><p class="hiw-steps__t">Describe your issue</p><p class="hiw-steps__d">Write it however it comes out. We pull out the facts that matter.</p></div></li>
+            <li><span class="hiw-steps__n">03</span><div><p class="hiw-steps__t">Discover your best path</p><p class="hiw-steps__d">Get the right team, channel and timing — ranked for your case.</p></div></li>
+          </ol>
+        </div>
+
+        <div class="hiw-device" aria-hidden="true">
+          <div class="win hiw-win">
+            <div class="win__bar">
+              <span class="win__dots"><i></i><i></i><i></i></span>
+              <div class="hiw-chip">
+                <span data-c="1"><svg class="i"><use href="#i-plus"/></svg>New case</span>
+                <span data-c="2"><span class="lg lg--xs" data-d="verizon.com" data-n="Verizon"></span>Verizon</span>
+                <span data-c="3"><span class="lg lg--xs" data-d="verizon.com" data-n="Verizon"></span>Verizon · Billing</span>
+              </div>
+              <span class="win__step">Step <b id="hiwStepNum">1</b> / 3</span>
+            </div>
+            <div class="hiw-body">
+              <!-- Screen 1 -->
+              <div class="hiw-screen" data-s="1">
+                <p class="scr-label">Find the company</p>
+                <div class="scr-search"><svg class="i"><use href="#i-search"/></svg><span class="scr-typed" id="hiwTyped1"></span><span class="caret"></span></div>
+                <ul class="scr-results">
+                  <li class="scr-res scr-res--hit"><span class="lg" data-d="verizon.com" data-n="Verizon"></span><div><p class="scr-res__n">Verizon</p><p class="scr-res__c">Wireless · 16 contacts mapped</p></div><span class="pill pill--ok pill--sm">L4 mapped</span></li>
+                  <li class="scr-res"><span class="lg" data-d="verizon.com" data-n="Fios"></span><div><p class="scr-res__n">Verizon Fios</p><p class="scr-res__c">Internet &amp; TV · 11 contacts</p></div><span class="pill pill--open pill--sm">L3 mapped</span></li>
+                  <li class="scr-res"><span class="lg" data-d="visible.com" data-n="Visible"></span><div><p class="scr-res__n">Visible</p><p class="scr-res__c">Wireless · 6 contacts</p></div><span class="pill pill--open pill--sm">L2 mapped</span></li>
+                </ul>
+                <p class="scr-note"><svg class="i"><use href="#i-clock"/></svg>Typical resolution at Verizon: ~5 days <span>(sample)</span></p>
+              </div>
+              <!-- Screen 2 -->
+              <div class="hiw-screen" data-s="2">
+                <p class="scr-label">Describe your issue</p>
+                <div class="scr-text"><span id="hiwTyped2"></span><span class="caret"></span></div>
+                <p class="scr-sub"><svg class="i"><use href="#i-spark"/></svg>Detected automatically</p>
+                <div class="scr-tags"><span>Billing</span><span>Duplicate charge</span><span>$35.00</span><span>Oct 14 statement</span></div>
+                <div class="scr-attach"><svg class="i"><use href="#i-doc"/></svg><div><p>October-statement.pdf</p><p>214 KB · attached</p></div><span class="scr-attach__ok"><svg class="i"><use href="#i-check"/></svg></span></div>
+              </div>
+              <!-- Screen 3 -->
+              <div class="hiw-screen" data-s="3">
+                <p class="scr-label">Your best path</p>
+                <div class="scr-opts">
+                  <div class="scr-opt scr-opt--rec">
+                    <div class="scr-opt__top"><span class="scr-opt__rank">1</span><p class="scr-opt__n">Billing Disputes team</p><span class="pill pill--ok pill--sm">Recommended</span></div>
+                    <p class="scr-opt__d">Can reverse duplicate charges directly · phone or email</p>
+                    <div class="meter"><i style="--v:.86"></i></div><span class="scr-opt__v">86% fit</span>
+                  </div>
+                  <div class="scr-opt">
+                    <div class="scr-opt__top"><span class="scr-opt__rank">2</span><p class="scr-opt__n">Retention department</p></div>
+                    <p class="scr-opt__d">Often adds a goodwill credit · phone only</p>
+                    <div class="meter"><i style="--v:.61"></i></div><span class="scr-opt__v">61% fit</span>
+                  </div>
+                  <div class="scr-opt">
+                    <div class="scr-opt__top"><span class="scr-opt__rank">3</span><p class="scr-opt__n">FCC informal complaint</p><span class="pill pill--open pill--sm">Backup</span></div>
+                    <p class="scr-opt__d">If there’s no reply within 10 days</p>
+                    <div class="meter"><i style="--v:.34"></i></div><span class="scr-opt__v">34% fit</span>
+                  </div>
+                </div>
+                <p class="scr-why"><svg class="i"><use href="#i-spark"/></svg><span><strong>Why this order:</strong> your chat transcript documents a promised credit, which Billing Disputes can act on.</span></p>
+              </div>
+              <!-- Screen 4 -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         04 · AI COMPLAINT ASSISTANT
+         ================================================================ -->
+    <section class="section asst" id="assistant" aria-labelledby="asst-title">
+      <figure class="sec-photo sec-photo--left" aria-hidden="true"><img src="img/assistant.webp" alt="" loading="lazy" decoding="async"></figure>
+      <div class="container asst-inner">
+        <div class="asst-copy">
+          <p class="kicker"><span>05</span>AI Assistant</p>
+          <h2 class="display display--md" id="asst-title" data-split>Know What to Say. <em>Know What to Do Next.</em></h2>
+          <p class="lede">Describe what happened. Get a clear plan before you call.</p>
+          <ul class="asst-points">
+            <li><span class="asst-points__ic"><svg class="i"><use href="#i-shield"/></svg></span><div><p>Understands your options</p></div></li>
+            <li><span class="asst-points__ic"><svg class="i"><use href="#i-flag"/></svg></span><div><p>Plans the escalation</p></div></li>
+            <li><span class="asst-points__ic"><svg class="i"><use href="#i-msg"/></svg></span><div><p>Coaches the conversation</p></div></li>
+          </ul>
+          <div class="cta-row">
+            <a class="btn btn--ink" href="assistant.html">Try AI Assistant <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            <span class="cta-row__note">Preview uses simulated responses</span>
+          </div>
+        </div>
+
+        <div class="asst-app win" id="asstApp">
+          <div class="win__bar">
+            <span class="win__dots"><i></i><i></i><i></i></span>
+            <span class="asst-app__title"><span class="ai__icon"><svg viewBox="0 0 24 24"><path d="M12 3l1.9 5.6L19.5 10.5l-5.6 1.9L12 18l-1.9-5.6L4.5 10.5l5.6-1.9z"/></svg></span>LMSTYS Assistant</span>
+            <span class="pill pill--open pill--sm asst-app__state" id="asstState"><span class="dot"></span>Reading</span>
+          </div>
+          <div class="asst-thread" id="asstThread" data-lenis-prevent>
+            <div class="m m--user" id="asstUserMsg">
+              <p>My <mark class="hl" data-k="1">Xfinity</mark> internet has been <mark class="hl" data-k="2">out for 6 days</mark>. They scheduled a technician twice and <mark class="hl" data-k="3">nobody showed up either time</mark>. I work from home and I’m still being charged the full <mark class="hl" data-k="4">$89.99 a month</mark>. What can I actually do?</p>
+              <span class="m__time">Maya · 9:41 AM</span>
+            </div>
+
+            <div class="m m--ai asst-analysis" id="asstAnalysis">
+              <p class="asst-h"><svg class="i"><use href="#i-spark"/></svg>Reading your complaint</p>
+              <ul class="asst-checks">
+                <li data-k="1"><span class="asst-checks__k">Company</span><span class="asst-checks__v"><span class="lg lg--xs" data-d="xfinity.com" data-n="Xfinity"></span>Xfinity · Internet</span></li>
+                <li data-k="2"><span class="asst-checks__k">Issue</span><span class="asst-checks__v">Service outage · 6 days</span></li>
+                <li data-k="3"><span class="asst-checks__k">Leverage</span><span class="asst-checks__v">2 missed technician visits</span></li>
+                <li data-k="4"><span class="asst-checks__k">At stake</span><span class="asst-checks__v">~$18 outage credit + fees</span></li>
+                <li data-k="5"><span class="asst-checks__k">Start with</span><span class="asst-checks__v">Retention — not tech support</span></li>
+              </ul>
+            </div>
+
+            <div class="m m--ai asst-plan" id="asstPlan">
+              <p class="asst-plan__sum">You have a strong case for a <strong>prorated outage credit</strong> plus compensation for the missed appointments. Skip technical support — it usually can’t issue credits.</p>
+
+              <p class="asst-h asst-h--sm">Suggested escalation steps</p>
+              <ol class="asst-steps">
+                <li><span class="asst-steps__n">1</span><div><p>Call Retention</p><p>Ask for the outage credit and a missed-appointment credit for each no-show.</p></div><span class="asst-steps__when">Today</span></li>
+                <li><span class="asst-steps__n">2</span><div><p>Email Executive Customer Relations</p><p>Send the drafted letter with both appointment confirmations.</p></div><span class="asst-steps__when">+48 h</span></li>
+                <li><span class="asst-steps__n">3</span><div><p>File an FCC informal complaint</p><p>Usually prompts a written response from the provider.</p></div><span class="asst-steps__when">Day 7</span></li>
+              </ol>
+
+              <p class="asst-h asst-h--sm">Recommended channels</p>
+              <div class="asst-channels">
+                <span class="asst-ch asst-ch--best"><svg class="i"><use href="#i-phone"/></svg>Retention line<b>Best fit</b></span>
+                <span class="asst-ch"><svg class="i"><use href="#i-mail"/></svg>Executive email<b>Strong</b></span>
+                <span class="asst-ch asst-ch--weak"><svg class="i"><use href="#i-chat"/></svg>Live chat<b>Weak for credits</b></span>
+              </div>
+
+              <div class="asst-script">
+                <div class="asst-script__head"><p class="asst-h asst-h--sm">What to say</p><button type="button" class="asst-copybtn" data-copy="#asstScriptText"><svg class="i"><use href="#i-copy"/></svg>Copy</button></div>
+                <p id="asstScriptText">“I’ve had no service for six days and two missed technician appointments. I’d like a prorated credit for the outage and the missed-appointment credits applied to this bill. Can you do that today, or transfer me to someone who can?”</p>
+              </div>
+            </div>
+          </div>
+          <div class="asst-suggest" id="asstSuggest">
+            <button type="button" data-q="no">What if they say no?</button>
+            <button type="button" data-q="credit">How much credit can I expect?</button>
+            <button type="button" data-q="email">Draft the email for me</button>
+          </div>
+          <form class="asst-input" id="asstForm" autocomplete="off">
+            <label class="sr-only" for="asstQ">Ask a follow-up question</label>
+            <input id="asstQ" type="text" placeholder="Ask a follow-up…">
+            <button type="submit" aria-label="Send"><svg class="i"><use href="#i-send"/></svg></button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         05 · COMPLAINT LETTER GENERATOR
+         ================================================================ -->
+    <section class="section ltr" id="letters" aria-labelledby="ltr-title">
+      <div class="ltr-sheet">
+        <div class="container">
+          <header class="sec-head sec-head--center">
+            <p class="kicker"><span>06</span>Letter generator</p>
+            <h2 class="display display--md" id="ltr-title" data-split>Turn Your Frustration Into a <em>Professional Complaint.</em></h2>
+            <p class="lede">Tell it like you’d tell a friend. Get a professional letter.</p>
+          </header>
+
+          <div class="ltr-bench" id="ltrBench">
+            <form class="ltr-form" id="ltrForm" autocomplete="off">
+              <div class="field">
+                <span class="field__l" id="ltrTypeL">Document</span>
+                <div class="seg seg--sm seg--wrap" role="radiogroup" aria-labelledby="ltrTypeL" id="ltrType">
+                  <button type="button" role="radio" aria-checked="true" data-v="letter">Complaint letter</button>
+                  <button type="button" role="radio" aria-checked="false" data-v="email">Escalation email</button>
+                  <button type="button" role="radio" aria-checked="false" data-v="refund">Refund request</button>
+                  <button type="button" role="radio" aria-checked="false" data-v="comp">Compensation request</button>
+                </div>
+              </div>
+              <div class="field">
+                <label class="field__l" for="ltrCompany">Company</label>
+                <div class="select">
+                  <span class="lg lg--sm" id="ltrLogo" data-d="bestbuy.com" data-n="Best Buy"></span>
+                  <select id="ltrCompany">
+                    <option value="bestbuy">Best Buy</option>
+                    <option value="amazon">Amazon</option>
+                    <option value="delta">Delta Air Lines</option>
+                    <option value="xfinity">Xfinity</option>
+                  </select>
+                  <svg class="i select__chev"><use href="#i-chev"/></svg>
+                </div>
+              </div>
+              <div class="field">
+                <label class="field__l" for="ltrIssue">What happened?</label>
+                <textarea id="ltrIssue" rows="5" spellcheck="false"></textarea>
+                <div class="ltr-facts" id="ltrFacts" aria-label="Details we found"></div>
+              </div>
+              <div class="field">
+                <span class="field__l" id="ltrResL">Desired resolution</span>
+                <div class="seg" role="radiogroup" aria-labelledby="ltrResL" id="ltrRes">
+                  <button type="button" role="radio" aria-checked="true" data-v="refund">Full refund</button>
+                  <button type="button" role="radio" aria-checked="false" data-v="replace">Replacement</button>
+                  <button type="button" role="radio" aria-checked="false" data-v="credit">Account credit</button>
+                </div>
+              </div>
+              <div class="field">
+                <span class="field__l" id="ltrToneL">Tone</span>
+                <div class="seg seg--sm" role="radiogroup" aria-labelledby="ltrToneL" id="ltrTone">
+                  <button type="button" role="radio" aria-checked="false" data-v="polite">Polite</button>
+                  <button type="button" role="radio" aria-checked="true" data-v="firm">Firm</button>
+                  <button type="button" role="radio" aria-checked="false" data-v="final">Final notice</button>
+                </div>
+              </div>
+              <button type="submit" class="btn btn--ink btn--block">Generate letter <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+            </form>
+
+            <div class="ltr-flow" aria-hidden="true"><span></span><span></span><span></span></div>
+
+            <div class="ltr-out">
+              <div class="ltr-toolbar">
+                <span class="ltr-file"><svg class="i"><use href="#i-doc"/></svg><span id="ltrFile">Complaint_BestBuy_2026-12-09</span></span>
+                <div class="ltr-actions">
+                  <button type="button" id="ltrEdit" aria-pressed="false"><svg class="i"><use href="#i-edit"/></svg><span>Edit</span></button>
+                  <button type="button" id="ltrCopy"><svg class="i"><use href="#i-copy"/></svg>Copy</button>
+                  <button type="button" id="ltrDownload"><svg class="i"><use href="#i-download"/></svg>Download</button>
+                </div>
+              </div>
+              <div class="ltr-paper-wrap">
+                <article class="ltr-doc" id="ltrDoc" aria-label="Generated complaint letter"></article>
+              </div>
+              <p class="ltr-meta"><span id="ltrWords">0 words</span><span>Professional tone</span><span class="ltr-meta__ok"><svg class="i"><use href="#i-check"/></svg>Ready to send</span><a class="ltr-open" href="documents.html">Open the full generator →</a></p>
+            </div>
+            <div class="ltr-tokens" id="ltrTokens" aria-hidden="true"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         06 · CONSUMER COMMUNITY
+         ================================================================ -->
+    <section class="section com" id="community" aria-labelledby="com-title">
+      <div class="container">
+        <header class="sec-head sec-head--split">
+          <div>
+            <p class="kicker"><span>07</span>Community</p>
+            <h2 class="display" id="com-title" data-split>You’re Not <em>the Only One.</em></h2>
+          </div>
+          <div class="sec-head__aside">
+            <p class="lede">Real people. Same phone tree. What finally worked.</p>
+            <dl class="com-stats">
+              <div><dt>Members</dt><dd>38k</dd></div>
+              <div><dt>Solutions marked helpful</dt><dd>1,920<small>/mo</small></dd></div>
+              <div><dt>Avg. first reply</dt><dd>41<small>min</small></dd></div>
+            </dl>
+            <span class="demo-tag">Demo figures — not real platform statistics</span>
+          </div>
+        </header>
+        <figure class="com-photo"><img src="img/community.webp" alt="Friends celebrating together over coffee" loading="lazy" decoding="async"><figcaption><span class="com-photo__faces" aria-hidden="true"><img src="img/av1.webp" alt="" loading="lazy"><img src="img/av2.webp" alt="" loading="lazy"><img src="img/av3.webp" alt="" loading="lazy"><img src="img/av4.webp" alt="" loading="lazy"><img src="img/av5.webp" alt="" loading="lazy"><img src="img/av6.webp" alt="" loading="lazy"></span><b>People helping people.</b><span>Shared so the next person gets through faster.</span></figcaption></figure>
+
+        <div class="com-grid">
+          <div class="com-col com-col--a">
+            <article class="com-card com-feature">
+              <div class="com-meta"><span class="com-tag">Featured discussion</span><span class="com-topic"><span class="lg lg--xs" data-d="verizon.com" data-n="Verizon"></span>Verizon · Billing</span></div>
+              <h3 class="com-title">Charged an “upgrade fee” twice. Has anyone actually gotten it reversed?</h3>
+              <div class="com-author"><span class="avatar avatar--sm avatar--photo" style="--h:210;background-image:url(img/av1.webp)">JT</span><span><b>Jordan T.</b> · 2 days ago</span></div>
+              <p class="com-body">The chat agent promised a credit, the credit never came, and now every rep tells me it “wasn’t noted on the account.” I have screenshots. What’s the move?</p>
+              <div class="com-solution">
+                <p class="com-solution__badge"><svg class="i"><use href="#i-check"/></svg>Community-recommended solution</p>
+                <p>Skip general support and ask for the <strong>Billing Disputes team</strong> by name. Quote the date and time of the chat where the credit was promised — that’s what got it reversed for 23 people in this thread.</p>
+                <p class="com-solution__by"><span class="avatar avatar--xs avatar--photo" style="--h:30;background-image:url(img/av2.webp)">PS</span>Priya S. · resolved her own case in 3 days</p>
+              </div>
+              <div class="com-actions">
+                <button type="button" class="vote" aria-pressed="false" data-n="214"><svg class="i"><use href="#i-up"/></svg><span>214</span> helpful</button>
+                <span class="com-count"><svg class="i"><use href="#i-msg"/></svg>48 replies</span>
+                <button type="button" class="com-follow" aria-pressed="false">Follow</button>
+              </div>
+            </article>
+
+            <article class="com-card com-story">
+              <span class="pill pill--ok pill--sm"><span class="dot"></span>Resolved · $612.40 reimbursed</span>
+              <h3 class="com-title com-title--sm">Four days without my luggage. Here’s the letter that got the airline to pay.</h3>
+              <div class="com-mini-tl"><span>Claim filed</span><i></i><span>Escalated</span><i></i><span>Paid</span></div>
+              <div class="com-foot"><span class="com-author"><span class="avatar avatar--xs avatar--photo" style="--h:340;background-image:url(img/av3.webp)">AB</span>Aisha B.</span><span class="com-dur"><svg class="i"><use href="#i-clock"/></svg>14 days</span><button type="button" class="vote vote--sm" aria-pressed="false" data-n="96"><svg class="i"><use href="#i-up"/></svg><span>96</span></button></div>
+            </article>
+          </div>
+
+          <div class="com-col com-col--b">
+            <article class="com-card com-exp">
+              <div class="com-meta"><span class="com-topic"><span class="lg lg--xs" data-d="amazon.com" data-n="Amazon"></span>Amazon · Delivery</span><span class="com-time">5 h ago</span></div>
+              <h3 class="com-title com-title--sm">“Delivered,” says the tracking. The photo shows a porch that isn’t mine.</h3>
+              <p class="com-body">Two chats, two “please wait 48 hours.” Posting the photo here because apparently my doormat isn’t evidence.</p>
+              <div class="com-reply"><span class="avatar avatar--xs avatar--photo" style="--h:120;background-image:url(img/av4.webp)">RM</span><p><b>Rafael M.</b> Same thing in October. Ask chat for a “delivery investigation” and request the case ID — that started the refund clock for me.</p></div>
+              <div class="com-actions"><button type="button" class="vote vote--sm" aria-pressed="false" data-n="133"><svg class="i"><use href="#i-up"/></svg><span>133</span></button><span class="com-count"><svg class="i"><use href="#i-msg"/></svg>27</span></div>
+            </article>
+
+            <article class="com-card com-exp">
+              <div class="com-meta"><span class="com-topic"><span class="lg lg--xs" data-d="bestbuy.com" data-n="Best Buy"></span>Best Buy · Returns</span><span class="com-time">1 day ago</span></div>
+              <h3 class="com-title com-title--sm">The store sent me to online support. Online support sent me to the store.</h3>
+              <p class="com-body">Took it to the executive resolution team with a polite-but-firm letter. Replacement shipped in four days. Breaking the loop is the whole trick.</p>
+              <div class="com-actions"><button type="button" class="vote vote--sm" aria-pressed="false" data-n="61"><svg class="i"><use href="#i-up"/></svg><span>61</span></button><span class="com-count"><svg class="i"><use href="#i-msg"/></svg>12</span><span class="pill pill--ok pill--sm">Resolved</span></div>
+            </article>
+
+            <article class="com-card com-story">
+              <span class="pill pill--ok pill--sm"><span class="dot"></span>Resolved · 2 months refunded</span>
+              <h3 class="com-title com-title--sm">Five months of “you have to cancel in person.” Cancelled by certified letter instead.</h3>
+              <div class="com-foot"><span class="com-author"><span class="avatar avatar--xs avatar--photo" style="--h:160;background-image:url(img/av5.webp)">SW</span>Sam W.</span><span class="com-dur"><svg class="i"><use href="#i-clock"/></svg>9 days</span><button type="button" class="vote vote--sm" aria-pressed="false" data-n="148"><svg class="i"><use href="#i-up"/></svg><span>148</span></button></div>
+            </article>
+          </div>
+
+          <aside class="com-col com-col--c">
+            <div class="com-card lchat" data-room="billing">
+              <div class="lchat__head"><span class="lchat__live"><i></i>Live</span><p class="lchat__room">#billing-disputes</p><span class="lchat__on"><b>128</b> online · demo</span></div>
+              <div class="lchat__list" data-lenis-prevent aria-live="polite"></div>
+              <p class="lchat__typing"></p>
+              <form class="lchat__form" autocomplete="off"><input type="text" placeholder="Share what happened…" aria-label="Message the room"><button type="submit" aria-label="Send"><svg class="i"><use href="#i-send"/></svg></button></form>
+            </div>
+            <div class="com-card com-trending">
+              <p class="com-side-h">Trending this week</p>
+              <ol>
+                <li><span>Airline delay reimbursements</span><b>412</b><i style="--v:1"></i></li>
+                <li><span>Subscription cancellations</span><b>388</b><i style="--v:.94"></i></li>
+                <li><span>Duplicate billing</span><b>301</b><i style="--v:.73"></i></li>
+                <li><span>Missing deliveries</span><b>274</b><i style="--v:.66"></i></li>
+                <li><span>Warranty refusals</span><b>159</b><i style="--v:.39"></i></li>
+              </ol>
+            </div>
+            <div class="com-card com-solutions">
+              <p class="com-side-h">Solutions that worked</p>
+              <ol>
+                <li><span class="com-solutions__n">1</span><p>Ask “Who can approve this?” instead of “Can you approve this?”</p><small>92% helpful</small></li>
+                <li><span class="com-solutions__n">2</span><p>Get a reference number before you hang up. Every time.</p><small>89% helpful</small></li>
+                <li><span class="com-solutions__n">3</span><p>Follow every call with a short written recap.</p><small>87% helpful</small></li>
+              </ol>
+            </div>
+            <a class="btn btn--ink btn--block" href="community.html">Explore Community <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </aside>
+        </div>
+        <p class="fine"><svg class="i"><use href="#i-info"/></svg>Discussions, members and outcomes shown are illustrative examples for this preview.</p>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         07 · CONSUMER DASHBOARD (pinned build)
+         ================================================================ -->
+    <section class="section dsec" id="dashboard" aria-labelledby="dash-title">
+      <div class="container">
+        <header class="sec-head sec-head--center">
+          <p class="kicker"><span>08</span>Your dashboard</p>
+          <h2 class="display display--md" id="dash-title" data-split>Every Complaint. Every Update. <em>All in One Place.</em></h2>
+          <p class="lede">Every case, reply and deadline — in one place.</p>
+          <a class="btn btn--ghost sec-head__cta" href="dashboard.html">Open the dashboard preview →</a>
+        </header>
+      </div>
+
+      <div class="dash-pin" id="dashPin">
+        <div class="dash-fit" id="dashFit">
+          <div class="dash" id="dash">
+            <!-- Sidebar -->
+            <aside class="dash-side">
+              <div class="dash-brand">
+                <svg class="logo__mark" viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="8" fill="#0F1013"/><path d="M7 20h4v-4h4v-4h3" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="20.6" cy="8.4" r="2.5" fill="#6A80FF"/></svg>
+                <span class="logo__word">lmstys</span>
+              </div>
+              <button type="button" class="dash-new"><svg class="i"><use href="#i-plus"/></svg>New case</button>
+              <nav class="dash-nav" aria-label="Dashboard">
+                <a class="is-on"><svg class="i"><use href="#i-grid"/></svg>Overview</a>
+                <a><svg class="i"><use href="#i-folder"/></svg>Cases<b>5</b></a>
+                <a><svg class="i"><use href="#i-doc"/></svg>Letters<b>3</b></a>
+                <a><svg class="i"><use href="#i-msg"/></svg>Messages<b class="is-dot">2</b></a>
+                <a><svg class="i"><use href="#i-users"/></svg>Community</a>
+                <a><svg class="i"><use href="#i-gear"/></svg>Settings</a>
+              </nav>
+              <div class="dash-tip">
+                <p class="t-mono">Tip</p>
+                <p>Cases with a written recap after each call resolve faster. Yours: 4 of 5.</p>
+              </div>
+              <div class="dash-me"><span class="avatar avatar--sm" style="--h:220">MC</span><div><p>Maya Chen</p><p>Free plan</p></div></div>
+            </aside>
+
+            <div class="dash-main">
+              <header class="dash-top">
+                <div><p class="dash-top__t">Good morning, Maya</p><p class="dash-top__s">Tuesday, December 9 · 3 active cases</p></div>
+                <label class="dash-search"><svg class="i"><use href="#i-search"/></svg><input type="search" placeholder="Search cases, companies, letters…" aria-label="Search dashboard"></label>
+                <button type="button" class="dash-icon" id="dashBell" aria-haspopup="true" aria-expanded="false" aria-label="Notifications"><svg class="i"><use href="#i-bell"/></svg><span class="dash-badge" id="dashBadge">2</span></button>
+                <button type="button" class="dash-avatar" id="dashMe" aria-haspopup="true" aria-expanded="false" aria-label="Profile menu"><span class="avatar avatar--sm" style="--h:220">MC</span><svg class="i"><use href="#i-chev"/></svg></button>
+
+                <div class="dash-pop dash-notif" id="dashNotif" hidden>
+                  <p class="dash-pop__h">Notifications <button type="button" id="dashMarkRead">Mark all read</button></p>
+                  <ul>
+                    <li class="is-new" id="dashNotifNew"><span class="lg lg--sm" data-d="verizon.com" data-n="Verizon"></span><div><p><b>Verizon</b> applied a $35.00 credit</p><p>Case LM-31027 · just now</p></div></li>
+                    <li class="is-new"><span class="lg lg--sm" data-d="xfinity.com" data-n="Xfinity"></span><div><p>Technician visit confirmed for <b>Dec 11</b></p><p>Case LM-30988 · 2 h ago</p></div></li>
+                    <li><span class="lg lg--sm" data-d="bestbuy.com" data-n="Best Buy"></span><div><p>No reply from <b>Best Buy</b> in 5 days</p><p>Follow-up letter drafted · yesterday</p></div></li>
+                  </ul>
+                </div>
+                <div class="dash-pop dash-profile" id="dashProfile" hidden>
+                  <div class="dash-profile__me"><span class="avatar avatar--sm" style="--h:220">MC</span><div><p>Maya Chen</p><p>maya.chen@example.com</p></div></div>
+                  <a>Profile</a><a>Notification settings</a><a>Connected accounts</a><a class="is-muted">Sign out</a>
+                </div>
+              </header>
+
+              <div class="dash-content">
+                <div class="dash-kpis">
+                  <div class="kpi"><p>Active cases</p><b data-kpi="active">3</b><span>2 awaiting company reply</span></div>
+                  <div class="kpi"><p>Pending</p><b data-kpi="pending">2</b><span>Next deadline Dec 11</span></div>
+                  <div class="kpi"><p>Resolved</p><b data-kpi="resolved">9</b><span>Avg. 6 days to resolve</span></div>
+                  <div class="kpi kpi--accent"><p>Recovered</p><b data-kpi="money">$1,284.50</b><span>Refunds &amp; credits</span></div>
+                </div>
+
+                <div class="dash-grid">
+                  <div class="dash-left">
+                    <div class="dpanel dash-cases">
+                      <div class="dpanel__h"><p>Your cases</p><div class="dash-tabs"><span class="is-on">All</span><span>Active</span><span>Resolved</span></div></div>
+                      <div class="dtable" role="table" aria-label="Cases">
+                        <div class="dtr dtr--h" role="row"><span role="columnheader">Company</span><span role="columnheader">Issue</span><span role="columnheader">Status</span><span role="columnheader">Updated</span></div>
+                        <div class="dtr dtr--focus" role="row" id="dashRowFocus">
+                          <span role="cell" class="dtc-co"><span class="lg lg--sm" data-d="verizon.com" data-n="Verizon"></span>Verizon</span>
+                          <span role="cell">Duplicate upgrade fee</span>
+                          <span role="cell" class="dtc-status"><span class="pill pill--open pill--sm st-a"><span class="dot"></span>Escalated · L3</span><span class="pill pill--ok pill--sm st-b"><span class="dot"></span>Resolved</span></span>
+                          <span role="cell" class="dtc-up">Dec 4</span>
+                        </div>
+                        <div class="dtr" role="row"><span role="cell" class="dtc-co"><span class="lg lg--sm" data-d="xfinity.com" data-n="Xfinity"></span>Xfinity</span><span role="cell">Outage credit</span><span role="cell"><span class="pill pill--open pill--sm"><span class="dot"></span>In progress</span></span><span role="cell" class="dtc-up">Today</span></div>
+                        <div class="dtr" role="row"><span role="cell" class="dtc-co"><span class="lg lg--sm" data-d="bestbuy.com" data-n="Best Buy"></span>Best Buy</span><span role="cell">Damaged item refund</span><span role="cell"><span class="pill pill--open pill--sm"><span class="dot"></span>Awaiting reply</span></span><span role="cell" class="dtc-up">Dec 4</span></div>
+                        <div class="dtr" role="row"><span role="cell" class="dtc-co"><span class="lg lg--sm" data-d="delta.com" data-n="Delta"></span>Delta</span><span role="cell">Delayed bag expenses</span><span role="cell"><span class="pill pill--ok pill--sm"><span class="dot"></span>Resolved</span></span><span role="cell" class="dtc-up">Nov 30</span></div>
+                        <div class="dtr" role="row"><span role="cell" class="dtc-co"><span class="lg lg--sm" data-d="amazon.com" data-n="Amazon"></span>Amazon</span><span role="cell">Missing package</span><span role="cell"><span class="pill pill--ok pill--sm"><span class="dot"></span>Resolved</span></span><span role="cell" class="dtc-up">Nov 22</span></div>
+                      </div>
+                    </div>
+                    <div class="dash-left-b">
+                      <div class="dpanel dash-next">
+                        <div class="dpanel__h"><p>Recommended next steps</p></div>
+                        <ul>
+                          <li><span class="lg lg--xs" data-d="bestbuy.com" data-n="Best Buy"></span><p>No reply in 5 days — send the firm follow-up</p><button type="button" class="mini-btn" data-toast="Follow-up letter queued for Best Buy (preview)">Send</button></li>
+                          <li><span class="lg lg--xs" data-d="xfinity.com" data-n="Xfinity"></span><p>Confirm the Dec 11 technician window</p><button type="button" class="mini-btn" data-toast="Added Dec 11, 8–10 AM to your calendar (preview)">Add</button></li>
+                        </ul>
+                      </div>
+                      <div class="dpanel dash-esc">
+                        <div class="dpanel__h"><p>Escalation options · Xfinity</p></div>
+                        <ul>
+                          <li><span class="esc-dot esc-dot--on"></span><p>Executive Customer Relations</p><small>Available</small></li>
+                          <li><span class="esc-dot"></span><p>FCC informal complaint</p><small>Ready Dec 12</small></li>
+                          <li><span class="esc-dot"></span><p>State consumer protection</p><small>Optional</small></li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="dpanel dash-detail">
+                    <div class="dd-head">
+                      <span class="lg" data-d="verizon.com" data-n="Verizon"></span>
+                      <div><p class="dd-title">Duplicate upgrade fee</p><p class="dd-sub">Verizon · Case LM-31027 · $35.00</p></div>
+                      <span class="dd-status"><span class="pill pill--open pill--sm st-a"><span class="dot"></span>Escalated</span><span class="pill pill--ok pill--sm st-b"><span class="dot"></span>Resolved</span></span>
+                    </div>
+                    <div class="dd-tl">
+                      <div class="dd-tl__rail"><i id="ddRail"></i></div>
+                      <div class="dd-step is-done"><span class="dd-step__ic"><svg class="i"><use href="#i-check"/></svg></span><div><p>Case filed</p><small>Dec 2 · with October statement</small></div></div>
+                      <div class="dd-step is-done"><span class="dd-step__ic"><svg class="i"><use href="#i-check"/></svg></span><div><p>Complaint letter sent</p><small>Dec 2 · Billing Disputes</small></div></div>
+                      <div class="dd-step" data-step="3"><span class="dd-step__ic"><svg class="i"><use href="#i-check"/></svg></span><div><p>Escalated to Billing Disputes</p><small>Dec 4 · reply within 48 h</small></div></div>
+                      <div class="dd-step" data-step="4"><span class="dd-step__ic"><svg class="i"><use href="#i-check"/></svg></span><div><p>Credit approved</p><small>Dec 6 · $35.00 on next statement</small></div></div>
+                    </div>
+                    <div class="dd-tabs" role="tablist">
+                      <button type="button" role="tab" aria-selected="true" data-pane="conv">Conversation</button>
+                      <button type="button" role="tab" aria-selected="false" data-pane="docs">Documents <b>3</b></button>
+                      <button type="button" role="tab" aria-selected="false" data-pane="hist">History</button>
+                    </div>
+                    <div class="dd-pane" data-pane="conv">
+                      <div class="dd-msg dd-msg--me"><p>Sent complaint letter about the duplicate $35 upgrade fee. Transcript attached.</p><small>You · Dec 2</small></div>
+                      <div class="dd-msg"><p>Thanks, Maya — we’ve found both charges and escalated to our disputes team.</p><small>Verizon Billing Disputes · Dec 4</small></div>
+                      <div class="dd-msg dd-msg--new" id="ddNewMsg"><p>We’ve reversed the duplicate fee. A $35.00 credit will appear on your next statement.</p><small>Verizon Billing Disputes · Dec 6</small></div>
+                    </div>
+                    <div class="dd-pane" data-pane="hist" hidden>
+                      <ul class="hist" id="ddHist">
+                        <li><span class="hist-dot"></span><div><p>Escalation submitted to Billing Disputes (email)</p><small>Dec 4</small></div></li>
+                        <li><span class="hist-dot"></span><div><p>Complaint letter submitted (email)</p><small>Dec 2</small></div></li>
+                        <li><span class="hist-dot"></span><div><p>Chat transcript and statement uploaded</p><small>Dec 2</small></div></li>
+                        <li><span class="hist-dot"></span><div><p>Case created from AI Assistant</p><small>Dec 2</small></div></li>
+                      </ul>
+                    </div>
+                    <div class="dd-pane" data-pane="docs" hidden><div id="ddDocs">
+                      <div class="dd-doc"><svg class="i"><use href="#i-doc"/></svg><div><p>Complaint letter — Verizon.pdf</p><small>Generated by LMSTYS · Dec 2</small></div><span class="pill pill--ok pill--sm">Sent</span></div>
+                      <div class="dd-doc"><svg class="i"><use href="#i-doc"/></svg><div><p>Chat transcript — Oct 16.pdf</p><small>Uploaded · 2 pages</small></div></div>
+                      <div class="dd-doc"><svg class="i"><use href="#i-doc"/></svg><div><p>October statement.pdf</p><small>Uploaded · 214 KB</small></div></div></div>
+                      <label class="upload" data-upload="#ddDocs" data-history="#ddHist"><input type="file" multiple hidden><svg class="i"><use href="#i-plus"/></svg><span><b>Upload supporting documents</b><small>Receipts, photos, transcripts</small></span></label>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="dash-toast" id="dashToast" role="status">
+              <span class="dash-toast__ic"><svg class="i"><use href="#i-check"/></svg></span>
+              <div><p><b>Verizon</b> applied a $35.00 credit</p><p>Case LM-31027 resolved in 4 days</p></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT US ============ -->
+    <section class="section about" id="about" aria-labelledby="about-title">
+      <div class="about-split">
+        <figure class="about-photo"><img src="img/about.webp" alt="Friends comparing notes around a café table" loading="lazy" decoding="async"></figure>
+        <div class="about-copy">
+          <p class="kicker"><span>09</span>About us</p>
+          <h2 class="display" id="about-title" data-split>We’re not here just to complain. <em>We’re here to help.</em></h2>
+          <p class="lede">We’ve all lived the endless transfers and unanswered complaints. LMSTYS turns shared experience into practical answers.</p>
+          <ul class="about-points">
+            <li><b>Community-powered</b><span>Tips and escalation paths from real consumers.</span></li>
+            <li><b>Built to resolve</b><span>Not a review site — a route to answers.</span></li>
+            <li><b>Free for consumers</b><span>At launch. No paywall.</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         08 · FINAL CTA
+         ================================================================ -->
+    <section class="section cta" id="get-started" aria-labelledby="cta-title">
+      <figure class="cta-photo" aria-hidden="true"><img src="img/relief.webp" alt="" loading="lazy" decoding="async"></figure>
+      <div class="cta-ring" aria-hidden="true">
+        <svg viewBox="0 0 800 800">
+          <circle cx="400" cy="400" r="360" class="cta-ring__track"/>
+          <circle cx="400" cy="400" r="360" class="cta-ring__draw" pathLength="1" transform="rotate(-90 400 400)"/>
+          <circle cx="400" cy="40" r="9" class="cta-ring__dot"/>
+        </svg>
+      </div>
+      <div class="container cta-inner">
+        <p class="kicker kicker--center"><span>10</span>Get started</p>
+        <h2 class="cta-title" id="cta-title">
+          <span class="cta-l">Your Voice Deserves</span>
+          <span class="cta-l">to Be <em>Heard.</em></span>
+        </h2>
+        <p class="cta-sub">The right people. Real answers. Free.</p>
+        <div class="cta-actions">
+          <a class="btn btn--ink btn--lg" href="#search" data-focus-search>Get Help for Free <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a class="btn btn--ghost btn--lg" href="#companies" data-scroll>Find a Company</a>
+        </div>
+        <p class="cta-note">Free for consumers at launch · No hold music. We checked.</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================================================================
+       FOOTER
+       ================================================================ -->
+  <footer class="ft">
+    <div class="container">
+      <div class="ft-top">
+        <div class="ft-brand">
+          <a class="logo" href="#" aria-label="LMSTYS — back to top" data-top>
+            <svg class="logo__mark" viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="8" fill="#0F1013"/><path d="M7 20h4v-4h4v-4h3" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="20.6" cy="8.4" r="2.5" fill="#6A80FF"/></svg>
+            <span class="logo__word">lmstys</span>
+          </a>
+          <p>Community-powered consumer advocacy. Free for consumers at launch.</p>
+          <form class="ft-news" id="ftNews" novalidate>
+            <label class="sr-only" for="ftEmail">Email address</label>
+            <input id="ftEmail" type="email" placeholder="Monthly consumer-rights digest">
+            <button type="submit" class="btn btn--ink btn--sm">Subscribe</button>
+          </form>
+        </div>
+        <nav class="ft-col" aria-label="Platform">
+          <p>Platform</p>
+          <a href="#companies" data-scroll>Find a Company</a>
+          <a href="#knowledge" data-scroll>Knowledge Base</a>
+          <a href="company.html">Company Profiles</a>
+          <a href="assistant.html">AI Assistant</a>
+          <a href="documents.html">Document Generator</a>
+          <a href="community.html">Community</a>
+          <a href="dashboard.html">Dashboard</a>
+        </nav>
+        <nav class="ft-col" aria-label="Resources">
+          <p>Resources</p>
+          <a href="#">Consumer rights guide</a>
+          <a href="#">Escalation playbooks</a>
+          <a href="#">Complaint templates</a>
+          <a href="#">Regulator directory</a>
+          <a href="#">Help center</a>
+        </nav>
+        <nav class="ft-col" aria-label="Company">
+          <p>Company</p>
+          <a href="#about" data-scroll>About</a>
+          <a href="#">Careers</a>
+          <a href="#">Press</a>
+          <a href="#">Contact</a>
+        </nav>
+      </div>
+      <p class="ft-disclaimer">LMSTYS is an independent consumer advocacy platform and is not affiliated with, endorsed by or sponsored by the companies shown. Company names and logos are trademarks of their respective owners. Ratings, cases and community content on this page are illustrative samples.</p>
+      <div class="ft-bottom">
+        <p>© 2026 LMSTYS, Inc. All rights reserved.</p>
+        <div><a href="#">Privacy Policy</a><a href="#">Terms of Service</a><a href="#">Cookie settings</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="main.js?v=20261209k"></script>
+  <script src="app.js?v=20261209k"></script>
+  <script src="sections.js?v=20261209k"></script>
+</body>
+</html>

@@ -1,0 +1,147 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #06070a;
+  --color-ink-2: #0b0d11;
+  --color-ink-3: #12151b;
+  --color-bone: #eceae4;
+  --color-mute: #8b9099;
+  --color-dim: #5a5f69;
+  --color-line: rgba(236, 234, 228, 0.1);
+  --color-signal: #ff5a1f;
+  --font-sans: var(--font-geist), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, monospace;
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+html {
+  background: var(--color-ink);
+  color: var(--color-bone);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  overflow-x: clip;
+}
+
+::selection {
+  background: var(--color-signal);
+  color: var(--color-ink);
+}
+
+:focus-visible {
+  outline: 1.5px solid var(--color-signal);
+  outline-offset: 4px;
+  border-radius: 2px;
+}
+
+/* Lenis */
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+/* Mono labels */
+.label {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+/* Line-mask for word reveals */
+.mask-line {
+  display: block;
+  overflow: hidden;
+  padding-bottom: 0.08em;
+  margin-bottom: -0.08em;
+}
+.mask-word {
+  display: inline-block;
+  will-change: transform;
+}
+
+/* Technical grid background */
+.tech-grid {
+  background-image:
+    linear-gradient(to right, rgba(236, 234, 228, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(236, 234, 228, 0.045) 1px, transparent 1px);
+  background-size: 96px 96px;
+  background-position: -1px -1px;
+}
+
+/* Text roll hover */
+.roll {
+  position: relative;
+  display: inline-flex;
+  overflow: hidden;
+  line-height: 1.2;
+}
+.roll > span {
+  display: block;
+  transition: transform 0.55s var(--ease-out-expo);
+}
+.roll > span + span {
+  position: absolute;
+  inset: 0;
+  transform: translateY(105%);
+}
+.group:hover .roll > span:first-child,
+.roll:hover > span:first-child {
+  transform: translateY(-105%);
+}
+.group:hover .roll > span + span,
+.roll:hover > span + span {
+  transform: translateY(0);
+}
+
+/* Pre-entrance hidden state (only when JS + motion allowed) */
+html.js-motion [data-intro] {
+  opacity: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@keyframes scrollcue {
+  0% { transform: translateY(-100%); }
+  60% { transform: translateY(200%); }
+  100% { transform: translateY(200%); }
+}
+
+/* "Infrastructure." — outlined word filled by a scroll-driven signal sweep */
+.fill-word .about-word {
+  color: transparent;
+  -webkit-text-stroke: 1px rgba(236, 234, 228, 0.35);
+  background-image: linear-gradient(
+    90deg,
+    #eceae4 0%,
+    #eceae4 44%,
+    #ff5a1f 49%,
+    rgba(236, 234, 228, 0) 54%,
+    rgba(236, 234, 228, 0) 100%
+  );
+  background-size: 230% 100%;
+  background-position: 100% 0%;
+  background-repeat: no-repeat;
+  -webkit-background-clip: text;
+  background-clip: text;
+  padding-right: 0.04em;
+}
+html:not(.js-motion) .fill-word .about-word {
+  background-position: 0% 0%;
+}

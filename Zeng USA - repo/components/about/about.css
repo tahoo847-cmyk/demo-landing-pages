@@ -1,0 +1,87 @@
+/* ==========================================================================
+   About page — scoped styles. Every selector is prefixed (ab-/ah-/ao-/an-/
+   mv-/pr-/us-/cta-) so nothing here touches the homepage.
+   ========================================================================== */
+
+/* Masked line: the inner span slides up from below the clip. */
+.ab-mask { display: block; overflow: hidden; padding-bottom: 0.09em; margin-bottom: -0.09em; }
+.ab-mask > * { display: block; }
+
+/* Technical crosshair tick */
+.ab-tick { position: absolute; width: 11px; height: 11px; pointer-events: none; }
+.ab-tick::before, .ab-tick::after { content: ""; position: absolute; background: currentColor; }
+.ab-tick::before { left: 5px; top: 0; width: 1px; height: 11px; }
+.ab-tick::after { top: 5px; left: 0; height: 1px; width: 11px; }
+
+/* ---------- 01 Hero: the frame is one clip driven by two variables ----------
+   --p  scroll expansion 0 → 1 (framed window → full bleed)
+   --ix intro reveal     0 → 1 (window grows up from its bottom edge)
+   --t0/--r0/--b0/--l0/--rad0: the framed window, measured from the layout. */
+.ah-frame {
+  --p: 0;
+  --ix: 1;
+  --t0: 0px; --r0: 0px; --b0: 0px; --l0: 0px; --rad0: 30vw;
+  clip-path: inset(
+    calc((var(--t0) + (100% - var(--t0) - var(--b0)) * (1 - var(--ix))) * (1 - var(--p)))
+    calc(var(--r0) * (1 - var(--p)))
+    calc(var(--b0) * (1 - var(--p)))
+    calc(var(--l0) * (1 - var(--p)))
+    round calc(var(--rad0) * (1 - var(--p))) 0px 0px 0px
+  );
+}
+html.js-motion .ah-frame { --ix: 0; }
+@media (min-width: 1024px) {
+  /* Fallback window (JS re-measures it against the copy grid). */
+  .ah-frame { --t0: 52%; --r0: 40px; --b0: 7%; --l0: 41.6%; --rad0: 180px; }
+}
+
+/* ---------- 03 Anatomy ---------- */
+.an-led { animation: an-blink 2.6s steps(2, jump-none) infinite; }
+@keyframes an-blink { 0%, 60% { opacity: 1; } 61%, 100% { opacity: 0.25; } }
+.an-flow { animation: an-flow 1.4s linear infinite; }
+@keyframes an-flow { to { stroke-dashoffset: -16; } }
+.an-pulse { animation: an-pulse 2.4s linear infinite; }
+@keyframes an-pulse { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+.an-heat { animation: an-heat 3s ease-in infinite; }
+@keyframes an-heat { 0% { transform: translateY(0); opacity: 0; } 25% { opacity: 0.9; } 100% { transform: translateY(-34px); opacity: 0; } }
+.an-spin { animation: an-spin-dash 1.8s linear infinite; }
+@keyframes an-spin-dash { to { stroke-dashoffset: -20; } }
+
+/* Flow (mobile / reduced motion) vs pinned (desktop) */
+.an[data-mode="pin"] .an-pin { height: 100svh; min-height: 640px; }
+.an[data-mode="pin"] .an-panels { position: relative; min-height: 13rem; }
+.an[data-mode="pin"] .an-panel { position: absolute; inset: 0 0 auto 0; }
+.an-panel-intro, .an-panel-unified { display: none; }
+.an[data-mode="pin"] .an-panel-intro, .an[data-mode="pin"] .an-panel-unified { display: block; }
+.an[data-mode="pin"] .an-progress { display: flex; }
+
+/* ---------- 04 Mission / Vision ---------- */
+.mv[data-mode="pin"] .mv-stage { display: flex; height: 100svh; min-height: 640px; overflow: hidden; }
+.mv[data-mode="pin"] .mv-m { flex: none; width: calc(var(--m) * 1%); }
+.mv[data-mode="pin"] .mv-v { flex: 1 1 0; min-width: 0; }
+.mv[data-mode="pin"] .mv-inner-m { position: absolute; inset: 0 auto 0 0; width: 64vw; }
+.mv[data-mode="pin"] .mv-inner-v { position: absolute; inset: 0 0 0 auto; width: 64vw; }
+.mv[data-mode="pin"] .mv-seam { display: block; }
+.mv-ring-spin { animation: orbit 90s linear infinite; transform-origin: 200px 200px; transform-box: view-box; }
+
+/* ---------- 05 Principles ---------- */
+.pr-roll { position: relative; display: inline-flex; overflow: hidden; line-height: 1.04; padding-bottom: 0.06em; }
+.pr-roll > span { display: block; transition: transform 0.7s var(--ease-out-expo); }
+.pr-roll > span + span { position: absolute; left: 0; top: 0; transform: translateY(108%); }
+@media (hover: hover) and (min-width: 1024px) {
+  .pr-row:hover .pr-roll > span:first-child, .pr-row:focus-within .pr-roll > span:first-child { transform: translateY(-108%); }
+  .pr-row:hover .pr-roll > span + span, .pr-row:focus-within .pr-roll > span + span { transform: translateY(0); }
+}
+.pr-row[data-active="true"] .pr-num { color: var(--color-signal); }
+.pr-row[data-active="true"] .pr-arrow { background: var(--color-ink); color: var(--color-paper); border-color: var(--color-ink); transform: rotate(45deg); }
+.pr-media { display: grid; grid-template-rows: 0fr; transition: grid-template-rows 0.7s var(--ease-out-expo); }
+.pr-row[data-open="true"] .pr-media { grid-template-rows: 1fr; }
+
+/* ---------- 07 CTA orbits ---------- */
+.cta-orbit { animation: orbit 26s linear infinite; transform-box: fill-box; transform-origin: center; }
+.cta-orbit-r { animation: orbit 38s linear infinite reverse; transform-box: fill-box; transform-origin: center; }
+
+@media (prefers-reduced-motion: reduce) {
+  .an-led, .an-flow, .an-pulse, .an-heat, .an-spin, .mv-ring-spin, .cta-orbit, .cta-orbit-r { animation: none !important; }
+  .an-heat { opacity: 0.6; }
+}

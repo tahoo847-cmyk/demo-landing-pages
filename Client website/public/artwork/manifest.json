@@ -1,0 +1,863 @@
+{
+  "ST-G01": {
+    "id": "ST-G01",
+    "isPlaceholder": true,
+    "kind": "stock",
+    "credit": "Temporary stock photograph by @evieshaffer on Unsplash, not artwork by Echo Featherston",
+    "photographer": "@evieshaffer",
+    "photographerUrl": "https://unsplash.com/@evieshaffer",
+    "source": "https://unsplash.com/photos/rainbow-prism-light-spectrum-on-dark-surface-kBzQNk9AgOg",
+    "licence": "Unsplash License",
+    "role": "Gallery 1",
+    "width": 2400,
+    "height": 3316,
+    "aspect": 0.7238,
+    "iccProfile": true,
+    "sources": [
+      {
+        "w": 1600,
+        "files": [
+          "artwork/ST-G01-1600.avif",
+          "artwork/ST-G01-1600.webp"
+        ],
+        "bytes": {
+          "avif": 52251,
+          "webp": 55702
+        }
+      },
+      {
+        "w": 960,
+        "files": [
+          "artwork/ST-G01-960.avif",
+          "artwork/ST-G01-960.webp"
+        ],
+        "bytes": {
+          "avif": 19280,
+          "webp": 20294
+        }
+      }
+    ]
+  },
+  "ST-G02": {
+    "id": "ST-G02",
+    "isPlaceholder": true,
+    "kind": "stock",
+    "credit": "Temporary stock photograph by @bogomi on Unsplash, not artwork by Echo Featherston",
+    "photographer": "@bogomi",
+    "photographerUrl": "https://unsplash.com/@bogomi",
+    "source": "https://unsplash.com/photos/blue-and-yellow-light-flare-UHXtbNqA9XM",
+    "licence": "Unsplash License",
+    "role": "Gallery 2",
+    "width": 2400,
+    "height": 3200,
+    "aspect": 0.75,
+    "iccProfile": true,
+    "sources": [
+      {
+        "w": 1600,
+        "files": [
+          "artwork/ST-G02-1600.avif",
+          "artwork/ST-G02-1600.webp"
+        ],
+        "bytes": {
+          "avif": 24009,
+          "webp": 32974
+        }
+      },
+      {
+        "w": 960,
+        "files": [
+          "artwork/ST-G02-960.avif",
+          "artwork/ST-G02-960.webp"
+        ],
+        "bytes": {
+          "avif": 11320,
+          "webp": 15198
+        }
+      }
+    ]
+  },
+  "ST-G03": {
+    "id": "ST-G03",
+    "isPlaceholder": true,
+    "kind": "stock",
+    "credit": "Temporary stock photograph by @seanwsinclair on Unsplash, not artwork by Echo Featherston",
+    "photographer": "@seanwsinclair",
+    "photographerUrl": "https://unsplash.com/@seanwsinclair",
+    "source": "https://unsplash.com/photos/abstract-rainbow-color-blur-cZgVpseeazg",
+    "licence": "Unsplash License",
+    "role": "Gallery 3",
+    "width": 2400,
+    "height": 1600,
+    "aspect": 1.5,
+    "iccProfile": true,
+    "sources": [
+      {
+        "w": 1600,
+        "files": [
+          "artwork/ST-G03-1600.avif",
+          "artwork/ST-G03-1600.webp"
+        ],
+        "bytes": {
+          "avif": 18421,
+          "webp": 25572
+        }
+      },
+      {
+        "w": 960,
+        "files": [
+          "artwork/ST-G03-960.avif",
+          "artwork/ST-G03-960.webp"
+        ],
+        "bytes": {
+          "avif": 10539,
+          "webp": 14404
+        }
+      }
+    ]
+  },
+  "ST-G04": {
+    "id": "ST-G04",
+    "isPlaceholder": true,
+    "kind": "stock",
+    "credit": "Temporary stock photograph by @kenrickmills on Unsplash, not artwork by Echo Featherston",
+    "photographer": "@kenrickmills",
+    "photographerUrl": "https://unsplash.com/@kenrickmills",
+    "source": "https://unsplash.com/photos/abstract-rainbow-light-streaks-on-dark-background-GQU7BUZdQc0",
+    "licence": "Unsplash License",
+    "role": "Gallery 4",
+    "width": 2400,
+    "height": 4267,
+    "aspect": 0.5625,
+    "iccProfile": true,
+    "sources": [
+      {
+        "w": 1600,
+        "files": [
+          "artwork/ST-G04-1600.avif",
+          "artwork/ST-G04-1600.webp"
+        ],
+        "bytes": {
+          "avif": 13664,
+          "webp": 21164
+        }
+      },
+      {
+        "w": 960,
+        "files": [
+          "artwork/ST-G04-960.avif",
+          "artwork/ST-G04-960.webp"
+        ],
+        "bytes": {
+          "avif": 8920,
+          "webp": 12486
+        }
+      }
+    ]
+  },
+  "ST-G05": {
+    "id": "ST-G05",
+    "isPlaceholder": true,
+    "kind": "stock",
+    "credit": "Temporary stock photograph by @davidclode on Unsplash, not artwork by Echo Featherston",
+    "photographer": "@davidclode",
+    "photographerUrl": "https://unsplash.com/@davidclode",
+    "source": "https://unsplash.com/photos/a-colorful-object-with-a-rainbow-light-coming-out-of-it-0ftkrjhuabI",
+    "licence": "Unsplash License",
+    "role": "Gallery 5",
+    "width": 2400,
+    "height": 1600,
+    "aspect": 1.5,
+    "iccProfile": true,
+    "sources": [
+      {
+        "w": 1600,
+        "files": [
+          "artwork/ST-G05-1600.avif",
+          "artwork/ST-G05-1600.webp"
+        ],
+        "bytes": {
+          "avif": 414999,
+          "webp": 558108
+        }
+      },
+      {
+        "w": 960,
+        "files": [
+          "artwork/ST-G05-960.avif",
+          "artwork/ST-G05-960.webp"
+        ],
+        "bytes": {
+          "avif": 156245,
+          "webp": 204660
+        }
+      }
+    ]
+  },
+  "ST-G06": {
+    "id": "ST-G06",
+    "isPlaceholder": true,
+    "kind": "stock",
+    "credit": "Temporary stock photograph by @davidclode on Unsplash, not artwork by Echo Featherston",
+    "photographer": "@davidclode",
+    "photographerUrl": "https://unsplash.com/@davidclode",
+    "source": "https://unsplash.com/photos/a-box-with-a-rainbow-light-coming-out-of-it--g6seEumg4o",
+    "licence": "Unsplash License",
+    "role": "Gallery 6",
+    "width": 2400,
+    "height": 3600,
+    "aspect": 0.6667,
+    "iccProfile": true,
+    "sources": [
+      {
+        "w": 1600,
+        "files": [
+          "artwork/ST-G06-1600.avif",
+          "artwork/ST-G06-1600.webp"
+        ],
+        "bytes": {
+          "avif": 240307,
+          "webp": 320244
+        }
+      },
+      {
+        "w": 960,
+        "files": [
+          "artwork/ST-G06-960.avif",
+          "artwork/ST-G06-960.webp"
+        ],
+        "bytes": {
+          "avif": 106465,
+          "webp": 131152
+        }
+      }
+    ]
+  },
+  "ST-G07": {
+    "id": "ST-G07",
+    "isPlaceholder": true,
+    "kind": "stock",
+    "credit": "Temporary stock photograph by @renzu_melody on Unsplash, not artwork by Echo Featherston",
+    "photographer": "@renzu_melody",
+    "photographerUrl": "https://unsplash.com/@renzu_melody",
+    "source": "https://unsplash.com/photos/a-prism-refracts-light-into-a-rainbow-spectrum-a18lCneoV4E",
+    "licence": "Unsplash License",
+    "role": "Gallery 7",
+    "width": 2400,
+    "height": 2400,
+    "aspect": 1,
+    "iccProfile": true,
+    "sources": [
+      {
+        "w": 1600,
+        "files": [
+          "artwork/ST-G07-1600.avif",
+          "artwork/ST-G07-1600.webp"
+        ],
+        "bytes": {
+          "avif": 91651,
+          "webp": 101734
+        }
+      },
+      {
+        "w": 960,
+        "files": [
+          "artwork/ST-G07-960.avif",
+          "artwork/ST-G07-960.webp"
+        ],
+        "bytes": {
+          "avif": 38612,
+          "webp": 44260
+        }
+      }
+    ]
+  },
+  "ST-G08": {
+    "id": "ST-G08",
+    "isPlaceholder": true,
+    "kind": "stock",
+    "credit": "Temporary stock photograph by @caipod on Unsplash, not artwork by Echo Featherston",
+    "photographer": "@caipod",
+    "photographerUrl": "https://unsplash.com/@caipod",
+    "source": "https://unsplash.com/photos/colorful-rainbow-light-refractions-on-a-dark-surface-B9fXWrzYZ60",
+    "licence": "Unsplash License",
+    "role": "Gallery 8",
+    "width": 2400,
+    "height": 1438,
+    "aspect": 1.669,
+    "iccProfile": true,
+    "sources": [
+      {
+        "w": 1600,
+        "files": [
+          "artwork/ST-G08-1600.avif",
+          "artwork/ST-G08-1600.webp"
+        ],
+        "bytes": {
+          "avif": 129918,
+          "webp": 141832
+        }
+      },
+      {
+        "w": 960,
+        "files": [
+          "artwork/ST-G08-960.avif",
+          "artwork/ST-G08-960.webp"
+        ],
+        "bytes": {
+          "avif": 40101,
+          "webp": 42166
+        }
+      }
+    ]
+  },
+  "ST-G09": {
+    "id": "ST-G09",
+    "isPlaceholder": true,
+    "kind": "stock",
+    "credit": "Temporary stock photograph by @seanwsinclair on Unsplash, not artwork by Echo Featherston",
+    "photographer": "@seanwsinclair",
+    "photographerUrl": "https://unsplash.com/@seanwsinclair",
+    "source": "https://unsplash.com/photos/blurred-rainbow-light-leak-abstract-1xZ0SqLPE4E",
+    "licence": "Unsplash License",
+    "role": "Gallery 9",
+    "width": 2400,
+    "height": 1600,
+    "aspect": 1.5,
+    "iccProfile": true,
+    "sources": [
+      {
+        "w": 1600,
+        "files": [
+          "artwork/ST-G09-1600.avif",
+          "artwork/ST-G09-1600.webp"
+        ],
+        "bytes": {
+          "avif": 16224,
+          "webp": 21938
+        }
+      },
+      {
+        "w": 960,
+        "files": [
+          "artwork/ST-G09-960.avif",
+          "artwork/ST-G09-960.webp"
+        ],
+        "bytes": {
+          "avif": 9323,
+          "webp": 11820
+        }
+      }
+    ]
+  },
+  "ST-G10": {
+    "id": "ST-G10",
+    "isPlaceholder": true,
+    "kind": "stock",
+    "credit": "Temporary stock photograph by @ninjason on Unsplash, not artwork by Echo Featherston",
+    "photographer": "@ninjason",
+    "photographerUrl": "https://unsplash.com/@ninjason",
+    "source": "https://unsplash.com/photos/a-rainbow-light-spectrum-on-a-textured-surface-lV_CzedXCX0",
+    "licence": "Unsplash License",
+    "role": "Gallery 10",
+    "width": 2400,
+    "height": 3600,
+    "aspect": 0.6667,
+    "iccProfile": true,
+    "sources": [
+      {
+        "w": 1600,
+        "files": [
+          "artwork/ST-G10-1600.avif",
+          "artwork/ST-G10-1600.webp"
+        ],
+        "bytes": {
+          "avif": 156847,
+          "webp": 177050
+        }
+      },
+      {
+        "w": 960,
+        "files": [
+          "artwork/ST-G10-960.avif",
+          "artwork/ST-G10-960.webp"
+        ],
+        "bytes": {
+          "avif": 63225,
+          "webp": 70228
+        }
+      }
+    ]
+  },
+  "ST-HERO": {
+    "id": "ST-HERO",
+    "isPlaceholder": true,
+    "kind": "stock",
+    "credit": "Temporary stock photograph by @nimbus_vulpis on Unsplash, not artwork by Echo Featherston",
+    "photographer": "@nimbus_vulpis",
+    "photographerUrl": "https://unsplash.com/@nimbus_vulpis",
+    "source": "https://unsplash.com/photos/green-purple-and-blue-light-Uh7HXZmBYRc",
+    "licence": "Unsplash License",
+    "role": "Hero",
+    "width": 2400,
+    "height": 3200,
+    "aspect": 0.75,
+    "iccProfile": true,
+    "sources": [
+      {
+        "w": 1600,
+        "files": [
+          "artwork/ST-HERO-1600.avif",
+          "artwork/ST-HERO-1600.webp"
+        ],
+        "bytes": {
+          "avif": 19711,
+          "webp": 29152
+        }
+      },
+      {
+        "w": 960,
+        "files": [
+          "artwork/ST-HERO-960.avif",
+          "artwork/ST-HERO-960.webp"
+        ],
+        "bytes": {
+          "avif": 10081,
+          "webp": 14770
+        }
+      }
+    ]
+  },
+  "ST-P01": {
+    "id": "ST-P01",
+    "isPlaceholder": true,
+    "kind": "stock",
+    "credit": "Temporary stock photograph by @davidclode on Unsplash, not artwork by Echo Featherston",
+    "photographer": "@davidclode",
+    "photographerUrl": "https://unsplash.com/@davidclode",
+    "source": "https://unsplash.com/photos/a-colorful-object-in-the-middle-of-a-room-CkRAGOGlrrc",
+    "licence": "Unsplash License",
+    "role": "Pathway: Free gallery",
+    "width": 2400,
+    "height": 1600,
+    "aspect": 1.5,
+    "iccProfile": true,
+    "sources": [
+      {
+        "w": 1600,
+        "files": [
+          "artwork/ST-P01-1600.avif",
+          "artwork/ST-P01-1600.webp"
+        ],
+        "bytes": {
+          "avif": 453003,
+          "webp": 554426
+        }
+      },
+      {
+        "w": 960,
+        "files": [
+          "artwork/ST-P01-960.avif",
+          "artwork/ST-P01-960.webp"
+        ],
+        "bytes": {
+          "avif": 216474,
+          "webp": 257328
+        }
+      }
+    ]
+  },
+  "ST-P02": {
+    "id": "ST-P02",
+    "isPlaceholder": true,
+    "kind": "stock",
+    "credit": "Temporary stock photograph by @davidclode on Unsplash, not artwork by Echo Featherston",
+    "photographer": "@davidclode",
+    "photographerUrl": "https://unsplash.com/@davidclode",
+    "source": "https://unsplash.com/photos/a-colorful-object-sitting-on-top-of-a-table-u2p-qvgk8TE",
+    "licence": "Unsplash License",
+    "role": "Pathway: Membership",
+    "width": 2400,
+    "height": 1600,
+    "aspect": 1.5,
+    "iccProfile": true,
+    "sources": [
+      {
+        "w": 1600,
+        "files": [
+          "artwork/ST-P02-1600.avif",
+          "artwork/ST-P02-1600.webp"
+        ],
+        "bytes": {
+          "avif": 206906,
+          "webp": 274674
+        }
+      },
+      {
+        "w": 960,
+        "files": [
+          "artwork/ST-P02-960.avif",
+          "artwork/ST-P02-960.webp"
+        ],
+        "bytes": {
+          "avif": 107874,
+          "webp": 137228
+        }
+      }
+    ]
+  },
+  "ST-P03": {
+    "id": "ST-P03",
+    "isPlaceholder": true,
+    "kind": "stock",
+    "credit": "Temporary stock photograph by @evieshaffer on Unsplash, not artwork by Echo Featherston",
+    "photographer": "@evieshaffer",
+    "photographerUrl": "https://unsplash.com/@evieshaffer",
+    "source": "https://unsplash.com/photos/blue-and-yellow-glass-ball-vSJpXjUzXPA",
+    "licence": "Unsplash License",
+    "role": "Pathway: Collections",
+    "width": 2400,
+    "height": 3595,
+    "aspect": 0.6676,
+    "iccProfile": true,
+    "sources": [
+      {
+        "w": 1600,
+        "files": [
+          "artwork/ST-P03-1600.avif",
+          "artwork/ST-P03-1600.webp"
+        ],
+        "bytes": {
+          "avif": 17040,
+          "webp": 18196
+        }
+      },
+      {
+        "w": 960,
+        "files": [
+          "artwork/ST-P03-960.avif",
+          "artwork/ST-P03-960.webp"
+        ],
+        "bytes": {
+          "avif": 9692,
+          "webp": 9828
+        }
+      }
+    ]
+  },
+  "ST-P04": {
+    "id": "ST-P04",
+    "isPlaceholder": true,
+    "kind": "stock",
+    "credit": "Temporary stock photograph by @giorgiotrovato on Unsplash, not artwork by Echo Featherston",
+    "photographer": "@giorgiotrovato",
+    "photographerUrl": "https://unsplash.com/@giorgiotrovato",
+    "source": "https://unsplash.com/photos/abstract-geometric-shapes-with-light-and-shadow-UmSPH3MSuHQ",
+    "licence": "Unsplash License",
+    "role": "Pathway: Installations",
+    "width": 2400,
+    "height": 3600,
+    "aspect": 0.6667,
+    "iccProfile": true,
+    "sources": [
+      {
+        "w": 1600,
+        "files": [
+          "artwork/ST-P04-1600.avif",
+          "artwork/ST-P04-1600.webp"
+        ],
+        "bytes": {
+          "avif": 31281,
+          "webp": 32262
+        }
+      },
+      {
+        "w": 960,
+        "files": [
+          "artwork/ST-P04-960.avif",
+          "artwork/ST-P04-960.webp"
+        ],
+        "bytes": {
+          "avif": 12257,
+          "webp": 13570
+        }
+      }
+    ]
+  },
+  "ST-P05": {
+    "id": "ST-P05",
+    "isPlaceholder": true,
+    "kind": "stock",
+    "credit": "Temporary stock photograph by @davidclode on Unsplash, not artwork by Echo Featherston",
+    "photographer": "@davidclode",
+    "photographerUrl": "https://unsplash.com/@davidclode",
+    "source": "https://unsplash.com/photos/a-multicolored-picture-of-a-chair-in-a-room-a8uy_Vh6cm4",
+    "licence": "Unsplash License",
+    "role": "Pathway: Optical Matrix",
+    "width": 2400,
+    "height": 1600,
+    "aspect": 1.5,
+    "iccProfile": true,
+    "sources": [
+      {
+        "w": 1600,
+        "files": [
+          "artwork/ST-P05-1600.avif",
+          "artwork/ST-P05-1600.webp"
+        ],
+        "bytes": {
+          "avif": 270799,
+          "webp": 363154
+        }
+      },
+      {
+        "w": 960,
+        "files": [
+          "artwork/ST-P05-960.avif",
+          "artwork/ST-P05-960.webp"
+        ],
+        "bytes": {
+          "avif": 139436,
+          "webp": 181906
+        }
+      }
+    ]
+  },
+  "ST-PORTRAIT": {
+    "id": "ST-PORTRAIT",
+    "isPlaceholder": true,
+    "kind": "stock",
+    "credit": "Temporary stock photograph by undefined on Unsplash, not artwork by Echo Featherston",
+    "photographer": null,
+    "photographerUrl": null,
+    "source": null,
+    "licence": null,
+    "role": null,
+    "width": 1964,
+    "height": 2448,
+    "aspect": 0.8023,
+    "iccProfile": false,
+    "sources": [
+      {
+        "w": 1600,
+        "files": [
+          "artwork/ST-PORTRAIT-1600.avif",
+          "artwork/ST-PORTRAIT-1600.webp"
+        ],
+        "bytes": {
+          "avif": 173083,
+          "webp": 194022
+        }
+      },
+      {
+        "w": 960,
+        "files": [
+          "artwork/ST-PORTRAIT-960.avif",
+          "artwork/ST-PORTRAIT-960.webp"
+        ],
+        "bytes": {
+          "avif": 78675,
+          "webp": 92304
+        }
+      }
+    ]
+  },
+  "ST-R01": {
+    "id": "ST-R01",
+    "isPlaceholder": true,
+    "kind": "stock",
+    "credit": "Temporary stock photograph by @yokosaito on Unsplash, not artwork by Echo Featherston",
+    "photographer": "@yokosaito",
+    "photographerUrl": "https://unsplash.com/@yokosaito",
+    "source": "https://unsplash.com/photos/rainbow-light-spectrum-refracted-on-a-white-surface-s4LTNkxI31M",
+    "licence": "Unsplash License",
+    "role": "Record 1",
+    "width": 2400,
+    "height": 1602,
+    "aspect": 1.4981,
+    "iccProfile": true,
+    "sources": [
+      {
+        "w": 1600,
+        "files": [
+          "artwork/ST-R01-1600.avif",
+          "artwork/ST-R01-1600.webp"
+        ],
+        "bytes": {
+          "avif": 45016,
+          "webp": 61304
+        }
+      },
+      {
+        "w": 960,
+        "files": [
+          "artwork/ST-R01-960.avif",
+          "artwork/ST-R01-960.webp"
+        ],
+        "bytes": {
+          "avif": 22520,
+          "webp": 26156
+        }
+      }
+    ]
+  },
+  "ST-R02": {
+    "id": "ST-R02",
+    "isPlaceholder": true,
+    "kind": "stock",
+    "credit": "Temporary stock photograph by @davidclode on Unsplash, not artwork by Echo Featherston",
+    "photographer": "@davidclode",
+    "photographerUrl": "https://unsplash.com/@davidclode",
+    "source": "https://unsplash.com/photos/a-multicolored-image-of-a-room-with-a-bright-light-coming-through-the-window-DRYv9hZY8qo",
+    "licence": "Unsplash License",
+    "role": "Record 2",
+    "width": 2400,
+    "height": 1600,
+    "aspect": 1.5,
+    "iccProfile": true,
+    "sources": [
+      {
+        "w": 1600,
+        "files": [
+          "artwork/ST-R02-1600.avif",
+          "artwork/ST-R02-1600.webp"
+        ],
+        "bytes": {
+          "avif": 120060,
+          "webp": 142650
+        }
+      },
+      {
+        "w": 960,
+        "files": [
+          "artwork/ST-R02-960.avif",
+          "artwork/ST-R02-960.webp"
+        ],
+        "bytes": {
+          "avif": 59735,
+          "webp": 70068
+        }
+      }
+    ]
+  },
+  "ST-R03": {
+    "id": "ST-R03",
+    "isPlaceholder": true,
+    "kind": "stock",
+    "credit": "Temporary stock photograph by @jakobowens1 on Unsplash, not artwork by Echo Featherston",
+    "photographer": "@jakobowens1",
+    "photographerUrl": "https://unsplash.com/@jakobowens1",
+    "source": "https://unsplash.com/photos/a-blurry-photo-of-a-tree-with-a-blue-sky-in-the-background-zYD_XzNyRyo",
+    "licence": "Unsplash License",
+    "role": "Record 3",
+    "width": 2400,
+    "height": 1600,
+    "aspect": 1.5,
+    "iccProfile": true,
+    "sources": [
+      {
+        "w": 1600,
+        "files": [
+          "artwork/ST-R03-1600.avif",
+          "artwork/ST-R03-1600.webp"
+        ],
+        "bytes": {
+          "avif": 98265,
+          "webp": 136668
+        }
+      },
+      {
+        "w": 960,
+        "files": [
+          "artwork/ST-R03-960.avif",
+          "artwork/ST-R03-960.webp"
+        ],
+        "bytes": {
+          "avif": 46867,
+          "webp": 53698
+        }
+      }
+    ]
+  },
+  "ST-R04": {
+    "id": "ST-R04",
+    "isPlaceholder": true,
+    "kind": "stock",
+    "credit": "Temporary stock photograph by @seanwsinclair on Unsplash, not artwork by Echo Featherston",
+    "photographer": "@seanwsinclair",
+    "photographerUrl": "https://unsplash.com/@seanwsinclair",
+    "source": "https://unsplash.com/photos/blurred-rainbow-light-leak-abstract-1xZ0SqLPE4E",
+    "licence": "Unsplash License",
+    "role": "Record 4",
+    "width": 2400,
+    "height": 1600,
+    "aspect": 1.5,
+    "iccProfile": true,
+    "sources": [
+      {
+        "w": 1600,
+        "files": [
+          "artwork/ST-R04-1600.avif",
+          "artwork/ST-R04-1600.webp"
+        ],
+        "bytes": {
+          "avif": 16224,
+          "webp": 21938
+        }
+      },
+      {
+        "w": 960,
+        "files": [
+          "artwork/ST-R04-960.avif",
+          "artwork/ST-R04-960.webp"
+        ],
+        "bytes": {
+          "avif": 9323,
+          "webp": 11820
+        }
+      }
+    ]
+  },
+  "EF-01": {
+    "id": "EF-01",
+    "isPlaceholder": false,
+    "kind": "artwork",
+    "credit": "Echo Featherston — original optical photograph",
+    "width": 752,
+    "height": 900,
+    "aspect": 0.8356,
+    "servedAs": "original file, byte-identical (no resize, no re-encode)",
+    "sources": [
+      {
+        "w": 900,
+        "files": [
+          "artwork/EF-01.webp"
+        ],
+        "bytes": {
+          "webp": 51778
+        }
+      }
+    ]
+  },
+  "EF-02": {
+    "id": "EF-02",
+    "isPlaceholder": false,
+    "kind": "artwork",
+    "credit": "Echo Featherston — original optical photograph",
+    "width": 1920,
+    "height": 1314,
+    "aspect": 1.4612,
+    "servedAs": "original file, byte-identical (no resize, no re-encode)",
+    "sources": [
+      {
+        "w": 1920,
+        "files": [
+          "artwork/EF-02.webp"
+        ],
+        "bytes": {
+          "webp": 122744
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+/* ==========================================================================
+   Our Approach page — scoped styles (oa- prefix). Shared ix- helpers
+   (ix-mask, ix-tick) come from the infrastructure stylesheet.
+   ========================================================================== */
+
+.oa-root { overflow-x: clip; }
+
+/* Monochrome architectural grading with a restrained lift on hover */
+.oa-photo { filter: saturate(1.08) contrast(1.02); }
+.oa-hover img { transition: transform 1.2s var(--ease-out-expo, ease-out); }
+.oa-hover:hover img { transform: scale(1.05); }
+
+/* Hero strips: each strip shows its own slice of one shared image */
+.oa-strip { position: relative; overflow: hidden; }
+.oa-strip img { position: absolute; top: 0; height: 100%; max-width: none; object-fit: cover; }
+
+/* Journey stage controls */
+.oa-stage-btn[aria-current="step"] .oa-stage-name { color: var(--color-ink); }
+.oa-stage-btn .oa-stage-name { color: rgba(14, 16, 19, 0.4); transition: color 0.4s ease; }
+.oa-stage-btn:focus-visible, .oa-focus:focus-visible { outline: 2px solid var(--color-signal); outline-offset: 4px; }
+
+/* Long-term panels */
+.oa-panel { flex: 1 1 0%; min-width: 0; }
+
+/* Pre-paint intro state for the hero (only when motion is enabled) */
+html.js-motion .ah2-line { transform: translateY(112%); }
+html.js-motion .ah2-fade { opacity: 0; }
+html.js-motion .ah2-strip { clip-path: inset(100% 0% 0% 0%); }
+
+/* Reduced motion: the journey is presented as the static vertical sequence on every screen */
+[data-static="1"] .ej-pin { display: none !important; }
+[data-static="1"] .ej-list { display: grid !important; }

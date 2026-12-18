@@ -1,0 +1,170 @@
+# Nodes (depth<=1)
+Object_4  tris=1105 kids=0  bb=[-3.84 -0.01 -21.99 4.56 2.74 -2.59]
+Object_5  tris=6 kids=0  bb=[-3.66 -0.01 -21.79 4.36 -0.01 -2.79]
+Object_7  tris=3055 kids=0  bb=[-3.64 0.79 -21.78 4.37 3.14 -2.78]
+Object_8  tris=21 kids=0  bb=[-1.42 2.83 -19.56 2.15 2.94 -5.01]
+Object_9  tris=5 kids=0  bb=[-1.11 2.83 -19.36 1.95 2.83 -5.02]
+Object_11  tris=6558 kids=0  bb=[-3.84 0.07 -21.65 4.16 2.81 -2.90]
+Object_14  tris=8372 kids=0  bb=[-3.80 0.07 -21.43 1.17 2.45 -2.83]
+Object_16  tris=8 kids=0  bb=[-1.40 0.58 -2.86 2.23 2.70 -2.84]
+Object_71  tris=25704 kids=0  bb=[-0.69 -0.01 -20.71 1.95 0.15 -6.96]
+Object_167  tris=65968 kids=0  bb=[-0.82 0.38 -20.71 2.02 1.15 -6.67]
+Object_168  tris=66232 kids=0  bb=[-0.82 0.38 -20.71 2.05 1.15 -6.67]
+Object_263  tris=42432 kids=0  bb=[-0.75 0.05 -20.68 1.96 0.69 -6.96]
+Object_311  tris=9024 kids=0  bb=[-0.66 0.04 -20.67 1.94 0.35 -7.00]
+Object_359  tris=12192 kids=0  bb=[-0.45 0.28 -20.54 1.68 0.41 -7.06]
+Object_407  tris=17712 kids=0  bb=[-0.70 -0.01 -20.71 1.96 0.04 -6.96]
+Object_455  tris=18268 kids=0  bb=[0.44 0.79 -19.92 0.57 0.96 -8.98]
+Object_463  tris=16464 kids=0  bb=[-0.01 0.78 -20.52 1.30 0.99 -7.14]
+Object_464  tris=4256 kids=0  bb=[-0.01 0.79 -20.52 1.30 0.99 -7.14]
+Object_465  tris=67472 kids=0  bb=[0.07 0.79 -20.52 1.21 0.99 -7.14]
+Object_466  tris=336 kids=0  bb=[0.08 0.79 -20.38 1.20 0.80 -7.14]
+Object_467  tris=37996 kids=0  bb=[-3.50 -0.01 -21.21 3.84 1.54 -3.33]
+Object_575  tris=2 kids=0  bb=[3.78 2.21 -4.82 3.90 2.25 -4.71]
+Object_577  tris=32 kids=0  bb=[0.77 0.80 -9.78 0.77 0.81 -7.48]
+Object_599  tris=40 kids=0  bb=[-0.17 0.74 -20.89 1.43 0.79 -6.69]
+Object_600  tris=23882 kids=0  bb=[-3.30 0.01 -20.71 1.43 0.82 -3.54]
+Object_602  tris=372 kids=0  bb=[-0.17 0.74 -20.89 1.43 0.79 -6.49]
+Object_603  tris=704 kids=0  bb=[0.23 -0.01 -20.71 1.03 0.79 -6.67]
+Object_605  tris=52 kids=0  bb=[0.59 0.79 -20.71 0.68 0.79 -6.67]
+Object_618  tris=6528 kids=0  bb=[0.31 0.79 -19.01 0.54 0.81 -7.89]
+Object_620  tris=164 kids=0  bb=[0.41 0.80 -18.69 0.51 0.80 -7.89]
+Object_621  tris=256 kids=0  bb=[0.31 0.80 -18.97 0.53 0.80 -7.89]
+Object_623  tris=32976 kids=0  bb=[0.33 0.79 -18.96 0.50 0.80 -7.94]
+Object_624  tris=164 kids=0  bb=[0.33 0.80 -18.89 0.50 0.80 -7.90]
+Object_625  tris=64 kids=0  bb=[0.52 0.79 -18.97 0.53 0.80 -7.94]
+Object_626  tris=1280 kids=0  bb=[-3.38 0.01 -20.04 1.11 0.80 -3.45]
+Object_628  tris=504 kids=0  bb=[0.35 0.80 -19.01 0.36 0.80 -8.21]
+Object_629  tris=47380 kids=0  bb=[-0.17 0.79 -19.79 0.37 0.82 -8.21]
+Object_630  tris=2432 kids=0  bb=[0.11 0.79 -19.07 1.31 0.80 -7.89]
+Object_631  tris=192 kids=0  bb=[0.31 0.80 -18.85 0.32 0.80 -8.05]
+Object_643  tris=576 kids=0  bb=[0.12 0.79 -20.03 1.18 0.79 -7.08]
+Object_645  tris=384 kids=0  bb=[0.12 0.79 -20.04 1.18 0.79 -7.04]
+Object_646  tris=288 kids=0  bb=[0.18 0.79 -20.03 1.11 0.79 -7.05]
+Object_647  tris=264 kids=0  bb=[0.18 0.79 -20.04 1.11 0.79 -7.05]
+Object_649  tris=24 kids=0  bb=[0.13 0.79 -20.04 1.17 0.79 -7.05]
+Object_651  tris=3320 kids=0  bb=[1.09 0.79 -19.55 1.25 0.82 -8.60]
+Object_652  tris=364 kids=0  bb=[1.10 0.79 -19.56 1.31 0.82 -8.59]
+Object_682  tris=3928 kids=0  bb=[-0.16 0.82 -19.79 0.21 0.82 -8.61]
+Object_684  tris=24268 kids=0  bb=[-0.16 0.79 -19.78 0.25 0.82 -8.29]
+Object_685  tris=11920 kids=0  bb=[-0.16 0.79 -19.78 0.25 0.80 -8.29]
+Object_687  tris=32304 kids=0  bb=[-0.16 0.79 -19.79 0.25 0.80 -8.29]
+Object_1006  tris=352 kids=0  bb=[0.25 0.98 -20.37 1.03 0.98 -7.29]
+Object_1009  tris=2240 kids=0  bb=[0.23 0.87 -20.39 1.05 0.90 -7.27]
+Object_1665  tris=16336 kids=0  bb=[0.11 0.79 -19.07 1.31 0.80 -7.93]
+Object_1733  tris=45 kids=0  bb=[0.39 0.79 -15.88 0.92 0.80 -11.96]
+Object_1735  tris=3192 kids=0  bb=[0.42 0.79 -15.71 0.59 0.88 -12.00]
+Object_1743  tris=21576 kids=0  bb=[0.54 0.79 -15.74 0.73 0.82 -12.07]
+Object_1755  tris=3744 kids=0  bb=[0.46 0.85 -15.90 0.63 0.99 -12.26]
+Object_1757  tris=23493 kids=0  bb=[0.45 0.94 -15.90 0.62 1.00 -12.25]
+Object_1771  tris=630 kids=0  bb=[0.46 0.96 -15.89 0.58 0.99 -12.27]
+Object_1869  tris=2481 kids=0  bb=[0.65 0.79 -15.84 0.81 0.99 -12.20]
+Object_1871  tris=30552 kids=0  bb=[0.65 0.89 -15.87 0.86 1.16 -12.15]
+Object_1883  tris=178992 kids=0  bb=[0.63 1.10 -15.80 0.83 1.20 -12.17]
+Object_1899  tris=1050 kids=0  bb=[0.64 1.12 -15.79 0.80 1.17 -12.19]
+Object_2620  tris=1888 kids=0  bb=[-3.43 0.31 -12.79 3.54 1.39 -3.29]
+Object_2623  tris=462 kids=0  bb=[-3.37 0.31 -12.69 3.45 1.55 -3.45]
+Object_2627  tris=10714 kids=0  bb=[-3.38 1.06 -12.69 3.46 1.63 -3.45]
+Object_2724  tris=771 kids=0  bb=[-3.40 0.51 -3.64 -3.17 0.63 -3.44]
+Object_2725  tris=2791 kids=0  bb=[-3.40 0.01 -3.64 -3.17 0.68 -3.44]
+Object_2726  tris=6 kids=0  bb=[-3.34 0.50 -3.60 -3.21 0.52 -3.49]
+Object_3055  tris=2127 kids=0  bb=[3.56 0.80 -21.13 3.86 1.21 -21.00]
+Object_3056  tris=4917 kids=0  bb=[3.55 0.80 -21.15 3.88 1.21 -20.98]
+Object_3057  tris=742 kids=0  bb=[3.46 0.41 -21.26 3.85 0.99 -20.93]
+Object_3059  tris=898 kids=0  bb=[3.45 0.39 -21.28 3.88 1.00 -20.91]
+Object_3136  tris=2826 kids=0  bb=[-3.49 -0.02 -12.82 -3.14 0.72 -12.47]
+Object_3138  tris=4842 kids=0  bb=[0.75 0.83 -9.93 0.90 0.90 -7.49]
+Object_3140  tris=21644 kids=0  bb=[0.75 0.82 -9.93 0.91 0.90 -7.49]
+Object_3142  tris=3968 kids=0  bb=[0.75 0.80 -9.93 0.92 0.87 -7.49]
+Object_3154  tris=3268 kids=0  bb=[0.29 0.80 -10.55 0.53 0.89 -6.69]
+Object_3156  tris=3314 kids=0  bb=[0.38 0.83 -10.48 0.54 0.92 -6.76]
+Object_3158  tris=6868 kids=0  bb=[0.35 0.83 -10.45 0.48 0.90 -6.79]
+Object_3166  tris=3608 kids=0  bb=[0.33 0.84 -10.50 0.42 0.90 -6.73]
+Object_3168  tris=5240 kids=0  bb=[0.32 0.85 -10.52 0.45 0.90 -6.72]
+Object_3186  tris=6700 kids=0  bb=[0.59 0.80 -18.83 0.96 0.86 -8.78]
+Object_3188  tris=57665 kids=0  bb=[0.61 0.80 -18.82 0.94 0.87 -8.80]
+
+# Materials
+Vegetation_Blur3.001_22  tris=178992 prims=1 color=1,1,1,1 rough=0.5 metal=0 alpha=OPAQUE tex=
+Color_0081  tris=67472 prims=1 color=0,0,0,1 rough=0.4 metal=0 alpha=OPAQUE tex=
+Vegetation_Blur3.001_4  tris=66232 prims=1 color=1,1,1,1 rough=0.5 metal=0 alpha=OPAQUE tex=
+Vegetation_Blur3.001_3  tris=65968 prims=1 color=1,1,1,1 rough=0.5 metal=0 alpha=OPAQUE tex=
+Material.003  tris=61878 prims=2 color=0.8,0.8,0.8,1 rough=0.4 metal=0 alpha=OPAQUE tex=
+Vegetation_Blur3.001_34  tris=57665 prims=1 color=1,1,1,1 rough=0.5 metal=0 alpha=OPAQUE tex=
+Color_0051  tris=47380 prims=1 color=0.17,0.17,0.17,1 rough=0.4 metal=0 alpha=OPAQUE tex=
+Steel_Polished1  tris=42432 prims=1 color=0,0,0,1 rough=0.4 metal=0 alpha=OPAQUE tex=
+Color_0031  tris=32976 prims=1 color=0.45,0.45,0.45,1 rough=0.4 metal=0 alpha=OPAQUE tex=
+Vegetation_Blur3.001_16  tris=32304 prims=1 color=1,1,1,1 rough=0.5 metal=0 alpha=OPAQUE tex=
+Color_F13.002  tris=30552 prims=1 color=0.15,0.33,0.04,1 rough=0.4 metal=0 alpha=OPAQUE tex=
+Material1  tris=25704 prims=1 color=0,0,0,1 rough=0.4 metal=0 alpha=OPAQUE tex=
+Vegetation_Blur3.001_14  tris=24268 prims=1 color=1,1,1,1 rough=0.5 metal=0 alpha=OPAQUE tex=
+Color_H11.002  tris=23493 prims=1 color=0.23,0.41,0.52,1 rough=0.4 metal=0 alpha=OPAQUE tex=
+Vegetation_Blur3.001_28  tris=21644 prims=1 color=1,1,1,1 rough=0.5 metal=0 alpha=OPAQUE tex=
+Vegetation_Blur3.001_19  tris=21576 prims=1 color=1,1,1,1 rough=0.5 metal=0 alpha=OPAQUE tex=
+Color_L06  tris=18268 prims=1 color=0.61,0,0.13,1 rough=0.4 metal=0 alpha=OPAQUE tex=
+Material7  tris=17712 prims=1 color=0.22,0.22,0.22,1 rough=0.4 metal=0 alpha=OPAQUE tex=
+Color_001  tris=16464 prims=1 color=0.77,0.77,0.77,1 rough=0.4 metal=0 alpha=OPAQUE tex=
+Vegetation_Blur3.001_17  tris=16336 prims=1 color=1,1,1,1 rough=0.5 metal=0 alpha=OPAQUE tex=
+Material6  tris=12192 prims=1 color=0.01,0.01,0.01,1 rough=0.4 metal=0 alpha=OPAQUE tex=
+Vegetation_Blur3.001_15  tris=11920 prims=1 color=1,1,1,1 rough=0.5 metal=0 alpha=OPAQUE tex=
+0018_Brown.002  tris=10714 prims=1 color=0.05,0.03,0.01,1 rough=0.4 metal=0 alpha=OPAQUE tex=
+Vegetation_Blur3.001_1  tris=9613 prims=2 color=1,1,1,1 rough=0.4 metal=0 alpha=OPAQUE tex=
+Material5  tris=9024 prims=1 color=0.51,0.5,0.45,1 rough=0.4 metal=0 alpha=OPAQUE tex=
+Material_2.001  tris=8424 prims=2 color=0,0,0,1 rough=0.4 metal=0 alpha=OPAQUE tex=
+Vegetation_Blur3.001_31  tris=6868 prims=1 color=1,1,1,1 rough=0.5 metal=0 alpha=OPAQUE tex=
+Material_1.004  tris=6700 prims=1 color=0.75,0.75,0.75,1 rough=0.4 metal=0 alpha=OPAQUE tex=
+Color_0022  tris=6528 prims=1 color=0.59,0.59,0.59,1 rough=0.4 metal=0 alpha=OPAQUE tex=
+Vegetation_Blur3.001_33  tris=5240 prims=1 color=1,1,1,1 rough=0.5 metal=0 alpha=OPAQUE tex=
+Color_A01  tris=4917 prims=1 color=1,0,0,1 rough=0.4 metal=0 alpha=OPAQUE tex=
+Vegetation_Blur3.001_27  tris=4842 prims=1 color=1,1,1,1 rough=0.5 metal=0 alpha=OPAQUE tex=
+CarPaint_Stochastic_TurquoiseBlue  tris=4256 prims=1 color=0.04,0.59,0.81,1 rough=0.4 metal=0 alpha=OPAQUE tex=
+Vegetation_Blur3.001_29  tris=3968 prims=1 color=1,1,1,1 rough=0.5 metal=0 alpha=OPAQUE tex=
+Vegetation_Blur3.001_13  tris=3928 prims=1 color=1,1,1,1 rough=0.5 metal=0 alpha=OPAQUE tex=
+Vegetation_Blur3.001_20  tris=3744 prims=1 color=1,1,1,1 rough=0.5 metal=0 alpha=OPAQUE tex=
+Vegetation_Blur3.001_32  tris=3608 prims=1 color=1,1,1,1 rough=0.5 metal=0 alpha=OPAQUE tex=
+Vegetation_Blur3.001_11  tris=3320 prims=1 color=1,1,1,1 rough=0.5 metal=0 alpha=OPAQUE tex=
+Vegetation_Blur3.001_30  tris=3314 prims=1 color=1,1,1,1 rough=0.5 metal=0 alpha=OPAQUE tex=
+Material_5  tris=3268 prims=1 color=0.47,0.47,0.47,1 rough=0.4 metal=0 alpha=OPAQUE tex=
+Translucent_Glass_Blue.001  tris=3192 prims=1 color=0.05,0.21,0.29,1 rough=0.4 metal=0 alpha=OPAQUE tex=
+Vegetation_Blur3.001_26  tris=2826 prims=1 color=1,1,1,1 rough=0.5 metal=0 alpha=OPAQUE tex=
+Vegetation_Blur3.001_24  tris=2791 prims=1 color=1,1,1,1 rough=0.5 metal=0 alpha=OPAQUE tex=
+Vegetation_Blur3.001_21  tris=2481 prims=1 color=1,1,1,1 rough=0.5 metal=0 alpha=OPAQUE tex=
+Color_0035  tris=2432 prims=1 color=0.41,0.41,0.41,1 rough=0.4 metal=0 alpha=OPAQUE tex=
+LED_SuperRed  tris=2240 prims=1 color=0.99,0.15,0,1 rough=0.4 metal=0 alpha=OPAQUE tex=
+Color_A04_68  tris=2127 prims=1 color=1,0.33,0.33,1 rough=0.4 metal=0 alpha=OPAQUE tex=
+0059_DarkOliveGreen.002  tris=1888 prims=1 color=0.09,0.15,0.02,1 rough=0.4 metal=0 alpha=OPAQUE tex=
+Color_M08  tris=1280 prims=1 color=0.01,0.01,0.01,1 rough=0.4 metal=0 alpha=OPAQUE tex=
+Vegetation_Blur3.001  tris=1105 prims=1 color=1,1,1,1 rough=0.5 metal=0 alpha=OPAQUE tex=
+Color_E03.002  tris=1050 prims=1 color=1,1,0.13,1 rough=0.4 metal=0 alpha=OPAQUE tex=
+Color_F12  tris=898 prims=1 color=0.1,0.33,0.01,1 rough=0.4 metal=0 alpha=OPAQUE tex=
+Vegetation_Blur3.001_23  tris=771 prims=1 color=1,1,1,1 rough=0.5 metal=0 alpha=OPAQUE tex=
+Color_G19  tris=742 prims=1 color=0.04,0.13,0.04,1 rough=0.4 metal=0 alpha=OPAQUE tex=
+Vegetation_Blur3.001_8  tris=704 prims=1 color=1,1,1,1 rough=0.5 metal=0 alpha=OPAQUE tex=
+Color_C02  tris=630 prims=1 color=1,0.33,0.03,1 rough=0.4 metal=0 alpha=OPAQUE tex=
+Color_A04  tris=576 prims=1 color=0.09,0.03,0.03,1 rough=0.4 metal=0 alpha=OPAQUE tex=
+Color_F06  tris=504 prims=1 color=0.13,0.61,0,1 rough=0.4 metal=0 alpha=OPAQUE tex=
+0035_Tan.002  tris=462 prims=1 color=0.1,0.19,0.09,1 rough=0.4 metal=0 alpha=OPAQUE tex=
+Color  tris=384 prims=1 color=0.46,0.25,0.24,1 rough=0.4 metal=0 alpha=OPAQUE tex=
+Vegetation_Blur3.001_7  tris=372 prims=1 color=1,1,1,1 rough=0.5 metal=0 alpha=OPAQUE tex=
+Vegetation_Blur3.001_12  tris=364 prims=1 color=1,1,1,1 rough=0.5 metal=0 alpha=OPAQUE tex=
+material  tris=352 prims=1 color=0.8,0.92,1,1 rough=0.4 metal=0 alpha=OPAQUE tex=
+Color_0042  tris=336 prims=1 color=0.28,0.28,0.28,1 rough=0.4 metal=0 alpha=OPAQUE tex=
+Color_C01  tris=288 prims=1 color=0.81,0.81,0.81,1 rough=0.4 metal=0 alpha=OPAQUE tex=
+Color_K08  tris=264 prims=1 color=0.13,0,0.13,1 rough=0.4 metal=0 alpha=OPAQUE tex=
+Color_0033  tris=256 prims=1 color=0.37,0.37,0.37,1 rough=0.4 metal=0 alpha=OPAQUE tex=
+Color_0024  tris=192 prims=1 color=0.57,0.57,0.57,1 rough=0.4 metal=0 alpha=OPAQUE tex=
+Color_0034  tris=164 prims=1 color=0.48,0.48,0.48,1 rough=0.4 metal=0 alpha=OPAQUE tex=
+Color_0023  tris=164 prims=1 color=0.43,0.43,0.43,1 rough=0.4 metal=0 alpha=OPAQUE tex=
+Color_0062  tris=64 prims=1 color=0.09,0.09,0.09,1 rough=0.4 metal=0 alpha=OPAQUE tex=
+Vegetation_Blur3.001_18  tris=45 prims=1 color=1,1,1,1 rough=0.5 metal=0 alpha=OPAQUE tex=
+Vegetation_Blur3.001_6  tris=40 prims=1 color=1,1,1,1 rough=0.5 metal=0 alpha=OPAQUE tex=
+Vegetation_Blur3.001_5  tris=32 prims=1 color=1,1,1,1 rough=0.5 metal=0 alpha=OPAQUE tex=
+Vegetation_Blur3.001_10  tris=24 prims=1 color=1,1,1,1 rough=0.5 metal=0 alpha=OPAQUE tex=
+Color_A02  tris=21 prims=1 color=0.99,0.99,0.99,1 rough=0.4 metal=0 alpha=OPAQUE tex=
+Charcoal1  tris=8 prims=1 color=0.01,0.01,0.01,1 rough=0.4 metal=0 alpha=OPAQUE tex=
+Vegetation_Blur3.001_0  tris=6 prims=1 color=1,1,1,1 rough=0.5 metal=0 alpha=OPAQUE tex=
+Vegetation_Blur3.001_25  tris=6 prims=1 color=1,1,1,1 rough=0.5 metal=0 alpha=OPAQUE tex=
+Vegetation_Blur3.001_2  tris=5 prims=1 color=1,1,1,1 rough=0.5 metal=0 alpha=OPAQUE tex=
+material_0  tris=2 prims=1 color=1,1,1,1 rough=0.6 metal=0 alpha=OPAQUE tex=
+
+TOTAL tris=1027792 meshes=84 nodes=84 materials=81 textures=34

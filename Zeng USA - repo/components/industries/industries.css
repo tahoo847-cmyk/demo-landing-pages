@@ -1,0 +1,21 @@
+/* Industries page — scoped styles (ind-/ie-/ih3- prefixes). */
+.ind-root { overflow-x: clip; }
+.ind-photo { filter: saturate(1.08) contrast(1.02); }
+.ind-hover img { transition: transform 1.2s cubic-bezier(0.16, 1, 0.3, 1); }
+.ind-hover:hover img { transform: scale(1.05); }
+.ind-focus:focus-visible, .ie-row:focus-visible { outline: 2px solid var(--color-signal); outline-offset: 4px; }
+.ind-scroll { scrollbar-width: none; }
+.ind-scroll::-webkit-scrollbar { display: none; }
+
+/* Explorer rows */
+.ie-bar { transform: scaleY(0); transform-origin: top; transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1); }
+.ie-row[aria-selected="true"] .ie-bar { transform: scaleY(1); }
+.ie-row .ie-name { color: rgba(236, 236, 233, 0.42); transition: color 0.4s ease; }
+.ie-row[aria-selected="true"] .ie-name, .ie-row:hover .ie-name { color: #ecece9; }
+.ie-row .ie-arrow { transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1), color 0.4s ease; }
+.ie-row[aria-selected="true"] .ie-arrow { transform: rotate(-45deg); color: #ff5a1f; }
+
+/* Pre-paint hero state (only when motion is enabled) */
+html.js-motion .ih3-line { transform: translateY(112%); }
+html.js-motion .ih3-fade { opacity: 0; }
+html.js-motion .ih3-panel { clip-path: inset(100% 0% 0% 0%); }

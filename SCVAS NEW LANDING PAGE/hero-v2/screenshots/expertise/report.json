@@ -1,0 +1,730 @@
+[
+ {
+  "size": "1920x1080",
+  "reg": {
+   "heroRest": 0.05,
+   "heroEnd": 0.32,
+   "pl_s1": 0,
+   "pl_s2": 0,
+   "pl_s3": 0,
+   "pl_exit": 0
+  },
+  "rest": {
+   "active": -1,
+   "ctaTop": 8267,
+   "mediaOpacity": 0,
+   "titlesFit": true,
+   "titleOneLine": true,
+   "titlePx": 47,
+   "headPx": 81,
+   "headLinesOk": true,
+   "rowsRevealed": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  "hovers": [
+   {
+    "active": 0,
+    "ctaTop": 8267,
+    "mediaOpacity": 1,
+    "titlesFit": true,
+    "titleOneLine": true,
+    "titlePx": 47,
+    "headPx": 81,
+    "headLinesOk": true,
+    "rowsRevealed": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "descPx": 19,
+    "descOpacity": 1,
+    "descInView": true,
+    "mediaClearOfText": true,
+    "mediaLeft": 1053,
+    "textRight": 904
+   },
+   {
+    "active": 1,
+    "ctaTop": 8267,
+    "mediaOpacity": 1,
+    "titlesFit": true,
+    "titleOneLine": true,
+    "titlePx": 47,
+    "headPx": 81,
+    "headLinesOk": true,
+    "rowsRevealed": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "descPx": 19,
+    "descOpacity": 1,
+    "descInView": true,
+    "mediaClearOfText": true,
+    "mediaLeft": 1059,
+    "textRight": 903
+   },
+   {
+    "active": 2,
+    "ctaTop": 8267,
+    "mediaOpacity": 1,
+    "titlesFit": true,
+    "titleOneLine": true,
+    "titlePx": 47,
+    "headPx": 81,
+    "headLinesOk": true,
+    "rowsRevealed": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "descPx": 19,
+    "descOpacity": 1,
+    "descInView": true,
+    "mediaClearOfText": true,
+    "mediaLeft": 1059,
+    "textRight": 851
+   },
+   {
+    "active": 3,
+    "ctaTop": 8267,
+    "mediaOpacity": 1,
+    "titlesFit": true,
+    "titleOneLine": true,
+    "titlePx": 47,
+    "headPx": 81,
+    "headLinesOk": true,
+    "rowsRevealed": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "descPx": 19,
+    "descOpacity": 1,
+    "descInView": true,
+    "mediaClearOfText": true,
+    "mediaLeft": 1059,
+    "textRight": 925
+   },
+   {
+    "active": 4,
+    "ctaTop": 8267,
+    "mediaOpacity": 1,
+    "titlesFit": true,
+    "titleOneLine": true,
+    "titlePx": 47,
+    "headPx": 81,
+    "headLinesOk": true,
+    "rowsRevealed": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "descPx": 19,
+    "descOpacity": 1,
+    "descInView": true,
+    "mediaClearOfText": true,
+    "mediaLeft": 1059,
+    "textRight": 924
+   }
+  ],
+  "follow": -243,
+  "after": {
+   "active": -1,
+   "ctaTop": 8267,
+   "mediaOpacity": 0,
+   "titlesFit": true,
+   "titleOneLine": true,
+   "titlePx": 47,
+   "headPx": 81,
+   "headLinesOk": true,
+   "rowsRevealed": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  "end": {
+   "active": -1,
+   "ctaTop": 8267,
+   "mediaOpacity": 0,
+   "titlesFit": true,
+   "titleOneLine": true,
+   "titlePx": 47,
+   "headPx": 81,
+   "headLinesOk": true,
+   "rowsRevealed": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  "reverse": 0,
+  "errors": []
+ },
+ {
+  "size": "1728x892",
+  "reg": {
+   "heroRest": 0,
+   "heroEnd": 0.35,
+   "pl_s1": 0,
+   "pl_s2": 0,
+   "pl_s3": 0,
+   "pl_exit": 0
+  },
+  "rest": {
+   "active": -1,
+   "ctaTop": 6835,
+   "mediaOpacity": 0,
+   "titlesFit": true,
+   "titleOneLine": true,
+   "titlePx": 39,
+   "headPx": 67,
+   "headLinesOk": true,
+   "rowsRevealed": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  "hovers": [
+   {
+    "active": 0,
+    "ctaTop": 6835,
+    "mediaOpacity": 1,
+    "titlesFit": true,
+    "titleOneLine": true,
+    "titlePx": 39,
+    "headPx": 67,
+    "headLinesOk": true,
+    "rowsRevealed": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "descPx": 16,
+    "descOpacity": 1,
+    "descInView": true,
+    "mediaClearOfText": true,
+    "mediaLeft": 950,
+    "textRight": 752
+   },
+   {
+    "active": 1,
+    "ctaTop": 6835,
+    "mediaOpacity": 1,
+    "titlesFit": true,
+    "titleOneLine": true,
+    "titlePx": 39,
+    "headPx": 67,
+    "headLinesOk": true,
+    "rowsRevealed": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "descPx": 16,
+    "descOpacity": 1,
+    "descInView": true,
+    "mediaClearOfText": true,
+    "mediaLeft": 954,
+    "textRight": 749
+   },
+   {
+    "active": 2,
+    "ctaTop": 6835,
+    "mediaOpacity": 1,
+    "titlesFit": true,
+    "titleOneLine": true,
+    "titlePx": 39,
+    "headPx": 67,
+    "headLinesOk": true,
+    "rowsRevealed": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "descPx": 16,
+    "descOpacity": 1,
+    "descInView": true,
+    "mediaClearOfText": true,
+    "mediaLeft": 954,
+    "textRight": 713
+   },
+   {
+    "active": 3,
+    "ctaTop": 6835,
+    "mediaOpacity": 1,
+    "titlesFit": true,
+    "titleOneLine": true,
+    "titlePx": 39,
+    "headPx": 67,
+    "headLinesOk": true,
+    "rowsRevealed": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "descPx": 16,
+    "descOpacity": 1,
+    "descInView": true,
+    "mediaClearOfText": true,
+    "mediaLeft": 954,
+    "textRight": 678
+   },
+   {
+    "active": 4,
+    "ctaTop": 6835,
+    "mediaOpacity": 1,
+    "titlesFit": true,
+    "titleOneLine": true,
+    "titlePx": 39,
+    "headPx": 67,
+    "headLinesOk": true,
+    "rowsRevealed": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "descPx": 16,
+    "descOpacity": 1,
+    "descInView": true,
+    "mediaClearOfText": true,
+    "mediaLeft": 954,
+    "textRight": 692
+   }
+  ],
+  "follow": -139,
+  "after": {
+   "active": -1,
+   "ctaTop": 6835,
+   "mediaOpacity": 0,
+   "titlesFit": true,
+   "titleOneLine": true,
+   "titlePx": 39,
+   "headPx": 67,
+   "headLinesOk": true,
+   "rowsRevealed": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  "end": {
+   "active": -1,
+   "ctaTop": 6835,
+   "mediaOpacity": 0,
+   "titlesFit": true,
+   "titleOneLine": true,
+   "titlePx": 39,
+   "headPx": 67,
+   "headLinesOk": true,
+   "rowsRevealed": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  "reverse": 0,
+  "errors": []
+ },
+ {
+  "size": "1440x900",
+  "reg": {
+   "heroRest": 0.06,
+   "heroEnd": 0,
+   "pl_s1": 0,
+   "pl_s2": 0,
+   "pl_s3": 0,
+   "pl_exit": 0
+  },
+  "rest": {
+   "active": -1,
+   "ctaTop": 6787,
+   "mediaOpacity": 0,
+   "titlesFit": true,
+   "titleOneLine": true,
+   "titlePx": 35,
+   "headPx": 60,
+   "headLinesOk": true,
+   "rowsRevealed": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  "hovers": [
+   {
+    "active": 0,
+    "ctaTop": 6787,
+    "mediaOpacity": 1,
+    "titlesFit": true,
+    "titleOneLine": true,
+    "titlePx": 35,
+    "headPx": 60,
+    "headLinesOk": true,
+    "rowsRevealed": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "descPx": 15,
+    "descOpacity": 1,
+    "descInView": true,
+    "mediaClearOfText": true,
+    "mediaLeft": 790,
+    "textRight": 599
+   },
+   {
+    "active": 1,
+    "ctaTop": 6787,
+    "mediaOpacity": 1,
+    "titlesFit": true,
+    "titleOneLine": true,
+    "titlePx": 35,
+    "headPx": 60,
+    "headLinesOk": true,
+    "rowsRevealed": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "descPx": 15,
+    "descOpacity": 1,
+    "descInView": true,
+    "mediaClearOfText": true,
+    "mediaLeft": 794,
+    "textRight": 627
+   },
+   {
+    "active": 2,
+    "ctaTop": 6787,
+    "mediaOpacity": 1,
+    "titlesFit": true,
+    "titleOneLine": true,
+    "titlePx": 35,
+    "headPx": 60,
+    "headLinesOk": true,
+    "rowsRevealed": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "descPx": 15,
+    "descOpacity": 1,
+    "descInView": true,
+    "mediaClearOfText": true,
+    "mediaLeft": 794,
+    "textRight": 668
+   },
+   {
+    "active": 3,
+    "ctaTop": 6787,
+    "mediaOpacity": 1,
+    "titlesFit": true,
+    "titleOneLine": true,
+    "titlePx": 35,
+    "headPx": 60,
+    "headLinesOk": true,
+    "rowsRevealed": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "descPx": 15,
+    "descOpacity": 1,
+    "descInView": true,
+    "mediaClearOfText": true,
+    "mediaLeft": 794,
+    "textRight": 637
+   },
+   {
+    "active": 4,
+    "ctaTop": 6787,
+    "mediaOpacity": 1,
+    "titlesFit": true,
+    "titleOneLine": true,
+    "titlePx": 35,
+    "headPx": 60,
+    "headLinesOk": true,
+    "rowsRevealed": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "descPx": 15,
+    "descOpacity": 1,
+    "descInView": true,
+    "mediaClearOfText": true,
+    "mediaLeft": 794,
+    "textRight": 645
+   }
+  ],
+  "follow": -138,
+  "after": {
+   "active": -1,
+   "ctaTop": 6787,
+   "mediaOpacity": 0,
+   "titlesFit": true,
+   "titleOneLine": true,
+   "titlePx": 35,
+   "headPx": 60,
+   "headLinesOk": true,
+   "rowsRevealed": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  "end": {
+   "active": -1,
+   "ctaTop": 6787,
+   "mediaOpacity": 0,
+   "titlesFit": true,
+   "titleOneLine": true,
+   "titlePx": 35,
+   "headPx": 60,
+   "headLinesOk": true,
+   "rowsRevealed": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  "reverse": 0,
+  "errors": []
+ },
+ {
+  "size": "1366x768",
+  "reg": {
+   "heroRest": 0.08,
+   "heroEnd": 0.31,
+   "pl_s1": 0,
+   "pl_s2": 0,
+   "pl_s3": 0,
+   "pl_exit": 0
+  },
+  "rest": {
+   "active": -1,
+   "ctaTop": 5895,
+   "mediaOpacity": 0,
+   "titlesFit": true,
+   "titleOneLine": true,
+   "titlePx": 33,
+   "headPx": 57,
+   "headLinesOk": true,
+   "rowsRevealed": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  "hovers": [
+   {
+    "active": 0,
+    "ctaTop": 5895,
+    "mediaOpacity": 1,
+    "titlesFit": true,
+    "titleOneLine": true,
+    "titlePx": 33,
+    "headPx": 57,
+    "headLinesOk": true,
+    "rowsRevealed": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "descPx": 15,
+    "descOpacity": 1,
+    "descInView": true,
+    "mediaClearOfText": true,
+    "mediaLeft": 750,
+    "textRight": 590
+   },
+   {
+    "active": 1,
+    "ctaTop": 5895,
+    "mediaOpacity": 1,
+    "titlesFit": true,
+    "titleOneLine": true,
+    "titlePx": 33,
+    "headPx": 57,
+    "headLinesOk": true,
+    "rowsRevealed": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "descPx": 15,
+    "descOpacity": 1,
+    "descInView": true,
+    "mediaClearOfText": true,
+    "mediaLeft": 753,
+    "textRight": 618
+   },
+   {
+    "active": 2,
+    "ctaTop": 5895,
+    "mediaOpacity": 1,
+    "titlesFit": true,
+    "titleOneLine": true,
+    "titlePx": 33,
+    "headPx": 57,
+    "headLinesOk": true,
+    "rowsRevealed": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "descPx": 15,
+    "descOpacity": 1,
+    "descInView": true,
+    "mediaClearOfText": true,
+    "mediaLeft": 753,
+    "textRight": 659
+   },
+   {
+    "active": 3,
+    "ctaTop": 5895,
+    "mediaOpacity": 1,
+    "titlesFit": true,
+    "titleOneLine": true,
+    "titlePx": 33,
+    "headPx": 57,
+    "headLinesOk": true,
+    "rowsRevealed": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "descPx": 15,
+    "descOpacity": 1,
+    "descInView": true,
+    "mediaClearOfText": true,
+    "mediaLeft": 753,
+    "textRight": 628
+   },
+   {
+    "active": 4,
+    "ctaTop": 5895,
+    "mediaOpacity": 1,
+    "titlesFit": true,
+    "titleOneLine": true,
+    "titlePx": 33,
+    "headPx": 57,
+    "headLinesOk": true,
+    "rowsRevealed": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "descPx": 15,
+    "descOpacity": 1,
+    "descInView": true,
+    "mediaClearOfText": true,
+    "mediaLeft": 753,
+    "textRight": 636
+   }
+  ],
+  "follow": -183,
+  "after": {
+   "active": -1,
+   "ctaTop": 5895,
+   "mediaOpacity": 0,
+   "titlesFit": true,
+   "titleOneLine": true,
+   "titlePx": 33,
+   "headPx": 57,
+   "headLinesOk": true,
+   "rowsRevealed": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  "end": {
+   "active": -1,
+   "ctaTop": 5894,
+   "mediaOpacity": 0,
+   "titlesFit": true,
+   "titleOneLine": true,
+   "titlePx": 33,
+   "headPx": 57,
+   "headLinesOk": true,
+   "rowsRevealed": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  "reverse": 0,
+  "errors": []
+ }
+]

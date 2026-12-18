@@ -1,0 +1,898 @@
+[
+ {
+  "size": "1920x1080",
+  "reg": {
+   "hero": 0.05,
+   "s02": 0,
+   "s03": 0.15,
+   "s04": 0,
+   "s05": 0.85,
+   "s06_insurance": 0.12,
+   "s06_closing": 0.24
+  },
+  "states": {
+   "intro": {
+    "on": [
+     0,
+     0,
+     0
+    ],
+    "rowsOpacity": [
+     0,
+     0,
+     0
+    ],
+    "xpShown": false,
+    "closeShown": false,
+    "ctaOpacity": 0,
+    "ctaInert": true,
+    "ctaHref": "https://www.linkedin.com/in/sameerchougule/",
+    "ctaTarget": "_blank/noopener noreferrer",
+    "name": "Sameer Chougule",
+    "title": "Founder & Principal Consultant",
+    "xpKicker": "Professional Experience",
+    "plateInView": true,
+    "plateClearCopy": true,
+    "xpClearPlate": true,
+    "xpClearCopy": true,
+    "closeClear": true,
+    "regionClearCopy": true,
+    "copyFits": true,
+    "closeFits": true,
+    "noWrap": true,
+    "typePx": "67/18/17",
+    "canvases": 5,
+    "copyBottom": 937
+   },
+   "experience": {
+    "on": [
+     0,
+     0,
+     0
+    ],
+    "rowsOpacity": [
+     0,
+     0,
+     0
+    ],
+    "xpShown": true,
+    "closeShown": false,
+    "ctaOpacity": 0,
+    "ctaInert": true,
+    "ctaHref": "https://www.linkedin.com/in/sameerchougule/",
+    "ctaTarget": "_blank/noopener noreferrer",
+    "name": "Sameer Chougule",
+    "title": "Founder & Principal Consultant",
+    "xpKicker": "Professional Experience",
+    "plateInView": true,
+    "plateClearCopy": true,
+    "xpClearPlate": true,
+    "xpClearCopy": true,
+    "closeClear": true,
+    "regionClearCopy": true,
+    "copyFits": true,
+    "closeFits": true,
+    "noWrap": true,
+    "typePx": "67/18/17",
+    "canvases": 5,
+    "copyBottom": 937
+   },
+   "clarity": {
+    "on": [
+     1,
+     0,
+     0
+    ],
+    "rowsOpacity": [
+     1,
+     1,
+     1
+    ],
+    "xpShown": true,
+    "closeShown": false,
+    "ctaOpacity": 0,
+    "ctaInert": true,
+    "ctaHref": "https://www.linkedin.com/in/sameerchougule/",
+    "ctaTarget": "_blank/noopener noreferrer",
+    "name": "Sameer Chougule",
+    "title": "Founder & Principal Consultant",
+    "xpKicker": "Professional Experience",
+    "plateInView": true,
+    "plateClearCopy": true,
+    "xpClearPlate": true,
+    "xpClearCopy": true,
+    "closeClear": true,
+    "regionClearCopy": true,
+    "copyFits": true,
+    "closeFits": true,
+    "noWrap": true,
+    "typePx": "67/18/17",
+    "canvases": 5,
+    "copyBottom": 937
+   },
+   "discipline": {
+    "on": [
+     0.18,
+     1,
+     0
+    ],
+    "rowsOpacity": [
+     1,
+     1,
+     1
+    ],
+    "xpShown": true,
+    "closeShown": false,
+    "ctaOpacity": 0,
+    "ctaInert": true,
+    "ctaHref": "https://www.linkedin.com/in/sameerchougule/",
+    "ctaTarget": "_blank/noopener noreferrer",
+    "name": "Sameer Chougule",
+    "title": "Founder & Principal Consultant",
+    "xpKicker": "Professional Experience",
+    "plateInView": true,
+    "plateClearCopy": true,
+    "xpClearPlate": true,
+    "xpClearCopy": true,
+    "closeClear": true,
+    "regionClearCopy": true,
+    "copyFits": true,
+    "closeFits": true,
+    "noWrap": true,
+    "typePx": "67/18/17",
+    "canvases": 5,
+    "copyBottom": 937
+   },
+   "outcomes": {
+    "on": [
+     0.18,
+     0.18,
+     1
+    ],
+    "rowsOpacity": [
+     1,
+     1,
+     1
+    ],
+    "xpShown": true,
+    "closeShown": false,
+    "ctaOpacity": 0,
+    "ctaInert": true,
+    "ctaHref": "https://www.linkedin.com/in/sameerchougule/",
+    "ctaTarget": "_blank/noopener noreferrer",
+    "name": "Sameer Chougule",
+    "title": "Founder & Principal Consultant",
+    "xpKicker": "Professional Experience",
+    "plateInView": true,
+    "plateClearCopy": true,
+    "xpClearPlate": true,
+    "xpClearCopy": true,
+    "closeClear": true,
+    "regionClearCopy": true,
+    "copyFits": true,
+    "closeFits": true,
+    "noWrap": true,
+    "typePx": "67/18/17",
+    "canvases": 5,
+    "copyBottom": 937
+   },
+   "closing": {
+    "on": [
+     0.82,
+     0.82,
+     0.82
+    ],
+    "rowsOpacity": [
+     1,
+     1,
+     1
+    ],
+    "xpShown": true,
+    "closeShown": true,
+    "ctaOpacity": 1,
+    "ctaInert": false,
+    "ctaHref": "https://www.linkedin.com/in/sameerchougule/",
+    "ctaTarget": "_blank/noopener noreferrer",
+    "name": "Sameer Chougule",
+    "title": "Founder & Principal Consultant",
+    "xpKicker": "Professional Experience",
+    "plateInView": true,
+    "plateClearCopy": true,
+    "xpClearPlate": true,
+    "xpClearCopy": true,
+    "closeClear": true,
+    "regionClearCopy": true,
+    "copyFits": true,
+    "closeFits": true,
+    "noWrap": true,
+    "typePx": "67/18/17",
+    "canvases": 5,
+    "copyBottom": 937
+   }
+  },
+  "reverse": 0,
+  "exit": {
+   "stageBottom": 1080,
+   "vh": 1080,
+   "prevStageOffscreen": true,
+   "atEnd": true
+  },
+  "perf": {
+   "avg": 16.6,
+   "p95": 17.5
+  },
+  "errors": []
+ },
+ {
+  "size": "1728x892",
+  "reg": {
+   "hero": 0,
+   "s02": 0,
+   "s03": 0.15,
+   "s04": 0,
+   "s05": 0.78,
+   "s06_insurance": 0.03,
+   "s06_closing": 0.09
+  },
+  "states": {
+   "intro": {
+    "on": [
+     0,
+     0,
+     0
+    ],
+    "rowsOpacity": [
+     0,
+     0,
+     0
+    ],
+    "xpShown": false,
+    "closeShown": false,
+    "ctaOpacity": 0,
+    "ctaInert": true,
+    "ctaHref": "https://www.linkedin.com/in/sameerchougule/",
+    "ctaTarget": "_blank/noopener noreferrer",
+    "name": "Sameer Chougule",
+    "title": "Founder & Principal Consultant",
+    "xpKicker": "Professional Experience",
+    "plateInView": true,
+    "plateClearCopy": true,
+    "xpClearPlate": true,
+    "xpClearCopy": true,
+    "closeClear": true,
+    "regionClearCopy": true,
+    "copyFits": true,
+    "closeFits": true,
+    "noWrap": true,
+    "typePx": "56/15/14",
+    "canvases": 5,
+    "copyBottom": 779
+   },
+   "experience": {
+    "on": [
+     0,
+     0,
+     0
+    ],
+    "rowsOpacity": [
+     0,
+     0,
+     0
+    ],
+    "xpShown": true,
+    "closeShown": false,
+    "ctaOpacity": 0,
+    "ctaInert": true,
+    "ctaHref": "https://www.linkedin.com/in/sameerchougule/",
+    "ctaTarget": "_blank/noopener noreferrer",
+    "name": "Sameer Chougule",
+    "title": "Founder & Principal Consultant",
+    "xpKicker": "Professional Experience",
+    "plateInView": true,
+    "plateClearCopy": true,
+    "xpClearPlate": true,
+    "xpClearCopy": true,
+    "closeClear": true,
+    "regionClearCopy": true,
+    "copyFits": true,
+    "closeFits": true,
+    "noWrap": true,
+    "typePx": "56/15/14",
+    "canvases": 5,
+    "copyBottom": 779
+   },
+   "clarity": {
+    "on": [
+     1,
+     0,
+     0
+    ],
+    "rowsOpacity": [
+     1,
+     1,
+     1
+    ],
+    "xpShown": true,
+    "closeShown": false,
+    "ctaOpacity": 0,
+    "ctaInert": true,
+    "ctaHref": "https://www.linkedin.com/in/sameerchougule/",
+    "ctaTarget": "_blank/noopener noreferrer",
+    "name": "Sameer Chougule",
+    "title": "Founder & Principal Consultant",
+    "xpKicker": "Professional Experience",
+    "plateInView": true,
+    "plateClearCopy": true,
+    "xpClearPlate": true,
+    "xpClearCopy": true,
+    "closeClear": true,
+    "regionClearCopy": true,
+    "copyFits": true,
+    "closeFits": true,
+    "noWrap": true,
+    "typePx": "56/15/14",
+    "canvases": 5,
+    "copyBottom": 779
+   },
+   "discipline": {
+    "on": [
+     0.18,
+     1,
+     0
+    ],
+    "rowsOpacity": [
+     1,
+     1,
+     1
+    ],
+    "xpShown": true,
+    "closeShown": false,
+    "ctaOpacity": 0,
+    "ctaInert": true,
+    "ctaHref": "https://www.linkedin.com/in/sameerchougule/",
+    "ctaTarget": "_blank/noopener noreferrer",
+    "name": "Sameer Chougule",
+    "title": "Founder & Principal Consultant",
+    "xpKicker": "Professional Experience",
+    "plateInView": true,
+    "plateClearCopy": true,
+    "xpClearPlate": true,
+    "xpClearCopy": true,
+    "closeClear": true,
+    "regionClearCopy": true,
+    "copyFits": true,
+    "closeFits": true,
+    "noWrap": true,
+    "typePx": "56/15/14",
+    "canvases": 5,
+    "copyBottom": 779
+   },
+   "outcomes": {
+    "on": [
+     0.18,
+     0.18,
+     1
+    ],
+    "rowsOpacity": [
+     1,
+     1,
+     1
+    ],
+    "xpShown": true,
+    "closeShown": false,
+    "ctaOpacity": 0,
+    "ctaInert": true,
+    "ctaHref": "https://www.linkedin.com/in/sameerchougule/",
+    "ctaTarget": "_blank/noopener noreferrer",
+    "name": "Sameer Chougule",
+    "title": "Founder & Principal Consultant",
+    "xpKicker": "Professional Experience",
+    "plateInView": true,
+    "plateClearCopy": true,
+    "xpClearPlate": true,
+    "xpClearCopy": true,
+    "closeClear": true,
+    "regionClearCopy": true,
+    "copyFits": true,
+    "closeFits": true,
+    "noWrap": true,
+    "typePx": "56/15/14",
+    "canvases": 5,
+    "copyBottom": 779
+   },
+   "closing": {
+    "on": [
+     0.82,
+     0.82,
+     0.82
+    ],
+    "rowsOpacity": [
+     1,
+     1,
+     1
+    ],
+    "xpShown": true,
+    "closeShown": true,
+    "ctaOpacity": 1,
+    "ctaInert": false,
+    "ctaHref": "https://www.linkedin.com/in/sameerchougule/",
+    "ctaTarget": "_blank/noopener noreferrer",
+    "name": "Sameer Chougule",
+    "title": "Founder & Principal Consultant",
+    "xpKicker": "Professional Experience",
+    "plateInView": true,
+    "plateClearCopy": true,
+    "xpClearPlate": true,
+    "xpClearCopy": true,
+    "closeClear": true,
+    "regionClearCopy": true,
+    "copyFits": true,
+    "closeFits": true,
+    "noWrap": true,
+    "typePx": "56/15/14",
+    "canvases": 5,
+    "copyBottom": 779
+   }
+  },
+  "reverse": 0,
+  "exit": {
+   "stageBottom": 892,
+   "vh": 892,
+   "prevStageOffscreen": true,
+   "atEnd": true
+  },
+  "perf": {
+   "avg": 16.7,
+   "p95": 17.5
+  },
+  "errors": []
+ },
+ {
+  "size": "1440x900",
+  "reg": {
+   "hero": 0.06,
+   "s02": 0,
+   "s03": 0.25,
+   "s04": 0,
+   "s05": 0.78,
+   "s06_insurance": 0,
+   "s06_closing": 0.09
+  },
+  "states": {
+   "intro": {
+    "on": [
+     0,
+     0,
+     0
+    ],
+    "rowsOpacity": [
+     0,
+     0,
+     0
+    ],
+    "xpShown": false,
+    "closeShown": false,
+    "ctaOpacity": 0,
+    "ctaInert": true,
+    "ctaHref": "https://www.linkedin.com/in/sameerchougule/",
+    "ctaTarget": "_blank/noopener noreferrer",
+    "name": "Sameer Chougule",
+    "title": "Founder & Principal Consultant",
+    "xpKicker": "Professional Experience",
+    "plateInView": true,
+    "plateClearCopy": true,
+    "xpClearPlate": true,
+    "xpClearCopy": true,
+    "closeClear": true,
+    "regionClearCopy": true,
+    "copyFits": true,
+    "closeFits": true,
+    "noWrap": true,
+    "typePx": "50/14/13",
+    "canvases": 5,
+    "copyBottom": 761
+   },
+   "experience": {
+    "on": [
+     0,
+     0,
+     0
+    ],
+    "rowsOpacity": [
+     0,
+     0,
+     0
+    ],
+    "xpShown": true,
+    "closeShown": false,
+    "ctaOpacity": 0,
+    "ctaInert": true,
+    "ctaHref": "https://www.linkedin.com/in/sameerchougule/",
+    "ctaTarget": "_blank/noopener noreferrer",
+    "name": "Sameer Chougule",
+    "title": "Founder & Principal Consultant",
+    "xpKicker": "Professional Experience",
+    "plateInView": true,
+    "plateClearCopy": true,
+    "xpClearPlate": true,
+    "xpClearCopy": true,
+    "closeClear": true,
+    "regionClearCopy": true,
+    "copyFits": true,
+    "closeFits": true,
+    "noWrap": true,
+    "typePx": "50/14/13",
+    "canvases": 5,
+    "copyBottom": 761
+   },
+   "clarity": {
+    "on": [
+     1,
+     0,
+     0
+    ],
+    "rowsOpacity": [
+     1,
+     1,
+     1
+    ],
+    "xpShown": true,
+    "closeShown": false,
+    "ctaOpacity": 0,
+    "ctaInert": true,
+    "ctaHref": "https://www.linkedin.com/in/sameerchougule/",
+    "ctaTarget": "_blank/noopener noreferrer",
+    "name": "Sameer Chougule",
+    "title": "Founder & Principal Consultant",
+    "xpKicker": "Professional Experience",
+    "plateInView": true,
+    "plateClearCopy": true,
+    "xpClearPlate": true,
+    "xpClearCopy": true,
+    "closeClear": true,
+    "regionClearCopy": true,
+    "copyFits": true,
+    "closeFits": true,
+    "noWrap": true,
+    "typePx": "50/14/13",
+    "canvases": 5,
+    "copyBottom": 761
+   },
+   "discipline": {
+    "on": [
+     0.18,
+     1,
+     0
+    ],
+    "rowsOpacity": [
+     1,
+     1,
+     1
+    ],
+    "xpShown": true,
+    "closeShown": false,
+    "ctaOpacity": 0,
+    "ctaInert": true,
+    "ctaHref": "https://www.linkedin.com/in/sameerchougule/",
+    "ctaTarget": "_blank/noopener noreferrer",
+    "name": "Sameer Chougule",
+    "title": "Founder & Principal Consultant",
+    "xpKicker": "Professional Experience",
+    "plateInView": true,
+    "plateClearCopy": true,
+    "xpClearPlate": true,
+    "xpClearCopy": true,
+    "closeClear": true,
+    "regionClearCopy": true,
+    "copyFits": true,
+    "closeFits": true,
+    "noWrap": true,
+    "typePx": "50/14/13",
+    "canvases": 5,
+    "copyBottom": 761
+   },
+   "outcomes": {
+    "on": [
+     0.18,
+     0.18,
+     1
+    ],
+    "rowsOpacity": [
+     1,
+     1,
+     1
+    ],
+    "xpShown": true,
+    "closeShown": false,
+    "ctaOpacity": 0,
+    "ctaInert": true,
+    "ctaHref": "https://www.linkedin.com/in/sameerchougule/",
+    "ctaTarget": "_blank/noopener noreferrer",
+    "name": "Sameer Chougule",
+    "title": "Founder & Principal Consultant",
+    "xpKicker": "Professional Experience",
+    "plateInView": true,
+    "plateClearCopy": true,
+    "xpClearPlate": true,
+    "xpClearCopy": true,
+    "closeClear": true,
+    "regionClearCopy": true,
+    "copyFits": true,
+    "closeFits": true,
+    "noWrap": true,
+    "typePx": "50/14/13",
+    "canvases": 5,
+    "copyBottom": 761
+   },
+   "closing": {
+    "on": [
+     0.82,
+     0.82,
+     0.82
+    ],
+    "rowsOpacity": [
+     1,
+     1,
+     1
+    ],
+    "xpShown": true,
+    "closeShown": true,
+    "ctaOpacity": 1,
+    "ctaInert": false,
+    "ctaHref": "https://www.linkedin.com/in/sameerchougule/",
+    "ctaTarget": "_blank/noopener noreferrer",
+    "name": "Sameer Chougule",
+    "title": "Founder & Principal Consultant",
+    "xpKicker": "Professional Experience",
+    "plateInView": true,
+    "plateClearCopy": true,
+    "xpClearPlate": true,
+    "xpClearCopy": true,
+    "closeClear": true,
+    "regionClearCopy": true,
+    "copyFits": true,
+    "closeFits": true,
+    "noWrap": true,
+    "typePx": "50/14/13",
+    "canvases": 5,
+    "copyBottom": 761
+   }
+  },
+  "reverse": 0,
+  "exit": {
+   "stageBottom": 900,
+   "vh": 900,
+   "prevStageOffscreen": true,
+   "atEnd": true
+  },
+  "perf": {
+   "avg": 16.7,
+   "p95": 17.7
+  },
+  "errors": []
+ },
+ {
+  "size": "1366x768",
+  "reg": {
+   "hero": 0.08,
+   "s02": 0,
+   "s03": 0.12,
+   "s04": 0,
+   "s05": 0.9,
+   "s06_insurance": 0.06,
+   "s06_closing": 0.21
+  },
+  "states": {
+   "intro": {
+    "on": [
+     0,
+     0,
+     0
+    ],
+    "rowsOpacity": [
+     0,
+     0,
+     0
+    ],
+    "xpShown": false,
+    "closeShown": false,
+    "ctaOpacity": 0,
+    "ctaInert": true,
+    "ctaHref": "https://www.linkedin.com/in/sameerchougule/",
+    "ctaTarget": "_blank/noopener noreferrer",
+    "name": "Sameer Chougule",
+    "title": "Founder & Principal Consultant",
+    "xpKicker": "Professional Experience",
+    "plateInView": true,
+    "plateClearCopy": true,
+    "xpClearPlate": true,
+    "xpClearCopy": true,
+    "closeClear": true,
+    "regionClearCopy": true,
+    "copyFits": true,
+    "closeFits": true,
+    "noWrap": true,
+    "typePx": "48/14/13",
+    "canvases": 5,
+    "copyBottom": 691
+   },
+   "experience": {
+    "on": [
+     0,
+     0,
+     0
+    ],
+    "rowsOpacity": [
+     0,
+     0,
+     0
+    ],
+    "xpShown": true,
+    "closeShown": false,
+    "ctaOpacity": 0,
+    "ctaInert": true,
+    "ctaHref": "https://www.linkedin.com/in/sameerchougule/",
+    "ctaTarget": "_blank/noopener noreferrer",
+    "name": "Sameer Chougule",
+    "title": "Founder & Principal Consultant",
+    "xpKicker": "Professional Experience",
+    "plateInView": true,
+    "plateClearCopy": true,
+    "xpClearPlate": true,
+    "xpClearCopy": true,
+    "closeClear": true,
+    "regionClearCopy": true,
+    "copyFits": true,
+    "closeFits": true,
+    "noWrap": true,
+    "typePx": "48/14/13",
+    "canvases": 5,
+    "copyBottom": 691
+   },
+   "clarity": {
+    "on": [
+     1,
+     0,
+     0
+    ],
+    "rowsOpacity": [
+     1,
+     1,
+     1
+    ],
+    "xpShown": true,
+    "closeShown": false,
+    "ctaOpacity": 0,
+    "ctaInert": true,
+    "ctaHref": "https://www.linkedin.com/in/sameerchougule/",
+    "ctaTarget": "_blank/noopener noreferrer",
+    "name": "Sameer Chougule",
+    "title": "Founder & Principal Consultant",
+    "xpKicker": "Professional Experience",
+    "plateInView": true,
+    "plateClearCopy": true,
+    "xpClearPlate": true,
+    "xpClearCopy": true,
+    "closeClear": true,
+    "regionClearCopy": true,
+    "copyFits": true,
+    "closeFits": true,
+    "noWrap": true,
+    "typePx": "48/14/13",
+    "canvases": 5,
+    "copyBottom": 691
+   },
+   "discipline": {
+    "on": [
+     0.18,
+     1,
+     0
+    ],
+    "rowsOpacity": [
+     1,
+     1,
+     1
+    ],
+    "xpShown": true,
+    "closeShown": false,
+    "ctaOpacity": 0,
+    "ctaInert": true,
+    "ctaHref": "https://www.linkedin.com/in/sameerchougule/",
+    "ctaTarget": "_blank/noopener noreferrer",
+    "name": "Sameer Chougule",
+    "title": "Founder & Principal Consultant",
+    "xpKicker": "Professional Experience",
+    "plateInView": true,
+    "plateClearCopy": true,
+    "xpClearPlate": true,
+    "xpClearCopy": true,
+    "closeClear": true,
+    "regionClearCopy": true,
+    "copyFits": true,
+    "closeFits": true,
+    "noWrap": true,
+    "typePx": "48/14/13",
+    "canvases": 5,
+    "copyBottom": 691
+   },
+   "outcomes": {
+    "on": [
+     0.18,
+     0.18,
+     1
+    ],
+    "rowsOpacity": [
+     1,
+     1,
+     1
+    ],
+    "xpShown": true,
+    "closeShown": false,
+    "ctaOpacity": 0,
+    "ctaInert": true,
+    "ctaHref": "https://www.linkedin.com/in/sameerchougule/",
+    "ctaTarget": "_blank/noopener noreferrer",
+    "name": "Sameer Chougule",
+    "title": "Founder & Principal Consultant",
+    "xpKicker": "Professional Experience",
+    "plateInView": true,
+    "plateClearCopy": true,
+    "xpClearPlate": true,
+    "xpClearCopy": true,
+    "closeClear": true,
+    "regionClearCopy": true,
+    "copyFits": true,
+    "closeFits": true,
+    "noWrap": true,
+    "typePx": "48/14/13",
+    "canvases": 5,
+    "copyBottom": 691
+   },
+   "closing": {
+    "on": [
+     0.82,
+     0.82,
+     0.82
+    ],
+    "rowsOpacity": [
+     1,
+     1,
+     1
+    ],
+    "xpShown": true,
+    "closeShown": true,
+    "ctaOpacity": 1,
+    "ctaInert": false,
+    "ctaHref": "https://www.linkedin.com/in/sameerchougule/",
+    "ctaTarget": "_blank/noopener noreferrer",
+    "name": "Sameer Chougule",
+    "title": "Founder & Principal Consultant",
+    "xpKicker": "Professional Experience",
+    "plateInView": true,
+    "plateClearCopy": true,
+    "xpClearPlate": true,
+    "xpClearCopy": true,
+    "closeClear": true,
+    "regionClearCopy": true,
+    "copyFits": true,
+    "closeFits": true,
+    "noWrap": true,
+    "typePx": "48/14/13",
+    "canvases": 5,
+    "copyBottom": 691
+   }
+  },
+  "reverse": 0,
+  "exit": {
+   "stageBottom": 768,
+   "vh": 768,
+   "prevStageOffscreen": true,
+   "atEnd": true
+  },
+  "perf": {
+   "avg": 16.6,
+   "p95": 20.3
+  },
+  "errors": []
+ }
+]

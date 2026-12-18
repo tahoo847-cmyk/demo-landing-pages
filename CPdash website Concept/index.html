@@ -1,0 +1,514 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CPDASH AI - AI-Powered Career Health System And Companion</title>
+  <meta name="description" content="CPDASH AI - AI-powered Career Health System and Companion. Candidates, Talent Partners and Community, all inside one unified ecosystem." />
+  <link rel="icon" href="/logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://prod.spline.design" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Outfit:wght@300;400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+  <!-- Loader (reference: "Tomorrow / Awaits") -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader_text">
+      <div class="mask"><span class="loader_word">Until</span></div>
+      <div class="mask"><span class="loader_word loader_word--italic">now.</span></div>
+    </div>
+    <div class="loader_bar"><span id="loaderProgress"></span></div>
+  </div>
+
+  <!-- ===== HERO ===== -->
+  <section class="section-hero" id="hero">
+    <div class="container-hero">
+      <div class="hero_portal-wrapper">
+        <h1 class="hero_heading" aria-label="CPDASH AI">
+          <span class="mask"><span class="w">CPDASH</span></span>
+          <span class="mask"><span class="w">AI</span></span>
+        </h1>
+
+        <div class="hero_side-text">
+          <p class="hero_side hero_side--l"><span class="mask"><span class="w">CANDIDATES</span></span></p>
+          <p class="hero_side hero_side--r"><span class="mask"><span class="w">TALENT PARTNERS</span></span></p>
+        </div>
+      </div>
+
+      <div class="hero_scene" id="heroScene">
+        <canvas id="splineCanvas"></canvas>
+      </div>
+
+      <div class="hero_bottom">
+        <p class="hero_sub split-words">Your career has never had a system<br />built around it. Until now.</p>
+        <div class="hero_bottom-r">
+          <a class="hero_cta" href="https://cpdash.ai/#download"><span class="mask"><span class="w">Join the ecosystem</span></span><i aria-hidden="true">&#8599;</i></a>
+          <p class="hero_scroll split-words">Scroll to explore</p>
+        </div>
+      </div>
+
+      <div class="hero_flash" id="heroFlash"></div>
+    </div>
+  </section>
+
+  <!-- ===== SECTION 2 — HOW IT WORKS / AI companions (content from cpdash.ai) ===== -->
+  <section class="section section--companions" id="how-it-works">
+    <div class="cmp_sticky">
+      <div class="cmp_text">
+        <div class="cmp_step">
+          <p class="cmp_eyebrow"><span class="mask"><span class="w">HOW IT WORKS</span></span></p>
+          <h2 class="cmp_h2 cmp_split">Everything you need to land your dream job with your well-being protected.</h2>
+        </div>
+        <div class="cmp_step">
+          <h2 class="cmp_h2 cmp_h2--xl cmp_split">Your AI Career Dream Team</h2>
+        </div>
+        <div class="cmp_step" data-companion="ray">
+          <p class="cmp_eyebrow"><span class="mask"><span class="w">Meet</span></span></p>
+          <h3 class="cmp_name cmp_split">RAY</h3>
+          <p class="cmp_desc cmp_split">Your AI-powered system for career diagnostics, placement strategy and direction.</p>
+        </div>
+        <div class="cmp_step" data-companion="clara">
+          <p class="cmp_eyebrow"><span class="mask"><span class="w">Meet</span></span></p>
+          <h3 class="cmp_name cmp_split">CLARA</h3>
+          <p class="cmp_desc cmp_split">Your foundational support system for professional resilience and mental clarity.</p>
+        </div>
+        <div class="cmp_step" data-companion="oliver">
+          <p class="cmp_eyebrow"><span class="mask"><span class="w">Meet</span></span></p>
+          <h3 class="cmp_name cmp_split">OLIVER</h3>
+          <p class="cmp_desc cmp_split">Your mentor for skill growth, real-world project simulations, and professional guidance.</p>
+        </div>
+      </div>
+    </div>
+    <div class="cmp_layer cmp_layer--blank" aria-hidden="true"></div>
+    <div class="cmp_layer cmp_layer--art"></div>
+  </section>
+
+  <!-- ===== SECTION 3 — The Broken Career Journey (copy: cpdash.ai blog) ===== -->
+  <section class="section section--journey" id="journey" aria-label="The broken career journey">
+    <div class="jr_sticky">
+      <div class="jr_bar">
+        <span>The broken career journey</span>
+        <span class="jr_count"><span class="jr_count-n">01</span> / 05</span>
+      </div>
+
+      <div class="jr_scene jr_scene--1">
+        <p class="jr_tag">Career uncertainty</p>
+        <h2 class="jr_big jr_read">Most people don't struggle to find jobs. <em>They struggle to figure out which jobs to even look for.</em></h2>
+      </div>
+
+      <div class="jr_scene jr_scene--2">
+        <svg class="jr_paths" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true"></svg>
+        <div class="jr_copy jr_copy--l">
+          <p class="jr_tag">Unclear direction</p>
+          <h3 class="jr_mid jr_split">You don't have a clear enough picture of where you fit, what you actually want, and what path makes sense.</h3>
+        </div>
+      </div>
+
+      <div class="jr_scene jr_scene--3">
+        <div class="jr_apps" aria-hidden="true"></div>
+        <div class="jr_copy jr_copy--r">
+          <p class="jr_tag">Difficulty finding suitable opportunities</p>
+          <h3 class="jr_mid jr_split">They apply broadly and hope something lands. They take roles that pay the bills but lead nowhere.</h3>
+        </div>
+      </div>
+
+      <div class="jr_scene jr_scene--4">
+        <div class="jr_dots" aria-hidden="true"></div>
+        <div class="jr_copy jr_copy--l">
+          <p class="jr_tag">Overlooked skill gaps</p>
+          <h3 class="jr_mid jr_split">What skills you need to build, and which ones you already have that you're undervaluing.</h3>
+          <ul class="jr_legend" aria-hidden="true"><li><i class="is-on"></i>Skills you show</li><li><i class="is-under"></i>Skills you undervalue</li><li><i class="is-gap"></i>Skills to build</li></ul>
+        </div>
+      </div>
+
+      <div class="jr_scene jr_scene--5">
+        <h2 class="jr_huge"><span class="mask"><span class="w">That's not laziness.</span></span><br /><span class="mask"><span class="w"><em>That's a clarity gap.</em></span></span></h2>
+        <p class="jr_after jr_split">And it's the most overlooked problem in career development.</p>
+      </div>
+
+      <div class="jr_curtain" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+      <p class="jr_source">From the CPDASH AI blog: &ldquo;Why You Keep Applying to Jobs and Still Feel Lost&rdquo;</p>
+    </div>
+  </section>
+
+  <!-- ===== SECTION 4 — Career Health Diagnostic (features: cpdash.ai) ===== -->
+  <section class="section section--diag" id="diagnostic" aria-label="Career Health Diagnostic">
+    <div class="dg_sticky">
+      <header class="dg_head">
+        <p class="dg_eyebrow"><span class="mask"><span class="w">Platform overview</span></span></p>
+        <h2 class="dg_title dg_split">Your Complete Career Health System</h2>
+        <p class="dg_lede dg_split">Everything you need to assess, improve and grow your career—from one connected AI-powered platform.</p>
+      </header>
+
+      <div class="dg_stage">
+        <div class="dg_cv" aria-hidden="true">
+          <div class="dg_cv-sheet">
+            <div class="dg_cv-top"><span class="dg_cv-photo"></span><span class="dg_cv-name"><b></b><i></i></span></div>
+            <div class="dg_cv-block" data-b="1"><b></b><i></i><i></i><i class="s"></i></div>
+            <div class="dg_cv-block" data-b="2"><b></b><i></i><i></i><i></i><i class="s"></i></div>
+            <div class="dg_cv-block" data-b="3"><b></b><span class="dg_cv-chips"><u></u><u></u><u></u><u></u><u></u></span></div>
+            <div class="dg_cv-block" data-b="4"><b></b><i></i><i class="s"></i></div>
+            <span class="dg_scan"></span>
+            <span class="dg_mark dg_mark--ats" style="top:23%"></span>
+            <span class="dg_mark dg_mark--ats" style="top:47%"></span>
+            <span class="dg_mark dg_mark--ats" style="top:77%"></span>
+            <span class="dg_pin" style="top:6%">1</span>
+            <span class="dg_pin" style="top:24%">2</span>
+            <span class="dg_pin" style="top:58%">3</span>
+            <span class="dg_pin" style="top:79%">4</span>
+          </div>
+        </div>
+
+        <div class="dg_panels">
+          <article class="dg_panel" data-p="1">
+            <p class="dg_kicker">CV Diagnostics</p>
+            <h3 class="dg_ptitle">Professional CV Check</h3>
+            <p class="dg_pdesc">Run a diagnostic scan on your professional record to optimize your ATS compatibility score and market match rate.</p>
+            <div class="dg_metrics">
+              <div class="dg_ring" style="--v:0"><svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="52" /><circle class="dg_ring-v" cx="60" cy="60" r="52" pathLength="100" /></svg><span><b data-count="78">0</b><small>ATS compatibility score</small></span></div>
+              <div class="dg_bar"><span class="dg_bar-l">Market match rate</span><span class="dg_bar-t"><span class="dg_bar-f" data-w="64"></span></span><b data-count="64" data-suffix="%">0%</b></div>
+            </div>
+          </article>
+
+          <article class="dg_panel" data-p="2">
+            <p class="dg_kicker">Career Readiness</p>
+            <h3 class="dg_ptitle">Skill Gap Diagnostics</h3>
+            <p class="dg_pdesc">Detect skill gaps to increase your market readiness.</p>
+            <ul class="dg_skills">
+              <li><span>Technical</span><span class="dg_sk" style="--c:.82;--m:.74"><i></i><em></em></span></li>
+              <li><span>Communication</span><span class="dg_sk" style="--c:.55;--m:.8"><i></i><em></em></span></li>
+              <li><span>Leadership</span><span class="dg_sk" style="--c:.38;--m:.66"><i></i><em></em></span></li>
+              <li><span>Data literacy</span><span class="dg_sk" style="--c:.6;--m:.72"><i></i><em></em></span></li>
+              <li><span>Industry knowledge</span><span class="dg_sk" style="--c:.7;--m:.62"><i></i><em></em></span></li>
+            </ul>
+            <p class="dg_keys"><span><i class="k-cur"></i>Current level</span><span><i class="k-mkt"></i>Market requirement</span><span><i class="k-gap"></i>Gap</span></p>
+          </article>
+
+          <article class="dg_panel" data-p="3">
+            <p class="dg_kicker">Match Rate</p>
+            <h3 class="dg_ptitle">Profile Health Audit</h3>
+            <p class="dg_pdesc">Get actionable feedback to improve your match rate.</p>
+            <ul class="dg_audit">
+              <li class="ok"><span>Headline</span><em>Healthy</em></li>
+              <li class="warn"><span>Summary</span><em>Needs attention</em></li>
+              <li class="ok"><span>Experience</span><em>Healthy</em></li>
+              <li class="warn"><span>Skills</span><em>Needs attention</em></li>
+              <li class="ok"><span>Visibility</span><em>Healthy</em></li>
+            </ul>
+            <div class="dg_bar"><span class="dg_bar-l">Match rate</span><span class="dg_bar-t"><span class="dg_bar-f" data-w="81"></span></span><b data-count="81" data-suffix="%">0%</b></div>
+          </article>
+
+          <article class="dg_panel" data-p="4">
+            <p class="dg_kicker"><img src="/images/companions/RAY.png" alt="" width="22" height="22" loading="lazy" /> A RAY capability</p>
+            <h3 class="dg_ptitle">Career Readiness Probability Engine</h3>
+            <p class="dg_pdesc">Part of RAY, your AI-powered system for career diagnostics, placement strategy and direction.</p>
+            <div class="dg_gauge" style="--v:0"><svg viewBox="0 0 200 110"><path d="M10 100 A90 90 0 0 1 190 100" pathLength="100" /><path class="dg_gauge-v" d="M10 100 A90 90 0 0 1 190 100" pathLength="100" /></svg><span><b data-count="72" data-suffix="%">0%</b><small>Career readiness probability</small></span></div>
+            <a class="dg_cta" href="https://cpdash.ai/#download">Start With RAY <i aria-hidden="true">&#8599;</i></a>
+          </article>
+        </div>
+      </div>
+
+      <ol class="dg_steps">
+        <li><span>01</span>Professional CV Check</li>
+        <li><span>02</span>Skill Gap Diagnostics</li>
+        <li><span>03</span>Profile Health Audit</li>
+        <li><span>04</span>Career Readiness Probability Engine</li>
+      </ol>
+      <p class="dg_note"><i></i>Illustrative example. Sample values, not real user data.</p>
+    </div>
+  </section>
+
+  <!-- ===== SECTION 5 — Career Transformation (copy: cpdash.ai FAQ) ===== -->
+  <section class="section section--transform" id="transformation" aria-label="Career transformation">
+    <div class="tf_sticky">
+      <p class="tf_kicker">A career check-up that never stops</p>
+      <ol class="tf_rail" aria-hidden="true">
+        <li><span>01</span>Understand</li><li><span>02</span>Improve</li><li><span>03</span>Practice</li><li><span>04</span>Progress</li>
+        <i class="tf_rail-fill"></i>
+      </ol>
+
+      <div class="tf_world">
+        <!-- 01 Understand -->
+        <div class="tf_layer tf_word" data-st="0" data-z="0" data-x="0" data-y="-9"><span>Understand</span></div>
+        <div class="tf_layer tf_copy" data-st="0" data-z="250" data-x="25" data-y="23">
+          <p class="tf_n">01 — Understand</p>
+          <p>Like a diagnostic scan for your career. We compare your CV, skills and goals against live market data and your target role.</p>
+        </div>
+        <figure class="tf_layer tf_img tf_img--app" data-st="0" data-z="-350" data-x="-44" data-y="20"><img src="/images/companions/ray_hand.png" alt="RAY in the CPDASH AI app" loading="lazy" decoding="async" /></figure>
+
+        <!-- 02 Improve -->
+        <div class="tf_layer tf_word tf_word--i" data-st="1" data-z="-2400" data-x="0" data-y="-9"><span>Improve</span></div>
+        <div class="tf_layer tf_copy" data-st="1" data-z="-2150" data-x="-25" data-y="23">
+          <p class="tf_n">02 — Improve</p>
+          <p>You get a treatment plan: what to fix, what to learn, and which roles fit. The plan updates as you progress.</p>
+        </div>
+        <figure class="tf_layer tf_img tf_img--app" data-st="1" data-z="-2750" data-x="44" data-y="20"><img src="/images/companions/clara_hand.png" alt="CLARA in the CPDASH AI app" loading="lazy" decoding="async" /></figure>
+        <div class="tf_layer tf_quote" data-st="1" data-z="-2250" data-x="24" data-y="-33"><img src="/images/companions/CLARA.png" alt="" loading="lazy" /><p>Clara, your wellbeing companion, keeps you healthy through the pressure.</p></div>
+
+        <!-- 03 Practice -->
+        <div class="tf_layer tf_word" data-st="2" data-z="-4800" data-x="0" data-y="-9"><span>Practice</span></div>
+        <div class="tf_layer tf_copy" data-st="2" data-z="-4550" data-x="25" data-y="23">
+          <p class="tf_n">03 — Practice</p>
+          <p>It's a live rehearsal, not a quiz. Ray runs realistic mock interviews tailored to your industry and role, and gives feedback on your answers and delivery.</p>
+        </div>
+        <figure class="tf_layer tf_img tf_img--app" data-st="2" data-z="-5150" data-x="-44" data-y="20"><img src="/images/companions/oliver_hand.png" alt="OLIVER in the CPDASH AI app" loading="lazy" decoding="async" /></figure>
+        <div class="tf_layer tf_quote" data-st="2" data-z="-4650" data-x="-24" data-y="-33"><img src="/images/companions/OLIVER.png" alt="" loading="lazy" /><p>Oliver, your practice mentor, prescribes real work simulations to build and prove your skills.</p></div>
+
+        <!-- 04 Progress -->
+        <div class="tf_layer tf_word tf_word--i" data-st="3" data-z="-7200" data-x="0" data-y="-9"><span>Progress</span></div>
+        <div class="tf_layer tf_copy tf_copy--c" data-st="3" data-z="-6950" data-x="0" data-y="25">
+          <p class="tf_n">04 — Progress</p>
+          <p>Your Career Health Score shows your progress, and your Skills Passport carries the proof.</p>
+          <span class="tf_team"><img src="/images/companions/RAY.png" alt="RAY" /><img src="/images/companions/CLARA.png" alt="CLARA" /><img src="/images/companions/OLIVER.png" alt="OLIVER" /></span>
+        </div>
+      </div>
+
+      <div class="tf_portal" aria-hidden="true"></div>
+    </div>
+  </section>
+
+  <!-- ===== SECTION 6 — Career Health Score & Skills Passport (copy: cpdash.ai FAQ) ===== -->
+  <section class="section section--score" id="career-health-score" aria-label="Career Health Score and Skills Passport">
+    <div class="sc_sticky">
+      <div class="sc_copy sc_copy--a">
+        <p class="sc_eyebrow">Career Health Score</p>
+        <h2 class="sc_title sc_split">One score for your whole career.</h2>
+        <p class="sc_text">CPDASH AI looks after your whole career: skills, experience, confidence and wellbeing. Everything you achieve is recorded in one Career Health Score that employers, universities and communities can trust.</p>
+      </div>
+
+      <div class="sc_copy sc_copy--b">
+        <p class="sc_eyebrow">Skills Passport</p>
+        <h2 class="sc_title sc_split">Practice, turned into proof.</h2>
+        <p class="sc_text">Skills you demonstrate become verified skills in your Skills Passport that employers can trust, and you decide who sees them.</p>
+      </div>
+
+      <div class="sc_stage">
+        <!-- Stage A: dimensional score -->
+        <div class="sc_score">
+          <svg class="sc_rings" viewBox="0 0 400 400" aria-hidden="true">
+            <circle class="sc_track" cx="200" cy="200" r="180" pathLength="100" /><circle class="sc_ring" data-v="82" cx="200" cy="200" r="180" pathLength="100" />
+            <circle class="sc_track" cx="200" cy="200" r="152" pathLength="100" /><circle class="sc_ring" data-v="68" cx="200" cy="200" r="152" pathLength="100" />
+            <circle class="sc_track" cx="200" cy="200" r="124" pathLength="100" /><circle class="sc_ring" data-v="74" cx="200" cy="200" r="124" pathLength="100" />
+            <circle class="sc_track" cx="200" cy="200" r="96" pathLength="100" /><circle class="sc_ring" data-v="71" cx="200" cy="200" r="96" pathLength="100" />
+          </svg>
+          <div class="sc_center">
+            <b class="sc_num" data-count="74">0</b>
+            <small>Career Health Score</small>
+          </div>
+          <ul class="sc_dims">
+            <li style="--i:0"><i></i>Skills <b data-count="82">0</b></li>
+            <li style="--i:1"><i></i>Experience <b data-count="68">0</b></li>
+            <li style="--i:2"><i></i>Confidence <b data-count="74">0</b></li>
+            <li style="--i:3"><i></i>Wellbeing <b data-count="71">0</b></li>
+          </ul>
+        </div>
+
+        <div class="sc_track-card">
+          <p class="sc_tc-l">Practice sessions build your record</p>
+          <svg viewBox="0 0 300 90" aria-hidden="true"><path class="sc_spark" d="M4 78 L52 70 L100 72 L148 56 L196 48 L244 30 L296 18" pathLength="1" /></svg>
+          <ol class="sc_log">
+            <li>Mock interview</li><li>Work simulation</li><li>CV update</li><li>Mock interview</li>
+          </ol>
+        </div>
+
+        <!-- Stage B: Skills Passport -->
+        <div class="pp_book">
+          <div class="pp_page pp_right">
+            <p class="pp_h">Demonstrated skills</p>
+            <ul class="pp_stamps">
+              <li><b>Stakeholder communication</b><span>Demonstrated in work simulation</span><em>Verified</em></li>
+              <li><b>Structured problem solving</b><span>Demonstrated in mock interview</span><em>Verified</em></li>
+              <li><b>Data analysis</b><span>Demonstrated in work simulation</span><em>Verified</em></li>
+              <li><b>Presentation delivery</b><span>Feedback on answers and delivery</span><em>Verified</em></li>
+            </ul>
+            <p class="pp_h">Development evidence</p>
+            <ol class="pp_evidence">
+              <li><i></i>Work simulation completed</li>
+              <li><i></i>Mock interview: feedback recorded</li>
+              <li><i></i>Career Health Score updated</li>
+            </ol>
+          </div>
+          <div class="pp_cover">
+            <div class="pp_face pp_front">
+              <span class="pp_emblem"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="44" /><circle cx="50" cy="50" r="34" /><circle cx="50" cy="50" r="24" /></svg></span>
+              <p class="pp_brand">CPDASH AI</p>
+              <p class="pp_name">Skills Passport</p>
+            </div>
+            <div class="pp_face pp_back pp_page">
+              <div class="pp_holder"><span class="pp_photo"></span><div><p class="pp_h">Holder</p><p class="pp_val">Your name</p></div></div>
+              <div class="pp_scoreline"><span>Career Health Score</span><b>74</b></div>
+              <p class="pp_h">You decide who sees them</p>
+              <ul class="pp_vis">
+                <li><span>Employers</span><i class="pp_tog" data-on="1"></i></li>
+                <li><span>Universities</span><i class="pp_tog" data-on="1"></i></li>
+                <li><span>Communities</span><i class="pp_tog" data-on="0"></i></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <p class="sc_note"><i></i>Illustrative example. Sample values, not real user data.</p>
+    </div>
+  </section>
+
+  <!-- ===== SECTION 7 — Connected Ecosystem (copy: cpdash.ai) ===== -->
+  <section class="section section--eco" id="ecosystem" aria-label="One connected career ecosystem">
+    <div class="eco_sticky">
+      <div class="eco_map">
+        <svg class="eco_links" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+          <path class="eco_l eco_l--cp" d="M18 50 C 34 50, 38 50, 50 50" />
+          <path class="eco_l eco_l--cp" d="M50 50 C 60 44, 66 32, 78 26" />
+          <path class="eco_l eco_l--cp" d="M50 50 C 60 58, 68 72, 80 79" />
+          <path class="eco_l eco_l--pt" d="M78 26 L 80 9" /><path class="eco_l eco_l--pt" d="M78 26 L 93 20" /><path class="eco_l eco_l--pt" d="M78 26 L 91 40" />
+          <path class="eco_l eco_l--cm" d="M80 79 L 74 64" /><path class="eco_l eco_l--cm" d="M80 79 L 88 63" /><path class="eco_l eco_l--cm" d="M80 79 L 93 76" />
+          <path class="eco_l eco_l--cm" d="M80 79 L 90 91" /><path class="eco_l eco_l--cm" d="M80 79 L 79 96" /><path class="eco_l eco_l--cm" d="M80 79 L 72 91" />
+          <path class="eco_l eco_l--x" d="M18 50 C 30 20, 55 12, 78 26" /><path class="eco_l eco_l--x" d="M18 50 C 30 82, 55 94, 80 79" /><path class="eco_l eco_l--x" d="M78 26 C 97 42, 97 62, 80 79" />
+        </svg>
+
+        <div class="eco_node eco_hub" style="left:50%;top:50%"><img src="/logo.png" alt="" /><span>CPDASH AI</span></div>
+
+        <div class="eco_node eco_zone eco_zone--cand" style="left:18%;top:50%">
+          <span class="eco_team"><img src="/images/companions/RAY.png" alt="RAY" /><img src="/images/companions/CLARA.png" alt="CLARA" /><img src="/images/companions/OLIVER.png" alt="OLIVER" /></span>
+          <b>Candidates</b>
+        </div>
+        <div class="eco_node eco_zone eco_zone--part" style="left:78%;top:26%"><b>Talent Partners</b></div>
+        <div class="eco_node eco_zone eco_zone--comm" style="left:80%;top:79%"><b>Community</b></div>
+
+        <div class="eco_node eco_sub eco_sub--p" style="left:80%;top:9%"><b>Recruiter</b><small>AI-matched candidate profiles · Skill verification reports · Interview readiness scores</small></div>
+        <div class="eco_node eco_sub eco_sub--p" style="left:93%;top:20%"><b>HR</b><small>Bulk candidate screening · Team fit assessments · Automated shortlisting</small></div>
+        <div class="eco_node eco_sub eco_sub--p" style="left:91%;top:40%"><b>Educational Institution</b><small>Student placement tracking · Career readiness reports · Alumni network access</small></div>
+
+        <div class="eco_node eco_sub eco_sub--c" style="left:74%;top:64%"><b>Discussion Forums</b></div>
+        <div class="eco_node eco_sub eco_sub--c" style="left:88%;top:63%"><b>Live Workshops</b></div>
+        <div class="eco_node eco_sub eco_sub--c" style="left:93%;top:76%"><b>Networking Events</b></div>
+        <div class="eco_node eco_sub eco_sub--c" style="left:90%;top:91%"><b>Resource Library</b></div>
+        <div class="eco_node eco_sub eco_sub--c" style="left:79%;top:96%"><b>Mentorship Program</b></div>
+        <div class="eco_node eco_sub eco_sub--c" style="left:72%;top:91%"><b>Job Opportunities</b></div>
+      </div>
+
+      <div class="eco_shade" aria-hidden="true"></div>
+      <div class="eco_copy eco_copy--0">
+        <p class="eco_eyebrow">One connected ecosystem</p>
+        <h2 class="eco_title eco_split">Candidates, Talent Partners and Community, all inside one unified ecosystem.</h2>
+      </div>
+      <div class="eco_copy eco_copy--1">
+        <p class="eco_eyebrow">01 · Candidates</p>
+        <h3 class="eco_h eco_split">Everything you need to land your dream job with your well-being protected.</h3>
+        <p class="eco_p">An AI-powered Career Health System and Companion that covers your end-to-end career journey: skills, experience, confidence and wellbeing, with RAY, CLARA and OLIVER as your care team.</p>
+      </div>
+      <div class="eco_copy eco_copy--2">
+        <p class="eco_eyebrow">02 · Talent Partners</p>
+        <h3 class="eco_h eco_split">Recruiters, HR teams and educational institutions.</h3>
+        <p class="eco_p">Whether you're an employer, recruitment agency, or educational institution, CPDASH AI brings hiring, workforce development, learner success, wellbeing and AI-powered talent intelligence together in one connected Career Health System.</p>
+        <a class="eco_link" href="https://cpdash.ai/#contact">Become a Talent Partner <i aria-hidden="true">&#8599;</i></a>
+      </div>
+      <div class="eco_copy eco_copy--3">
+        <p class="eco_eyebrow">03 · Community Hub</p>
+        <h3 class="eco_h eco_split">Connect. Create. Collaborate. Grow. Earn.</h3>
+        <p class="eco_p">A connected space where professionals, creators, employers, recruitment agencies and educational institutions share knowledge, build communities, host live events, discover opportunities, hire talent and grow together, all from one platform.</p>
+        <a class="eco_link" href="https://cpdash.ai/#download">Join the Community <i aria-hidden="true">&#8599;</i></a>
+      </div>
+      <div class="eco_copy eco_copy--4">
+        <h3 class="eco_h eco_h--xl eco_split">No more disconnected tools.</h3>
+        <p class="eco_p">Just one platform supporting every stage of the talent journey.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SECTION 8 — Vision, Mission & Trust (copy: cpdash.ai blog + trust section) ===== -->
+  <section class="section section--vision" id="mission" aria-label="Vision, mission and trust">
+    <div class="vs_open">
+      <p class="vs_eyebrow">Our mission</p>
+      <h2 class="vs_statement">To move career decisions from <em>uncertainty</em> to <em>clarity</em> at a global scale.</h2>
+    </div>
+
+    <div class="vs_mission">
+      <span class="vs_bignum" data-speed="0.25" aria-hidden="true">CPDASH</span>
+      <p class="vs_label">Why CPDASH AI exists</p>
+      <p class="vs_lead vs_lines">CPDash.ai exists to transform global careers by giving every individual an intelligent AI career health and companion, a supportive community, and a connected talent ecosystem that enables clarity, confidence, opportunity, and continuous improvement.</p>
+    </div>
+
+    <div class="vs_vision">
+      <p class="vs_label">We envision a future where</p>
+      <ol class="vs_cols">
+        <li data-speed="0.05"><span>01</span><b>Students</b> understand what skills and experiences they need before graduation.</li>
+        <li data-speed="0.15"><span>02</span><b>Professionals</b> receive personalised guidance throughout their careers.</li>
+        <li data-speed="0.08"><span>03</span><b>Employers</b> assess real capability rather than relying solely on traditional signals.</li>
+        <li data-speed="0.2"><span>04</span><b>Universities</b> can actively improve career readiness outcomes with measurable insights.</li>
+      </ol>
+    </div>
+
+    <div class="vs_shift">
+      <p class="vs_shift-line">When information is fragmented, decisions become <span class="vs_swap"><em class="a">assumptions.</em></span></p>
+      <p class="vs_shift-line">When information is connected, decisions become <span class="vs_swap"><em class="b">informed.</em></span></p>
+    </div>
+
+    <div class="vs_trust">
+      <div class="vs_trust-head">
+        <p class="vs_label">Trust &amp; Security</p>
+        <h3 class="vs_trust-title">Built on Trust. Protected by Design.</h3>
+        <p class="vs_trust-text">Your career data is personal. That's why CPDASH AI is built with enterprise-grade security, privacy and responsible AI at the core of everything we do.</p>
+      </div>
+      <ul class="vs_index">
+        <li><b>GDPR Compliant</b><span>We follow strict data protection standards to ensure your personal data is handled lawfully, fairly and transparently.</span></li>
+        <li><b>HIPAA Compliant</b><span>Your health and wellbeing information is protected in line with HIPAA regulations and best practices.</span></li>
+        <li><b>ISO 27001 Certified</b><span>Our Information Security Management System is certified to ISO 27001, the global standard for data security.</span></li>
+        <li><b>SOC 2 Certification <em>In progress</em></b><span>We are working towards SOC 2 certification to further strengthen our security, availability and operational excellence.</span></li>
+        <li><b>End-to-End Encryption</b><span>Your data is encrypted in transit and at rest.</span></li>
+        <li><b>Privacy First</b><span>You're in control of your data. Always.</span></li>
+        <li><b>Responsible AI</b><span>We build AI that is fair, transparent and ethical.</span></li>
+      </ul>
+      <p class="vs_src">Sources: cpdash.ai — &ldquo;The CPDashAI Mission and Why it is Achievable&rdquo; and the Trust &amp; Security section.</p>
+    </div>
+  </section>
+
+  <!-- ===== SECTION 9 — Final CTA + Footer (copy: cpdash.ai) ===== -->
+  <section class="section section--final" id="join" aria-label="Join the ecosystem">
+    <div class="fn_pin"><div class="fn_sticky">
+      <!-- the hero's Spline canvas is moved in here while Section 9 is on screen -->
+      <div class="fn_scene" id="finalScene" aria-hidden="true"></div>
+      <div class="fn_vignette" aria-hidden="true"></div>
+      <h2 class="fn_title">
+        <span class="fn_line"><span class="mask"><span class="w">Careers don't happen</span></span></span>
+        <span class="fn_line"><span class="mask"><span class="w">in isolation.</span></span></span>
+        <span class="fn_line fn_line--i"><span class="mask"><span class="w">Neither should your</span></span></span>
+        <span class="fn_line fn_line--i"><span class="mask"><span class="w">support system.</span></span></span>
+      </h2>
+      <div class="fn_ctas">
+        <a class="fn_btn fn_btn--primary" href="https://cpdash.ai/#download">Join the ecosystem <i aria-hidden="true">&#8599;</i></a>
+        <a class="fn_btn" href="#how-it-works">How It Works</a>
+      </div>
+      <div class="fn_whiteout" aria-hidden="true"></div>
+    </div></div>
+
+    <footer class="ft">
+      <div class="ft_top">
+        <a class="ft_brand" href="#hero"><img src="/logo.png" alt="" width="28" height="38" /><span>CPDASH AI</span></a>
+        <p class="ft_tag">AI-powered Career Health System and Companion</p>
+      </div>
+      <div class="ft_cols">
+        <nav aria-label="Product"><p>Product</p><a href="#hero">Home</a><a href="#diagnostic">Features</a><a href="#how-it-works">How It Works</a></nav>
+        <nav aria-label="Resources"><p>Resources</p><a href="https://cpdash.ai/#blog">Blog</a><a href="https://cpdash.ai/#contact">Contact Sales</a><a href="https://cpdash.ai/support">Support</a></nav>
+        <nav aria-label="Legal"><p>Legal</p><a href="https://cpdash.ai/privacy-policy">Privacy Policy</a><a href="https://cpdash.ai/terms-and-conditions">Terms and Conditions</a><a href="https://cpdash.ai/privacy-policy#cookies">Cookies Policy</a></nav>
+        <address><p>Contact</p><a href="mailto:connect@cpdash.ai">connect@cpdash.ai</a><a href="tel:+447380553473">+44 7380 553473</a><span>London, England, United Kingdom</span></address>
+      </div>
+      <div class="ft_bottom">
+        <span>CPDASH.AI LTD &copy; 2026</span>
+        <nav class="ft_social" aria-label="Social">
+          <a href="https://www.linkedin.com/company/cpdash-ai/" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://x.com/CPDASHAI" target="_blank" rel="noopener">X</a>
+          <a href="https://instagram.com/cpdash.ai" target="_blank" rel="noopener">Instagram</a>
+          <a href="https://youtube.com/@cpdashai" target="_blank" rel="noopener">YouTube</a>
+          <a href="https://tiktok.com/@cpdash.ai" target="_blank" rel="noopener">TikTok</a>
+          <a href="https://www.facebook.com/profile.php?id=61584804632830" target="_blank" rel="noopener">Facebook</a>
+        </nav>
+      </div>
+    </footer>
+  </section>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

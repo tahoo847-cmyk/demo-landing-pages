@@ -1,0 +1,7 @@
+<!doctype html><html><body style="margin:0"><iframe id="f" src="index.html" style="border:0;width:390px;height:844px"></iframe><script>
+const f=document.getElementById("f");let n=0,done=false;setInterval(()=>{const w=f.contentWindow;if(!(w&&w.gsap&&w.ScrollTrigger))return;n++;
+if(n===1)w.gsap.globalTimeline.getChildren(false,false,true).forEach(t=>t.progress(1));
+if(!done&&!w.document.documentElement.classList.contains("curtain-lock")&&!w.document.querySelector(".hero").classList.contains("curtains-opening")&&!w.document.querySelector(".hero").classList.contains("curtains-closed")){done=true;
+ w.document.querySelectorAll(".curtain").forEach(c=>c.getAnimations().forEach(a=>a.finish()));
+ w.scrollTo(0,0); w.ScrollTrigger.getAll().forEach(st=>{if(st.animation&&!st.vars.scrub)st.animation.progress(1)});}
+},250);</script></body></html>

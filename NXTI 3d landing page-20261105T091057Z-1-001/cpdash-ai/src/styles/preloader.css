@@ -1,0 +1,95 @@
+/* Kanit Bold — SIL Open Font License 1.1 (see /assets/fonts/OFL-Kanit.txt).
+   Stand-in for the reference's PP Supply Sans, which is commercially licensed. */
+@font-face {
+  font-family: 'Kanit';
+  src: url('/assets/fonts/Kanit-Bold.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: block;
+}
+
+:root {
+  /* Reference ratios: 180/1080 type, 40/1920 left, 40/1080 bottom. */
+  --pl-size: min(16.667svh, 12vw);
+  --pl-left: 2.0833vw;
+  --pl-bottom: 3.7037svh;
+}
+
+/* ---------- Preloader ---------- */
+
+.preloader {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  overflow: hidden;
+  color: #fff;
+  user-select: none;
+  will-change: opacity;
+  /* Same construction as the reference backdrop — one ellipse lit from below
+     the viewport — recoloured to the CPDASH AI blue → violet range. */
+  background-color: #101538;
+  background-image: radial-gradient(
+    ellipse 126.7vw 143.4vh at 50% 130%,
+    rgb(221, 228, 255) 15.855%,
+    rgb(184, 196, 250) 26.169%,
+    rgb(146, 160, 245) 36.483%,
+    rgb(110, 122, 238) 46.797%,
+    rgb(74, 92, 226) 57.111%,
+    rgb(38, 52, 138) 78.555%,
+    rgb(16, 21, 56) 100%
+  );
+}
+
+.preloader__anchor {
+  position: absolute;
+  left: var(--pl-left);
+  /* Kanit's baseline sits 0.15em above the bottom of a line-height:1 box;
+     pull the box down so the glyph baseline lands on the reference margin. */
+  bottom: calc(var(--pl-bottom) - 0.15em);
+  font: 700 var(--pl-size) / 1 'Kanit', monospace;
+}
+
+.preloader__number {
+  display: flex;
+  opacity: 0; /* revealed by GSAP once the font is ready */
+  will-change: transform, opacity;
+  /* Soft top/bottom edge so digits roll in and out of the line cleanly. */
+  -webkit-mask-image: linear-gradient(#0000 0%, #000 12% 88%, #0000 100%);
+  mask-image: linear-gradient(#0000 0%, #000 12% 88%, #0000 100%);
+}
+
+.preloader__reel {
+  display: block;
+  height: 1em;
+  overflow: hidden;
+}
+
+.preloader__reel-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  will-change: transform;
+}
+
+.preloader__reel-inner > span {
+  display: block;
+  height: 1em;
+  line-height: 1;
+}
+
+.preloader__degree {
+  display: block;
+  height: 1em;
+  line-height: 1;
+}
+
+.preloader__brand {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  white-space: nowrap;
+  letter-spacing: -0.01em;
+  opacity: 0;
+  will-change: transform, opacity;
+}
+

@@ -1,0 +1,402 @@
+[
+ {
+  "size": "1920x1080",
+  "reg": {
+   "heroRest": 0.05,
+   "pl_s1": 0,
+   "pl_s3": 0,
+   "pl_exit": 0,
+   "ex_rest": 0.15
+  },
+  "states": {
+   "s1": {
+    "p": 0.14,
+    "enter": 1,
+    "active": [
+     1,
+     0,
+     0
+    ],
+    "state": 0,
+    "columnsClear": true,
+    "copyFits": true,
+    "closeInView": true,
+    "closeClearOfStates": true,
+    "linesNoWrap": true,
+    "titlePx": 63,
+    "capTitlePx": 25,
+    "capTextPx": 17,
+    "canvases": 5,
+    "heroVisible": false
+   },
+   "s2": {
+    "p": 0.5,
+    "enter": 1,
+    "active": [
+     0,
+     1,
+     0
+    ],
+    "state": 1,
+    "columnsClear": true,
+    "copyFits": true,
+    "closeInView": true,
+    "closeClearOfStates": true,
+    "linesNoWrap": true,
+    "titlePx": 63,
+    "capTitlePx": 25,
+    "capTextPx": 17,
+    "canvases": 5,
+    "heroVisible": false
+   },
+   "s3": {
+    "p": 0.84,
+    "enter": 1,
+    "active": [
+     0,
+     0,
+     1
+    ],
+    "state": 2,
+    "columnsClear": true,
+    "copyFits": true,
+    "closeInView": true,
+    "closeClearOfStates": true,
+    "linesNoWrap": true,
+    "titlePx": 63,
+    "capTitlePx": 25,
+    "capTextPx": 17,
+    "canvases": 5,
+    "heroVisible": false
+   },
+   "exit": {
+    "p": 1,
+    "enter": 1,
+    "active": [
+     0.9,
+     0.9,
+     1
+    ],
+    "state": 2,
+    "columnsClear": true,
+    "copyFits": true,
+    "closeInView": true,
+    "closeClearOfStates": true,
+    "linesNoWrap": true,
+    "titlePx": 63,
+    "capTitlePx": 25,
+    "capTextPx": 17,
+    "canvases": 5,
+    "heroVisible": false
+   }
+  },
+  "heroHidden": true,
+  "reverse": 0,
+  "backTop": 0.41,
+  "perf": {
+   "avg": 16.7,
+   "p95": 23.6
+  },
+  "errors": []
+ },
+ {
+  "size": "1728x892",
+  "reg": {
+   "heroRest": 0,
+   "pl_s1": 0,
+   "pl_s3": 0,
+   "pl_exit": 0,
+   "ex_rest": 0.15
+  },
+  "states": {
+   "s1": {
+    "p": 0.14,
+    "enter": 1,
+    "active": [
+     1,
+     0,
+     0
+    ],
+    "state": 0,
+    "columnsClear": true,
+    "copyFits": true,
+    "closeInView": true,
+    "closeClearOfStates": true,
+    "linesNoWrap": true,
+    "titlePx": 52,
+    "capTitlePx": 21,
+    "capTextPx": 15,
+    "canvases": 5,
+    "heroVisible": false
+   },
+   "s2": {
+    "p": 0.5,
+    "enter": 1,
+    "active": [
+     0,
+     1,
+     0
+    ],
+    "state": 1,
+    "columnsClear": true,
+    "copyFits": true,
+    "closeInView": true,
+    "closeClearOfStates": true,
+    "linesNoWrap": true,
+    "titlePx": 52,
+    "capTitlePx": 21,
+    "capTextPx": 15,
+    "canvases": 5,
+    "heroVisible": false
+   },
+   "s3": {
+    "p": 0.84,
+    "enter": 1,
+    "active": [
+     0,
+     0,
+     1
+    ],
+    "state": 2,
+    "columnsClear": true,
+    "copyFits": true,
+    "closeInView": true,
+    "closeClearOfStates": true,
+    "linesNoWrap": true,
+    "titlePx": 52,
+    "capTitlePx": 21,
+    "capTextPx": 15,
+    "canvases": 5,
+    "heroVisible": false
+   },
+   "exit": {
+    "p": 1,
+    "enter": 1,
+    "active": [
+     0.9,
+     0.9,
+     1
+    ],
+    "state": 2,
+    "columnsClear": true,
+    "copyFits": true,
+    "closeInView": true,
+    "closeClearOfStates": true,
+    "linesNoWrap": true,
+    "titlePx": 52,
+    "capTitlePx": 21,
+    "capTextPx": 15,
+    "canvases": 5,
+    "heroVisible": false
+   }
+  },
+  "heroHidden": true,
+  "reverse": 0,
+  "backTop": 0.45,
+  "perf": {
+   "avg": 16.6,
+   "p95": 22.7
+  },
+  "errors": []
+ },
+ {
+  "size": "1440x900",
+  "reg": {
+   "heroRest": 0.06,
+   "pl_s1": 0,
+   "pl_s3": 0,
+   "pl_exit": 0,
+   "ex_rest": 0.25
+  },
+  "states": {
+   "s1": {
+    "p": 0.14,
+    "enter": 1,
+    "active": [
+     1,
+     0,
+     0
+    ],
+    "state": 0,
+    "columnsClear": true,
+    "copyFits": true,
+    "closeInView": true,
+    "closeClearOfStates": true,
+    "linesNoWrap": true,
+    "titlePx": 48,
+    "capTitlePx": 19,
+    "capTextPx": 14,
+    "canvases": 5,
+    "heroVisible": false
+   },
+   "s2": {
+    "p": 0.5,
+    "enter": 1,
+    "active": [
+     0,
+     1,
+     0
+    ],
+    "state": 1,
+    "columnsClear": true,
+    "copyFits": true,
+    "closeInView": true,
+    "closeClearOfStates": true,
+    "linesNoWrap": true,
+    "titlePx": 48,
+    "capTitlePx": 19,
+    "capTextPx": 14,
+    "canvases": 5,
+    "heroVisible": false
+   },
+   "s3": {
+    "p": 0.84,
+    "enter": 1,
+    "active": [
+     0,
+     0,
+     1
+    ],
+    "state": 2,
+    "columnsClear": true,
+    "copyFits": true,
+    "closeInView": true,
+    "closeClearOfStates": true,
+    "linesNoWrap": true,
+    "titlePx": 48,
+    "capTitlePx": 19,
+    "capTextPx": 14,
+    "canvases": 5,
+    "heroVisible": false
+   },
+   "exit": {
+    "p": 0.99,
+    "enter": 1,
+    "active": [
+     0.9,
+     0.9,
+     1
+    ],
+    "state": 2,
+    "columnsClear": true,
+    "copyFits": true,
+    "closeInView": true,
+    "closeClearOfStates": true,
+    "linesNoWrap": true,
+    "titlePx": 48,
+    "capTitlePx": 19,
+    "capTextPx": 14,
+    "canvases": 5,
+    "heroVisible": false
+   }
+  },
+  "heroHidden": true,
+  "reverse": 0,
+  "backTop": 0.25,
+  "perf": {
+   "avg": 16.7,
+   "p95": 22.4
+  },
+  "errors": []
+ },
+ {
+  "size": "1366x768",
+  "reg": {
+   "heroRest": 0.08,
+   "pl_s1": 0,
+   "pl_s3": 0,
+   "pl_exit": 0,
+   "ex_rest": 0.12
+  },
+  "states": {
+   "s1": {
+    "p": 0.14,
+    "enter": 1,
+    "active": [
+     1,
+     0,
+     0
+    ],
+    "state": 0,
+    "columnsClear": true,
+    "copyFits": true,
+    "closeInView": true,
+    "closeClearOfStates": true,
+    "linesNoWrap": true,
+    "titlePx": 45,
+    "capTitlePx": 18,
+    "capTextPx": 14,
+    "canvases": 5,
+    "heroVisible": false
+   },
+   "s2": {
+    "p": 0.5,
+    "enter": 1,
+    "active": [
+     0,
+     1,
+     0
+    ],
+    "state": 1,
+    "columnsClear": true,
+    "copyFits": true,
+    "closeInView": true,
+    "closeClearOfStates": true,
+    "linesNoWrap": true,
+    "titlePx": 45,
+    "capTitlePx": 18,
+    "capTextPx": 14,
+    "canvases": 5,
+    "heroVisible": false
+   },
+   "s3": {
+    "p": 0.84,
+    "enter": 1,
+    "active": [
+     0,
+     0,
+     1
+    ],
+    "state": 2,
+    "columnsClear": true,
+    "copyFits": true,
+    "closeInView": true,
+    "closeClearOfStates": true,
+    "linesNoWrap": true,
+    "titlePx": 45,
+    "capTitlePx": 18,
+    "capTextPx": 14,
+    "canvases": 5,
+    "heroVisible": false
+   },
+   "exit": {
+    "p": 0.99,
+    "enter": 1,
+    "active": [
+     0.9,
+     0.9,
+     1
+    ],
+    "state": 2,
+    "columnsClear": true,
+    "copyFits": true,
+    "closeInView": true,
+    "closeClearOfStates": true,
+    "linesNoWrap": true,
+    "titlePx": 45,
+    "capTitlePx": 18,
+    "capTextPx": 14,
+    "canvases": 5,
+    "heroVisible": false
+   }
+  },
+  "heroHidden": true,
+  "reverse": 0,
+  "backTop": 0.02,
+  "perf": {
+   "avg": 16.6,
+   "p95": 24.2
+  },
+  "errors": []
+ }
+]

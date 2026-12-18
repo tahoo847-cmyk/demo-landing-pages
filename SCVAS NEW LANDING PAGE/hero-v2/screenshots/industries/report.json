@@ -1,0 +1,1682 @@
+[
+ {
+  "size": "1920x1080",
+  "reg": {
+   "hero": 0.05,
+   "s02": 0,
+   "s03": 0.15,
+   "s04": 0,
+   "s05_risk": 0.1,
+   "s05_closing": 0.08
+  },
+  "states": {
+   "insurance": {
+    "state": "0",
+    "shownImg": [
+     0,
+     0,
+     0
+    ],
+    "textOn": [
+     1,
+     0,
+     0,
+     0
+    ],
+    "activeText": 0,
+    "selectedTab": 0,
+    "fills": [
+     0.48,
+     0,
+     0,
+     0
+    ],
+    "visual": {
+     "l": 1051,
+     "t": 111,
+     "r": 1796,
+     "b": 821
+    },
+    "visualInView": true,
+    "clearOfCopy": true,
+    "closeClearOfVisual": true,
+    "closeClearOfCopy": true,
+    "copyFits": true,
+    "noWrap": true,
+    "tabLabelLines": 2,
+    "imgsLoaded": true,
+    "titlePx": 61,
+    "textPx": 18,
+    "canvases": 5
+   },
+   "reinsurance": {
+    "state": "1",
+    "shownImg": [
+     1,
+     1,
+     1
+    ],
+    "textOn": [
+     0,
+     1,
+     0,
+     0
+    ],
+    "activeText": 1,
+    "selectedTab": 1,
+    "fills": [
+     1,
+     0.48,
+     0,
+     0
+    ],
+    "visual": {
+     "l": 1092,
+     "t": 83,
+     "r": 1787,
+     "b": 854
+    },
+    "visualInView": true,
+    "clearOfCopy": true,
+    "closeClearOfVisual": true,
+    "closeClearOfCopy": true,
+    "copyFits": true,
+    "noWrap": true,
+    "tabLabelLines": 2,
+    "imgsLoaded": true,
+    "titlePx": 61,
+    "textPx": 18,
+    "canvases": 5
+   },
+   "broking": {
+    "state": "2",
+    "shownImg": [
+     2,
+     2,
+     2
+    ],
+    "textOn": [
+     0,
+     0,
+     1,
+     0
+    ],
+    "activeText": 2,
+    "selectedTab": 2,
+    "fills": [
+     1,
+     1,
+     0.48,
+     0
+    ],
+    "visual": {
+     "l": 1052,
+     "t": 99,
+     "r": 1794,
+     "b": 842
+    },
+    "visualInView": true,
+    "clearOfCopy": true,
+    "closeClearOfVisual": true,
+    "closeClearOfCopy": true,
+    "copyFits": true,
+    "noWrap": true,
+    "tabLabelLines": 2,
+    "imgsLoaded": true,
+    "titlePx": 61,
+    "textPx": 18,
+    "canvases": 5
+   },
+   "regulated": {
+    "state": "3",
+    "shownImg": [
+     3,
+     3,
+     3
+    ],
+    "textOn": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "activeText": 3,
+    "selectedTab": 3,
+    "fills": [
+     1,
+     1,
+     1,
+     0.48
+    ],
+    "visual": {
+     "l": 1048,
+     "t": 89,
+     "r": 1792,
+     "b": 837
+    },
+    "visualInView": true,
+    "clearOfCopy": true,
+    "closeClearOfVisual": true,
+    "closeClearOfCopy": true,
+    "copyFits": true,
+    "noWrap": true,
+    "tabLabelLines": 2,
+    "imgsLoaded": true,
+    "titlePx": 61,
+    "textPx": 18,
+    "canvases": 5
+   },
+   "closing": {
+    "state": "4",
+    "shownImg": [
+     3,
+     3,
+     3
+    ],
+    "textOn": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "activeText": 3,
+    "selectedTab": 3,
+    "fills": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "visual": {
+     "l": 1050,
+     "t": 112,
+     "r": 1795,
+     "b": 821
+    },
+    "visualInView": true,
+    "clearOfCopy": true,
+    "closeClearOfVisual": true,
+    "closeClearOfCopy": true,
+    "copyFits": true,
+    "noWrap": true,
+    "tabLabelLines": 2,
+    "imgsLoaded": true,
+    "titlePx": 61,
+    "textPx": 18,
+    "canvases": 5
+   }
+  },
+  "fastJump": {
+   "state": "0",
+   "shownImg": [
+    0,
+    0,
+    0
+   ],
+   "textOn": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "activeText": 0,
+   "selectedTab": 0,
+   "fills": [
+    0.48,
+    0,
+    0,
+    0
+   ],
+   "visual": {
+    "l": 1051,
+    "t": 111,
+    "r": 1796,
+    "b": 821
+   },
+   "visualInView": true,
+   "clearOfCopy": true,
+   "closeClearOfVisual": true,
+   "closeClearOfCopy": true,
+   "copyFits": true,
+   "noWrap": true,
+   "tabLabelLines": 2,
+   "imgsLoaded": true,
+   "titlePx": 61,
+   "textPx": 18,
+   "canvases": 5
+  },
+  "reverse": 0.06,
+  "clicks": [
+   {
+    "target": 2,
+    "state": "2",
+    "shownImg": [
+     2,
+     2,
+     2
+    ],
+    "textOn": [
+     0,
+     0,
+     1,
+     0
+    ],
+    "activeText": 2,
+    "selectedTab": 2,
+    "fills": [
+     1,
+     1,
+     0.24,
+     0
+    ],
+    "visual": {
+     "l": 1059,
+     "t": 99,
+     "r": 1790,
+     "b": 843
+    },
+    "visualInView": true,
+    "clearOfCopy": true,
+    "closeClearOfVisual": true,
+    "closeClearOfCopy": true,
+    "copyFits": true,
+    "noWrap": true,
+    "tabLabelLines": 2,
+    "imgsLoaded": true,
+    "titlePx": 61,
+    "textPx": 18,
+    "canvases": 5,
+    "seqProgress": 0.47
+   },
+   {
+    "target": 3,
+    "state": "3",
+    "shownImg": [
+     3,
+     3,
+     3
+    ],
+    "textOn": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "activeText": 3,
+    "selectedTab": 3,
+    "fills": [
+     1,
+     1,
+     1,
+     0.24
+    ],
+    "visual": {
+     "l": 1051,
+     "t": 89,
+     "r": 1788,
+     "b": 837
+    },
+    "visualInView": true,
+    "clearOfCopy": true,
+    "closeClearOfVisual": true,
+    "closeClearOfCopy": true,
+    "copyFits": true,
+    "noWrap": true,
+    "tabLabelLines": 2,
+    "imgsLoaded": true,
+    "titlePx": 61,
+    "textPx": 18,
+    "canvases": 5,
+    "seqProgress": 0.68
+   },
+   {
+    "target": 0,
+    "state": "0",
+    "shownImg": [
+     0,
+     0,
+     0
+    ],
+    "textOn": [
+     1,
+     0,
+     0,
+     0
+    ],
+    "activeText": 0,
+    "selectedTab": 0,
+    "fills": [
+     0.1,
+     0,
+     0,
+     0
+    ],
+    "visual": {
+     "l": 1064,
+     "t": 108,
+     "r": 1785,
+     "b": 823
+    },
+    "visualInView": true,
+    "clearOfCopy": true,
+    "closeClearOfVisual": true,
+    "closeClearOfCopy": true,
+    "copyFits": true,
+    "noWrap": true,
+    "tabLabelLines": 2,
+    "imgsLoaded": true,
+    "titlePx": 61,
+    "textPx": 18,
+    "canvases": 5,
+    "seqProgress": 0.02
+   },
+   {
+    "target": 1,
+    "state": "1",
+    "shownImg": [
+     1,
+     1,
+     1
+    ],
+    "textOn": [
+     0,
+     1,
+     0,
+     0
+    ],
+    "activeText": 1,
+    "selectedTab": 1,
+    "fills": [
+     1,
+     0.24,
+     0,
+     0
+    ],
+    "visual": {
+     "l": 1105,
+     "t": 82,
+     "r": 1777,
+     "b": 852
+    },
+    "visualInView": true,
+    "clearOfCopy": true,
+    "closeClearOfVisual": true,
+    "closeClearOfCopy": true,
+    "copyFits": true,
+    "noWrap": true,
+    "tabLabelLines": 2,
+    "imgsLoaded": true,
+    "titlePx": 61,
+    "textPx": 18,
+    "canvases": 5,
+    "seqProgress": 0.26
+   }
+  ],
+  "pointer": "0.8",
+  "perf": {
+   "avg": 16.7,
+   "p95": 20.7
+  },
+  "errors": []
+ },
+ {
+  "size": "1728x892",
+  "reg": {
+   "hero": 0,
+   "s02": 0,
+   "s03": 0.15,
+   "s04": 0,
+   "s05_risk": 0,
+   "s05_closing": 0
+  },
+  "states": {
+   "insurance": {
+    "state": "0",
+    "shownImg": [
+     0,
+     0,
+     0
+    ],
+    "textOn": [
+     1,
+     0,
+     0,
+     0
+    ],
+    "activeText": 0,
+    "selectedTab": 0,
+    "fills": [
+     0.48,
+     0,
+     0,
+     0
+    ],
+    "visual": {
+     "l": 1010,
+     "t": 92,
+     "r": 1625,
+     "b": 678
+    },
+    "visualInView": true,
+    "clearOfCopy": true,
+    "closeClearOfVisual": true,
+    "closeClearOfCopy": true,
+    "copyFits": true,
+    "noWrap": true,
+    "tabLabelLines": 2,
+    "imgsLoaded": true,
+    "titlePx": 51,
+    "textPx": 16,
+    "canvases": 5
+   },
+   "reinsurance": {
+    "state": "1",
+    "shownImg": [
+     1,
+     1,
+     1
+    ],
+    "textOn": [
+     0,
+     1,
+     0,
+     0
+    ],
+    "activeText": 1,
+    "selectedTab": 1,
+    "fills": [
+     1,
+     0.48,
+     0,
+     0
+    ],
+    "visual": {
+     "l": 1044,
+     "t": 69,
+     "r": 1618,
+     "b": 705
+    },
+    "visualInView": true,
+    "clearOfCopy": true,
+    "closeClearOfVisual": true,
+    "closeClearOfCopy": true,
+    "copyFits": true,
+    "noWrap": true,
+    "tabLabelLines": 2,
+    "imgsLoaded": true,
+    "titlePx": 51,
+    "textPx": 16,
+    "canvases": 5
+   },
+   "broking": {
+    "state": "2",
+    "shownImg": [
+     2,
+     2,
+     2
+    ],
+    "textOn": [
+     0,
+     0,
+     1,
+     0
+    ],
+    "activeText": 2,
+    "selectedTab": 2,
+    "fills": [
+     1,
+     1,
+     0.48,
+     0
+    ],
+    "visual": {
+     "l": 1011,
+     "t": 82,
+     "r": 1624,
+     "b": 695
+    },
+    "visualInView": true,
+    "clearOfCopy": true,
+    "closeClearOfVisual": true,
+    "closeClearOfCopy": true,
+    "copyFits": true,
+    "noWrap": true,
+    "tabLabelLines": 2,
+    "imgsLoaded": true,
+    "titlePx": 51,
+    "textPx": 16,
+    "canvases": 5
+   },
+   "regulated": {
+    "state": "3",
+    "shownImg": [
+     3,
+     3,
+     3
+    ],
+    "textOn": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "activeText": 3,
+    "selectedTab": 3,
+    "fills": [
+     1,
+     1,
+     1,
+     0.48
+    ],
+    "visual": {
+     "l": 1007,
+     "t": 73,
+     "r": 1622,
+     "b": 691
+    },
+    "visualInView": true,
+    "clearOfCopy": true,
+    "closeClearOfVisual": true,
+    "closeClearOfCopy": true,
+    "copyFits": true,
+    "noWrap": true,
+    "tabLabelLines": 2,
+    "imgsLoaded": true,
+    "titlePx": 51,
+    "textPx": 16,
+    "canvases": 5
+   },
+   "closing": {
+    "state": "4",
+    "shownImg": [
+     3,
+     3,
+     3
+    ],
+    "textOn": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "activeText": 3,
+    "selectedTab": 3,
+    "fills": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "visual": {
+     "l": 1009,
+     "t": 93,
+     "r": 1625,
+     "b": 678
+    },
+    "visualInView": true,
+    "clearOfCopy": true,
+    "closeClearOfVisual": true,
+    "closeClearOfCopy": true,
+    "copyFits": true,
+    "noWrap": true,
+    "tabLabelLines": 2,
+    "imgsLoaded": true,
+    "titlePx": 51,
+    "textPx": 16,
+    "canvases": 5
+   }
+  },
+  "fastJump": {
+   "state": "0",
+   "shownImg": [
+    0,
+    0,
+    0
+   ],
+   "textOn": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "activeText": 0,
+   "selectedTab": 0,
+   "fills": [
+    0.48,
+    0,
+    0,
+    0
+   ],
+   "visual": {
+    "l": 1010,
+    "t": 92,
+    "r": 1625,
+    "b": 678
+   },
+   "visualInView": true,
+   "clearOfCopy": true,
+   "closeClearOfVisual": true,
+   "closeClearOfCopy": true,
+   "copyFits": true,
+   "noWrap": true,
+   "tabLabelLines": 2,
+   "imgsLoaded": true,
+   "titlePx": 51,
+   "textPx": 16,
+   "canvases": 5
+  },
+  "reverse": 0.04,
+  "clicks": [
+   {
+    "target": 2,
+    "state": "2",
+    "shownImg": [
+     2,
+     2,
+     2
+    ],
+    "textOn": [
+     0,
+     0,
+     1,
+     0
+    ],
+    "activeText": 2,
+    "selectedTab": 2,
+    "fills": [
+     1,
+     1,
+     0.24,
+     0
+    ],
+    "visual": {
+     "l": 1017,
+     "t": 82,
+     "r": 1620,
+     "b": 696
+    },
+    "visualInView": true,
+    "clearOfCopy": true,
+    "closeClearOfVisual": true,
+    "closeClearOfCopy": true,
+    "copyFits": true,
+    "noWrap": true,
+    "tabLabelLines": 2,
+    "imgsLoaded": true,
+    "titlePx": 51,
+    "textPx": 16,
+    "canvases": 5,
+    "seqProgress": 0.47
+   },
+   {
+    "target": 3,
+    "state": "3",
+    "shownImg": [
+     3,
+     3,
+     3
+    ],
+    "textOn": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "activeText": 3,
+    "selectedTab": 3,
+    "fills": [
+     1,
+     1,
+     1,
+     0.24
+    ],
+    "visual": {
+     "l": 1011,
+     "t": 74,
+     "r": 1618,
+     "b": 691
+    },
+    "visualInView": true,
+    "clearOfCopy": true,
+    "closeClearOfVisual": true,
+    "closeClearOfCopy": true,
+    "copyFits": true,
+    "noWrap": true,
+    "tabLabelLines": 2,
+    "imgsLoaded": true,
+    "titlePx": 51,
+    "textPx": 16,
+    "canvases": 5,
+    "seqProgress": 0.68
+   },
+   {
+    "target": 0,
+    "state": "0",
+    "shownImg": [
+     0,
+     0,
+     0
+    ],
+    "textOn": [
+     1,
+     0,
+     0,
+     0
+    ],
+    "activeText": 0,
+    "selectedTab": 0,
+    "fills": [
+     0.1,
+     0,
+     0,
+     0
+    ],
+    "visual": {
+     "l": 1021,
+     "t": 89,
+     "r": 1616,
+     "b": 680
+    },
+    "visualInView": true,
+    "clearOfCopy": true,
+    "closeClearOfVisual": true,
+    "closeClearOfCopy": true,
+    "copyFits": true,
+    "noWrap": true,
+    "tabLabelLines": 2,
+    "imgsLoaded": true,
+    "titlePx": 51,
+    "textPx": 16,
+    "canvases": 5,
+    "seqProgress": 0.02
+   },
+   {
+    "target": 1,
+    "state": "1",
+    "shownImg": [
+     1,
+     1,
+     1
+    ],
+    "textOn": [
+     0,
+     1,
+     0,
+     0
+    ],
+    "activeText": 1,
+    "selectedTab": 1,
+    "fills": [
+     1,
+     0.24,
+     0,
+     0
+    ],
+    "visual": {
+     "l": 1055,
+     "t": 68,
+     "r": 1609,
+     "b": 704
+    },
+    "visualInView": true,
+    "clearOfCopy": true,
+    "closeClearOfVisual": true,
+    "closeClearOfCopy": true,
+    "copyFits": true,
+    "noWrap": true,
+    "tabLabelLines": 2,
+    "imgsLoaded": true,
+    "titlePx": 51,
+    "textPx": 16,
+    "canvases": 5,
+    "seqProgress": 0.26
+   }
+  ],
+  "pointer": "0.8",
+  "perf": {
+   "avg": 16.8,
+   "p95": 21.5
+  },
+  "errors": []
+ },
+ {
+  "size": "1440x900",
+  "reg": {
+   "hero": 0.06,
+   "s02": 0,
+   "s03": 0.25,
+   "s04": 0,
+   "s05_risk": 0.02,
+   "s05_closing": 0
+  },
+  "states": {
+   "insurance": {
+    "state": "0",
+    "shownImg": [
+     0,
+     0,
+     0
+    ],
+    "textOn": [
+     1,
+     0,
+     0,
+     0
+    ],
+    "activeText": 0,
+    "selectedTab": 0,
+    "fills": [
+     0.48,
+     0,
+     0,
+     0
+    ],
+    "visual": {
+     "l": 788,
+     "t": 128,
+     "r": 1347,
+     "b": 661
+    },
+    "visualInView": true,
+    "clearOfCopy": true,
+    "closeClearOfVisual": true,
+    "closeClearOfCopy": true,
+    "copyFits": true,
+    "noWrap": true,
+    "tabLabelLines": 2,
+    "imgsLoaded": true,
+    "titlePx": 46,
+    "textPx": 14,
+    "canvases": 5
+   },
+   "reinsurance": {
+    "state": "1",
+    "shownImg": [
+     1,
+     1,
+     1
+    ],
+    "textOn": [
+     0,
+     1,
+     0,
+     0
+    ],
+    "activeText": 1,
+    "selectedTab": 1,
+    "fills": [
+     1,
+     0.48,
+     0,
+     0
+    ],
+    "visual": {
+     "l": 819,
+     "t": 107,
+     "r": 1340,
+     "b": 686
+    },
+    "visualInView": true,
+    "clearOfCopy": true,
+    "closeClearOfVisual": true,
+    "closeClearOfCopy": true,
+    "copyFits": true,
+    "noWrap": true,
+    "tabLabelLines": 2,
+    "imgsLoaded": true,
+    "titlePx": 46,
+    "textPx": 14,
+    "canvases": 5
+   },
+   "broking": {
+    "state": "2",
+    "shownImg": [
+     2,
+     2,
+     2
+    ],
+    "textOn": [
+     0,
+     0,
+     1,
+     0
+    ],
+    "activeText": 2,
+    "selectedTab": 2,
+    "fills": [
+     1,
+     1,
+     0.48,
+     0
+    ],
+    "visual": {
+     "l": 789,
+     "t": 120,
+     "r": 1345,
+     "b": 676
+    },
+    "visualInView": true,
+    "clearOfCopy": true,
+    "closeClearOfVisual": true,
+    "closeClearOfCopy": true,
+    "copyFits": true,
+    "noWrap": true,
+    "tabLabelLines": 2,
+    "imgsLoaded": true,
+    "titlePx": 46,
+    "textPx": 14,
+    "canvases": 5
+   },
+   "regulated": {
+    "state": "3",
+    "shownImg": [
+     3,
+     3,
+     3
+    ],
+    "textOn": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "activeText": 3,
+    "selectedTab": 3,
+    "fills": [
+     1,
+     1,
+     1,
+     0.48
+    ],
+    "visual": {
+     "l": 786,
+     "t": 112,
+     "r": 1344,
+     "b": 673
+    },
+    "visualInView": true,
+    "clearOfCopy": true,
+    "closeClearOfVisual": true,
+    "closeClearOfCopy": true,
+    "copyFits": true,
+    "noWrap": true,
+    "tabLabelLines": 2,
+    "imgsLoaded": true,
+    "titlePx": 46,
+    "textPx": 14,
+    "canvases": 5
+   },
+   "closing": {
+    "state": "4",
+    "shownImg": [
+     3,
+     3,
+     3
+    ],
+    "textOn": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "activeText": 3,
+    "selectedTab": 3,
+    "fills": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "visual": {
+     "l": 787,
+     "t": 129,
+     "r": 1346,
+     "b": 661
+    },
+    "visualInView": true,
+    "clearOfCopy": true,
+    "closeClearOfVisual": true,
+    "closeClearOfCopy": true,
+    "copyFits": true,
+    "noWrap": true,
+    "tabLabelLines": 2,
+    "imgsLoaded": true,
+    "titlePx": 46,
+    "textPx": 14,
+    "canvases": 5
+   }
+  },
+  "fastJump": {
+   "state": "0",
+   "shownImg": [
+    0,
+    0,
+    0
+   ],
+   "textOn": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "activeText": 0,
+   "selectedTab": 0,
+   "fills": [
+    0.48,
+    0,
+    0,
+    0
+   ],
+   "visual": {
+    "l": 788,
+    "t": 128,
+    "r": 1347,
+    "b": 661
+   },
+   "visualInView": true,
+   "clearOfCopy": true,
+   "closeClearOfVisual": true,
+   "closeClearOfCopy": true,
+   "copyFits": true,
+   "noWrap": true,
+   "tabLabelLines": 2,
+   "imgsLoaded": true,
+   "titlePx": 46,
+   "textPx": 14,
+   "canvases": 5
+  },
+  "reverse": 0,
+  "clicks": [
+   {
+    "target": 2,
+    "state": "2",
+    "shownImg": [
+     2,
+     2,
+     2
+    ],
+    "textOn": [
+     0,
+     0,
+     1,
+     0
+    ],
+    "activeText": 2,
+    "selectedTab": 2,
+    "fills": [
+     1,
+     1,
+     0.24,
+     0
+    ],
+    "visual": {
+     "l": 794,
+     "t": 119,
+     "r": 1342,
+     "b": 677
+    },
+    "visualInView": true,
+    "clearOfCopy": true,
+    "closeClearOfVisual": true,
+    "closeClearOfCopy": true,
+    "copyFits": true,
+    "noWrap": true,
+    "tabLabelLines": 2,
+    "imgsLoaded": true,
+    "titlePx": 46,
+    "textPx": 14,
+    "canvases": 5,
+    "seqProgress": 0.47
+   },
+   {
+    "target": 3,
+    "state": "3",
+    "shownImg": [
+     3,
+     3,
+     3
+    ],
+    "textOn": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "activeText": 3,
+    "selectedTab": 3,
+    "fills": [
+     1,
+     1,
+     1,
+     0.24
+    ],
+    "visual": {
+     "l": 788,
+     "t": 112,
+     "r": 1341,
+     "b": 673
+    },
+    "visualInView": true,
+    "clearOfCopy": true,
+    "closeClearOfVisual": true,
+    "closeClearOfCopy": true,
+    "copyFits": true,
+    "noWrap": true,
+    "tabLabelLines": 2,
+    "imgsLoaded": true,
+    "titlePx": 46,
+    "textPx": 14,
+    "canvases": 5,
+    "seqProgress": 0.68
+   },
+   {
+    "target": 0,
+    "state": "0",
+    "shownImg": [
+     0,
+     0,
+     0
+    ],
+    "textOn": [
+     1,
+     0,
+     0,
+     0
+    ],
+    "activeText": 0,
+    "selectedTab": 0,
+    "fills": [
+     0.1,
+     0,
+     0,
+     0
+    ],
+    "visual": {
+     "l": 798,
+     "t": 126,
+     "r": 1339,
+     "b": 662
+    },
+    "visualInView": true,
+    "clearOfCopy": true,
+    "closeClearOfVisual": true,
+    "closeClearOfCopy": true,
+    "copyFits": true,
+    "noWrap": true,
+    "tabLabelLines": 2,
+    "imgsLoaded": true,
+    "titlePx": 46,
+    "textPx": 14,
+    "canvases": 5,
+    "seqProgress": 0.02
+   },
+   {
+    "target": 1,
+    "state": "1",
+    "shownImg": [
+     1,
+     1,
+     1
+    ],
+    "textOn": [
+     0,
+     1,
+     0,
+     0
+    ],
+    "activeText": 1,
+    "selectedTab": 1,
+    "fills": [
+     1,
+     0.24,
+     0,
+     0
+    ],
+    "visual": {
+     "l": 828,
+     "t": 107,
+     "r": 1333,
+     "b": 684
+    },
+    "visualInView": true,
+    "clearOfCopy": true,
+    "closeClearOfVisual": true,
+    "closeClearOfCopy": true,
+    "copyFits": true,
+    "noWrap": true,
+    "tabLabelLines": 2,
+    "imgsLoaded": true,
+    "titlePx": 46,
+    "textPx": 14,
+    "canvases": 5,
+    "seqProgress": 0.26
+   }
+  ],
+  "pointer": "0.8",
+  "perf": {
+   "avg": 16.7,
+   "p95": 21.4
+  },
+  "errors": []
+ },
+ {
+  "size": "1366x768",
+  "reg": {
+   "hero": 0.08,
+   "s02": 0,
+   "s03": 0.12,
+   "s04": 0,
+   "s05_risk": 0.02,
+   "s05_closing": 0
+  },
+  "states": {
+   "insurance": {
+    "state": "0",
+    "shownImg": [
+     0,
+     0,
+     0
+    ],
+    "textOn": [
+     1,
+     0,
+     0,
+     0
+    ],
+    "activeText": 0,
+    "selectedTab": 0,
+    "fills": [
+     0.48,
+     0,
+     0,
+     0
+    ],
+    "visual": {
+     "l": 748,
+     "t": 79,
+     "r": 1278,
+     "b": 584
+    },
+    "visualInView": true,
+    "clearOfCopy": true,
+    "closeClearOfVisual": true,
+    "closeClearOfCopy": true,
+    "copyFits": true,
+    "noWrap": true,
+    "tabLabelLines": 2,
+    "imgsLoaded": true,
+    "titlePx": 44,
+    "textPx": 14,
+    "canvases": 5
+   },
+   "reinsurance": {
+    "state": "1",
+    "shownImg": [
+     1,
+     1,
+     1
+    ],
+    "textOn": [
+     0,
+     1,
+     0,
+     0
+    ],
+    "activeText": 1,
+    "selectedTab": 1,
+    "fills": [
+     1,
+     0.48,
+     0,
+     0
+    ],
+    "visual": {
+     "l": 777,
+     "t": 59,
+     "r": 1272,
+     "b": 607
+    },
+    "visualInView": true,
+    "clearOfCopy": true,
+    "closeClearOfVisual": true,
+    "closeClearOfCopy": true,
+    "copyFits": true,
+    "noWrap": true,
+    "tabLabelLines": 2,
+    "imgsLoaded": true,
+    "titlePx": 44,
+    "textPx": 14,
+    "canvases": 5
+   },
+   "broking": {
+    "state": "2",
+    "shownImg": [
+     2,
+     2,
+     2
+    ],
+    "textOn": [
+     0,
+     0,
+     1,
+     0
+    ],
+    "activeText": 2,
+    "selectedTab": 2,
+    "fills": [
+     1,
+     1,
+     0.48,
+     0
+    ],
+    "visual": {
+     "l": 749,
+     "t": 71,
+     "r": 1276,
+     "b": 599
+    },
+    "visualInView": true,
+    "clearOfCopy": true,
+    "closeClearOfVisual": true,
+    "closeClearOfCopy": true,
+    "copyFits": true,
+    "noWrap": true,
+    "tabLabelLines": 2,
+    "imgsLoaded": true,
+    "titlePx": 44,
+    "textPx": 14,
+    "canvases": 5
+   },
+   "regulated": {
+    "state": "3",
+    "shownImg": [
+     3,
+     3,
+     3
+    ],
+    "textOn": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "activeText": 3,
+    "selectedTab": 3,
+    "fills": [
+     1,
+     1,
+     1,
+     0.48
+    ],
+    "visual": {
+     "l": 746,
+     "t": 63,
+     "r": 1275,
+     "b": 595
+    },
+    "visualInView": true,
+    "clearOfCopy": true,
+    "closeClearOfVisual": true,
+    "closeClearOfCopy": true,
+    "copyFits": true,
+    "noWrap": true,
+    "tabLabelLines": 2,
+    "imgsLoaded": true,
+    "titlePx": 44,
+    "textPx": 14,
+    "canvases": 5
+   },
+   "closing": {
+    "state": "4",
+    "shownImg": [
+     3,
+     3,
+     3
+    ],
+    "textOn": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "activeText": 3,
+    "selectedTab": 3,
+    "fills": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "visual": {
+     "l": 747,
+     "t": 80,
+     "r": 1277,
+     "b": 584
+    },
+    "visualInView": true,
+    "clearOfCopy": true,
+    "closeClearOfVisual": true,
+    "closeClearOfCopy": true,
+    "copyFits": true,
+    "noWrap": true,
+    "tabLabelLines": 2,
+    "imgsLoaded": true,
+    "titlePx": 44,
+    "textPx": 14,
+    "canvases": 5
+   }
+  },
+  "fastJump": {
+   "state": "0",
+   "shownImg": [
+    0,
+    0,
+    0
+   ],
+   "textOn": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "activeText": 0,
+   "selectedTab": 0,
+   "fills": [
+    0.48,
+    0,
+    0,
+    0
+   ],
+   "visual": {
+    "l": 748,
+    "t": 79,
+    "r": 1278,
+    "b": 584
+   },
+   "visualInView": true,
+   "clearOfCopy": true,
+   "closeClearOfVisual": true,
+   "closeClearOfCopy": true,
+   "copyFits": true,
+   "noWrap": true,
+   "tabLabelLines": 2,
+   "imgsLoaded": true,
+   "titlePx": 44,
+   "textPx": 14,
+   "canvases": 5
+  },
+  "reverse": 0.05,
+  "clicks": [
+   {
+    "target": 2,
+    "state": "2",
+    "shownImg": [
+     2,
+     2,
+     2
+    ],
+    "textOn": [
+     0,
+     0,
+     1,
+     0
+    ],
+    "activeText": 2,
+    "selectedTab": 2,
+    "fills": [
+     1,
+     1,
+     0.24,
+     0
+    ],
+    "visual": {
+     "l": 754,
+     "t": 71,
+     "r": 1273,
+     "b": 599
+    },
+    "visualInView": true,
+    "clearOfCopy": true,
+    "closeClearOfVisual": true,
+    "closeClearOfCopy": true,
+    "copyFits": true,
+    "noWrap": true,
+    "tabLabelLines": 2,
+    "imgsLoaded": true,
+    "titlePx": 44,
+    "textPx": 14,
+    "canvases": 5,
+    "seqProgress": 0.47
+   },
+   {
+    "target": 3,
+    "state": "3",
+    "shownImg": [
+     3,
+     3,
+     3
+    ],
+    "textOn": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "activeText": 3,
+    "selectedTab": 3,
+    "fills": [
+     1,
+     1,
+     1,
+     0.24
+    ],
+    "visual": {
+     "l": 748,
+     "t": 64,
+     "r": 1272,
+     "b": 595
+    },
+    "visualInView": true,
+    "clearOfCopy": true,
+    "closeClearOfVisual": true,
+    "closeClearOfCopy": true,
+    "copyFits": true,
+    "noWrap": true,
+    "tabLabelLines": 2,
+    "imgsLoaded": true,
+    "titlePx": 44,
+    "textPx": 14,
+    "canvases": 5,
+    "seqProgress": 0.68
+   },
+   {
+    "target": 0,
+    "state": "0",
+    "shownImg": [
+     0,
+     0,
+     0
+    ],
+    "textOn": [
+     1,
+     0,
+     0,
+     0
+    ],
+    "activeText": 0,
+    "selectedTab": 0,
+    "fills": [
+     0.1,
+     0,
+     0,
+     0
+    ],
+    "visual": {
+     "l": 757,
+     "t": 77,
+     "r": 1270,
+     "b": 585
+    },
+    "visualInView": true,
+    "clearOfCopy": true,
+    "closeClearOfVisual": true,
+    "closeClearOfCopy": true,
+    "copyFits": true,
+    "noWrap": true,
+    "tabLabelLines": 2,
+    "imgsLoaded": true,
+    "titlePx": 44,
+    "textPx": 14,
+    "canvases": 5,
+    "seqProgress": 0.02
+   },
+   {
+    "target": 1,
+    "state": "1",
+    "shownImg": [
+     1,
+     1,
+     1
+    ],
+    "textOn": [
+     0,
+     1,
+     0,
+     0
+    ],
+    "activeText": 1,
+    "selectedTab": 1,
+    "fills": [
+     1,
+     0.24,
+     0,
+     0
+    ],
+    "visual": {
+     "l": 786,
+     "t": 59,
+     "r": 1264,
+     "b": 606
+    },
+    "visualInView": true,
+    "clearOfCopy": true,
+    "closeClearOfVisual": true,
+    "closeClearOfCopy": true,
+    "copyFits": true,
+    "noWrap": true,
+    "tabLabelLines": 2,
+    "imgsLoaded": true,
+    "titlePx": 44,
+    "textPx": 14,
+    "canvases": 5,
+    "seqProgress": 0.26
+   }
+  ],
+  "pointer": "0.8",
+  "perf": {
+   "avg": 16.6,
+   "p95": 19.2
+  },
+  "errors": []
+ }
+]

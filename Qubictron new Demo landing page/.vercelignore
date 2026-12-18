@@ -1,0 +1,9 @@
+.env*
+vercel-cli.ps1
+build.js.map
+node_modules
+dist
+screenshots
+.claude
+AUDIT-REPORT.md
+public/assets/section03/hero-container/40ft-iso-container-pack.glb

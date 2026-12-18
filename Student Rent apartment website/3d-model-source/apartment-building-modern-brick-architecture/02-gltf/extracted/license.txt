@@ -1,0 +1,11 @@
+Model Information:
+* title:	Apartment Building - Modern Brick Architecture
+* source:	https://sketchfab.com/3d-models/apartment-building-modern-brick-architecture-e6a035d1f6d844dfbeab4f0ea76a1eed
+* author:	soysascha (https://sketchfab.com/soysascha)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Apartment Building - Modern Brick Architecture" (https://sketchfab.com/3d-models/apartment-building-modern-brick-architecture-e6a035d1f6d844dfbeab4f0ea76a1eed) by soysascha (https://sketchfab.com/soysascha) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

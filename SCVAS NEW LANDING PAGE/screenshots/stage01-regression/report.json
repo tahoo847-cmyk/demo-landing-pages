@@ -1,0 +1,178 @@
+[
+  {
+    "size": "1920x1080",
+    "fontLoaded": true,
+    "fontFamily": "\"Plus Jakarta Sans Variable\"",
+    "headlineFontPx": 136,
+    "lineCount": 2,
+    "lineHeights": [
+      132,
+      132
+    ],
+    "singleLineEach": true,
+    "linesOverlap": false,
+    "wordsInViewport": true,
+    "copyBottom": 819,
+    "viewportH": 1080,
+    "textRight": 1120,
+    "sculpt": {
+      "left": 1076,
+      "right": 1725,
+      "top": 238,
+      "bottom": 989
+    },
+    "gapTextToSculpt": -44,
+    "sculptInView": true,
+    "navVisible": true,
+    "ctaClickable": true,
+    "scrollTriggers": 7,
+    "docHeight": 8856,
+    "endSculptInView": true,
+    "endSculpt": {
+      "left": 682,
+      "right": 1568,
+      "top": 76,
+      "bottom": 1048
+    },
+    "endCopyOpacity": 0,
+    "restoredCopyOpacity": 1,
+    "consoleErrors": []
+  },
+  {
+    "size": "1728x892",
+    "fontLoaded": true,
+    "fontFamily": "\"Plus Jakarta Sans Variable\"",
+    "headlineFontPx": 112,
+    "lineCount": 2,
+    "lineHeights": [
+      109,
+      109
+    ],
+    "singleLineEach": true,
+    "linesOverlap": false,
+    "wordsInViewport": true,
+    "copyBottom": 677,
+    "viewportH": 892,
+    "textRight": 919,
+    "sculpt": {
+      "left": 997,
+      "right": 1534,
+      "top": 196,
+      "bottom": 817
+    },
+    "gapTextToSculpt": 78,
+    "sculptInView": true,
+    "navVisible": true,
+    "ctaClickable": true,
+    "scrollTriggers": 7,
+    "docHeight": 7314,
+    "endSculptInView": true,
+    "endSculpt": {
+      "left": 657,
+      "right": 1390,
+      "top": 63,
+      "bottom": 866
+    },
+    "endCopyOpacity": 0,
+    "restoredCopyOpacity": 1,
+    "consoleErrors": []
+  },
+  {
+    "size": "1440x900",
+    "fontLoaded": true,
+    "fontFamily": "\"Plus Jakarta Sans Variable\"",
+    "headlineFontPx": 102,
+    "lineCount": 2,
+    "lineHeights": [
+      99,
+      99
+    ],
+    "singleLineEach": true,
+    "linesOverlap": false,
+    "wordsInViewport": true,
+    "copyBottom": 656,
+    "viewportH": 900,
+    "textRight": 836,
+    "sculpt": {
+      "left": 793,
+      "right": 1332,
+      "top": 198,
+      "bottom": 824
+    },
+    "gapTextToSculpt": -44,
+    "sculptInView": true,
+    "navVisible": true,
+    "ctaClickable": true,
+    "scrollTriggers": 7,
+    "docHeight": 7380,
+    "endSculptInView": true,
+    "endSculpt": {
+      "left": 474,
+      "right": 1211,
+      "top": 64,
+      "bottom": 874
+    },
+    "endCopyOpacity": 0,
+    "restoredCopyOpacity": 1,
+    "consoleErrors": []
+  },
+  {
+    "size": "1366x768",
+    "fontLoaded": true,
+    "fontFamily": "\"Plus Jakarta Sans Variable\"",
+    "headlineFontPx": 96,
+    "lineCount": 2,
+    "lineHeights": [
+      94,
+      94
+    ],
+    "singleLineEach": true,
+    "linesOverlap": false,
+    "wordsInViewport": true,
+    "copyBottom": 583,
+    "viewportH": 768,
+    "textRight": 790,
+    "sculpt": {
+      "left": 766,
+      "right": 1227,
+      "top": 169,
+      "bottom": 703
+    },
+    "gapTextToSculpt": -24,
+    "sculptInView": true,
+    "navVisible": true,
+    "ctaClickable": true,
+    "scrollTriggers": 7,
+    "docHeight": 6298,
+    "endSculptInView": true,
+    "endSculpt": {
+      "left": 485,
+      "right": 1116,
+      "top": 54,
+      "bottom": 746
+    },
+    "endCopyOpacity": 0,
+    "restoredCopyOpacity": 1,
+    "consoleErrors": []
+  },
+  {
+    "extras": {
+      "parallaxShiftPx": 39,
+      "parallaxReturnErrPx": 0,
+      "reducedMotion": {
+        "headlineOpacity": 1,
+        "docHeight": 2279,
+        "scrollTriggers": 0,
+        "ok": true
+      }
+    }
+  },
+  {
+    "webglFallback": {
+      "fallbackShown": true,
+      "canvas": false,
+      "headlineOpacity": 1,
+      "pageErrors": []
+    }
+  }
+]

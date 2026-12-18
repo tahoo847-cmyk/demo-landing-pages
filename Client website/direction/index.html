@@ -1,0 +1,478 @@
+<title>Bridge to Atlantis Direction</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,500;1,300&family=Spline+Sans+Mono:wght@300;400&display=swap">
+<style>
+/* Layout: one long obsidian scroll; each landing-page section gets a 16:9 frame (left) + direction notes (right). A single line of light is the recurring motif. */
+:root {
+  color-scheme: dark;
+  --obsidian: #07070A; --obsidian-2: #0D0D14; --indigo-deep: #12113A; --indigo: #24206B;
+  --silver: #C9CCD8; --pearl: #E9E8EE; --mist: #8C8FA6; --line: rgba(201,204,216,.16);
+  --spectrum: linear-gradient(90deg,#ff4d5e,#ffb547,#f4ff6a,#57ffa0,#4dd8ff,#6a5cff,#c45cff);
+  --iridescent: linear-gradient(115deg,#c9ccd8 0%,#e6e0ff 22%,#c9f2ee 40%,#f2e9d8 58%,#c9ccd8 78%);
+  --display: "Cormorant Garamond", "Times New Roman", serif;
+  --mono: "Spline Sans Mono", ui-monospace, Menlo, Consolas, monospace;
+  --gut: max(16px, env(safe-area-inset-left, 0px));
+  --gut-r: max(16px, env(safe-area-inset-right, 0px));
+}
+* { box-sizing: border-box; }
+body { background: var(--obsidian); color: var(--pearl); font: 300 14px/1.6 var(--mono); }
+.wrap { max-width: 1320px; margin: 0 auto; padding-left: var(--gut); padding-right: var(--gut-r); }
+@media (min-width: 900px) { .wrap { padding-left: max(40px, env(safe-area-inset-left, 0px)); padding-right: max(40px, env(safe-area-inset-right, 0px)); } }
+h1, h2, h3 { font-family: var(--display); font-weight: 300; margin: 0; text-wrap: balance; }
+.label { font: 400 11px/1.4 var(--mono); letter-spacing: .18em; text-transform: uppercase; color: var(--mist); }
+.lightline { height: 1px; background: linear-gradient(90deg, transparent, var(--silver) 20%, #fff 50%, var(--silver) 80%, transparent); opacity: .55; }
+.spec { height: 2px; background: var(--spectrum); filter: blur(.5px) saturate(.9); opacity: .9; }
+a { color: var(--pearl); }
+button, input { font: inherit; color: inherit; }
+:focus-visible { outline: 1px solid var(--silver); outline-offset: 3px; }
+
+/* header */
+.top { padding-block: 56px 40px; display: grid; gap: 28px; }
+.top h1 { font-size: clamp(3rem, 9vw, 8.5rem); line-height: .9; letter-spacing: -.01em; }
+.top h1 em { font-style: italic; color: var(--silver); }
+.meta { display: flex; flex-wrap: wrap; gap: 10px 28px; }
+.pill { display: inline-flex; align-items: center; gap: 8px; border: 1px solid var(--line); border-radius: 999px; padding: 5px 12px; }
+.dot { width: 6px; height: 6px; border-radius: 50%; background: #ffcf6a; box-shadow: 0 0 10px #ffcf6a; }
+.lede { max-width: 66ch; color: var(--silver); }
+
+/* blocks */
+section.block { padding-block: 64px; border-top: 1px solid var(--line); display: grid; gap: 28px; }
+.block-h { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; flex-wrap: wrap; }
+.block-h h2 { font-size: clamp(2rem, 4.4vw, 3.6rem); line-height: 1; }
+
+/* foundations */
+.swatches { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; }
+.sw { border: 1px solid var(--line); border-radius: 4px; overflow: hidden; }
+.sw i { display: block; height: 92px; }
+.sw div { padding: 10px 12px; display: grid; gap: 2px; }
+.sw b { font-weight: 400; color: var(--pearl); }
+.sw span { color: var(--mist); font-size: 12px; }
+.typo { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: 32px; align-items: end; }
+@media (max-width: 800px) { .typo { grid-template-columns: 1fr; } }
+.typo .big { font: 300 clamp(3.5rem, 10vw, 9rem)/.85 var(--display); }
+.typo .big em { color: var(--silver); }
+.typo .mono-spec { display: grid; gap: 10px; }
+
+/* live previews */
+.live { display: grid; grid-template-columns: minmax(0, 1fr); gap: 20px; }
+.stage { position: relative; aspect-ratio: 16 / 9; max-width: 100%; background: #040406; border: 1px solid var(--line); border-radius: 4px; overflow: hidden; }
+.stage canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.stage .hud { position: absolute; left: 14px; right: 14px; bottom: 12px; display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; justify-content: space-between; pointer-events: none; }
+.stage .hud > * { pointer-events: auto; }
+.stage .tag { position: absolute; top: 12px; left: 14px; }
+.ph-badge { position: absolute; top: 12px; right: 14px; background: rgba(7,7,10,.8); border: 1px dashed var(--silver); padding: 4px 10px; font-size: 11px; letter-spacing: .12em; text-transform: uppercase; }
+.ctrl { display: flex; align-items: center; gap: 10px; background: rgba(7,7,10,.72); backdrop-filter: blur(6px); border: 1px solid var(--line); border-radius: 999px; padding: 6px 12px; }
+.ctrl input[type=range] { width: min(240px, 40vw); accent-color: #c9ccd8; }
+.btn { background: none; border: 1px solid var(--line); border-radius: 999px; padding: 6px 14px; cursor: pointer; letter-spacing: .12em; text-transform: uppercase; font-size: 11px; }
+.btn:hover { border-color: var(--silver); }
+.live-note { color: var(--mist); max-width: 80ch; }
+.three-up { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); gap: 20px; }
+
+/* floating words demo */
+.float-stage { position: relative; height: 360px; background: radial-gradient(120% 90% at 50% 0%, #1a1850 0%, #0b0a24 45%, #050508 100%); border: 1px solid var(--line); border-radius: 4px; overflow: hidden; touch-action: none; }
+.float-stage [data-word] { position: absolute; left: 0; top: 0; white-space: nowrap; font: 300 clamp(1.6rem, 3.6vw, 2.8rem)/1 var(--display); will-change: transform; user-select: none; }
+.float-stage [data-word].i { font-style: italic; color: var(--silver); }
+.float-stage [data-word].m { font: 400 12px/1 var(--mono); letter-spacing: .2em; color: var(--mist); padding-top: .9em; }
+.float-stage.is-static { display: flex; flex-wrap: wrap; gap: 10px; padding: 24px; align-content: flex-start; }
+.float-stage.is-static [data-word] { position: static; transform: none !important; }
+
+/* sections */
+.sec { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 32px; padding-block: 44px; border-top: 1px solid var(--line); }
+@media (max-width: 900px) { .sec { grid-template-columns: 1fr; } }
+.sec h3 { font-size: clamp(1.8rem, 3.2vw, 2.6rem); line-height: 1.05; margin-block: 6px 14px; }
+.notes { display: grid; gap: 14px; align-content: start; min-width: 0; }
+.notes dl { margin: 0; display: grid; grid-template-columns: 92px minmax(0, 1fr); gap: 8px 14px; }
+.notes dt { color: var(--mist); font-size: 11px; letter-spacing: .14em; text-transform: uppercase; padding-top: 2px; }
+.notes dd { margin: 0; color: var(--pearl); }
+.ref { color: var(--mist); font-size: 12px; }
+
+.frame { position: relative; aspect-ratio: 16 / 9; max-width: 100%; border: 1px solid var(--line); border-radius: 4px; overflow: hidden; background: var(--obsidian); container-type: inline-size; }
+.frame .nav { position: absolute; top: 4cqw; left: 4cqw; right: 4cqw; display: flex; justify-content: space-between; font-size: 1.3cqw; letter-spacing: .14em; color: var(--silver); z-index: 3; }
+.frame .nav span:first-child { font-family: var(--display); font-size: 1.9cqw; letter-spacing: .02em; color: var(--pearl); }
+/* F0 preloader */
+.f0 { display: grid; place-items: center; }
+.f0 .cnt { font: 300 11cqw/1 var(--display); color: var(--pearl); }
+.f0 .ln { position: absolute; left: 20%; right: 20%; top: 64%; height: 1px; background: linear-gradient(90deg, #fff 0 62%, transparent 62%); }
+.f0 .ln::after { content: ""; position: absolute; left: 62%; right: 0; top: -1px; height: 3px; background: var(--spectrum); opacity: .7; filter: blur(1px); }
+.f0 .cap { position: absolute; bottom: 6cqw; font-size: 1.3cqw; letter-spacing: .3em; color: var(--mist); }
+/* F2 hero */
+.f2 .word { position: absolute; left: 3cqw; right: 3cqw; top: 13cqw; font: 300 11.8cqw/.82 var(--display); letter-spacing: -.01em; white-space: nowrap; }
+.f2 .word em { color: var(--silver); }
+.f2 .art { position: absolute; left: 38cqw; top: 25cqw; width: 22cqw; aspect-ratio: 4 / 5; background: center / cover no-repeat; border: 1px solid var(--line); }
+.f2 .disc { position: absolute; left: 22cqw; top: 36cqw; font-size: 1.35cqw; line-height: 1.7; letter-spacing: .08em; }
+.f2 .side { position: absolute; right: 4cqw; top: 31cqw; width: 22cqw; font-size: 1.2cqw; color: var(--silver); }
+.f2 .foot { position: absolute; left: 4cqw; right: 4cqw; bottom: 3.5cqw; display: flex; justify-content: space-between; font-size: 1.2cqw; letter-spacing: .14em; color: var(--mist); }
+.f2 .divider { position: absolute; left: 0; right: 0; top: 24cqw; height: 1px; background: linear-gradient(90deg, transparent, #fff 50%, transparent); opacity: .5; }
+/* F5 pathways */
+.f5 { background: var(--obsidian-2); }
+.f5 .cols { position: absolute; inset: 11cqw 3cqw 4cqw; display: grid; grid-template-columns: 1fr 1fr 2.6fr 1fr 1fr; border-left: 1px solid var(--line); }
+.f5 .col { border-right: 1px solid var(--line); padding: 1.4cqw; display: grid; align-content: space-between; font-size: 1.15cqw; letter-spacing: .1em; color: var(--silver); position: relative; overflow: hidden; }
+.f5 .col b { font: 300 2.2cqw/1 var(--display); letter-spacing: 0; color: var(--pearl); display: block; margin-top: .6cqw; }
+.f5 .col.open { background: linear-gradient(180deg, rgba(36,32,107,.55), rgba(7,7,10,.2)); }
+.f5 .col.open .img { position: absolute; right: 1.4cqw; top: 1.4cqw; width: 42%; aspect-ratio: 3 / 4; background: center / cover; border: 1px solid var(--line); }
+.f5 .col.open p { margin: 0; width: 52%; font-size: 1.1cqw; line-height: 1.5; letter-spacing: .02em; text-transform: none; }
+.f5 .soon { color: #d8c8ff; }
+.f5 h4 { position: absolute; top: 4.2cqw; left: 3cqw; margin: 0; font: 300 4.4cqw/1 var(--display); }
+/* F6 matrix */
+.f6 { background: radial-gradient(80% 80% at 50% 50%, #17154a 0%, #07070a 70%); }
+.f6 .grid { position: absolute; inset: 0; background-image: linear-gradient(rgba(201,204,216,.14) 1px, transparent 1px), linear-gradient(90deg, rgba(201,204,216,.14) 1px, transparent 1px); background-size: 4.5cqw 4.5cqw; transform: perspective(60cqw) rotateX(58deg) translateY(10cqw) scale(1.6); transform-origin: 50% 100%; mask-image: linear-gradient(to top, #000 10%, transparent 75%); }
+.f6 .pulse { position: absolute; left: 0; right: 0; top: 52%; height: 2px; background: var(--spectrum); filter: blur(1.5px); opacity: .85; }
+.f6 .t { position: absolute; left: 0; right: 0; top: 22%; text-align: center; font: 300 6.5cqw/1 var(--display); }
+.f6 .t em { color: var(--silver); }
+.f6 .s { position: absolute; left: 0; right: 0; top: 66%; text-align: center; font-size: 1.3cqw; letter-spacing: .3em; color: var(--mist); }
+/* F7 artist */
+.f7 .h { position: absolute; left: 4cqw; top: 9cqw; font: 300 13cqw/.8 var(--display); }
+.f7 .h span { display: inline-block; }
+.f7 .h span:nth-child(2) { transform: translateY(2cqw); }
+.f7 .h span:nth-child(4) { transform: translateY(-1.4cqw) rotate(-3deg); }
+.f7 .p { position: absolute; right: 6cqw; top: 9cqw; width: 22cqw; aspect-ratio: 4 / 5; background: center / cover; border: 1px solid var(--line); }
+.f7 .copy { position: absolute; left: 4cqw; top: 29cqw; width: 50cqw; font-size: 1.3cqw; line-height: 1.7; color: var(--silver); }
+.f7 .copy b { color: var(--pearl); font-weight: 400; }
+/* F8 record */
+.f8 .list { position: absolute; left: 4cqw; top: 12cqw; width: 42cqw; display: grid; }
+.f8 .list div { display: flex; justify-content: space-between; border-bottom: 1px solid var(--line); padding: 1.1cqw 0; font-size: 1.4cqw; letter-spacing: .1em; }
+.f8 .stack { position: absolute; right: 8cqw; top: 12cqw; width: 30cqw; height: 28cqw; }
+.f8 .stack i { position: absolute; inset: 0; background: center / cover; border: 1px solid var(--line); }
+.f8 .stack i:nth-child(1) { transform: rotate(-6deg) translate(-3cqw, 1cqw); opacity: .5; }
+.f8 .stack i:nth-child(2) { transform: rotate(3deg) translate(2cqw, 0); opacity: .75; }
+.f8 h4 { position: absolute; left: 4cqw; top: 4.5cqw; margin: 0; font: 300 4.4cqw/1 var(--display); }
+/* F9 enquire */
+.f9 { background: linear-gradient(180deg, var(--obsidian), var(--indigo-deep)); }
+.f9 .t { position: absolute; left: 4cqw; right: 4cqw; top: 9cqw; font: 300 8cqw/.9 var(--display); }
+.f9 .t em { color: var(--silver); }
+.f9 .pills { position: absolute; left: 4cqw; bottom: 12cqw; display: flex; flex-wrap: wrap; gap: 1cqw; }
+.f9 .pills span { border: 1px solid var(--line); border-radius: 99px; padding: .7cqw 1.6cqw; font-size: 1.2cqw; letter-spacing: .12em; }
+.f9 .pills span.on { background: var(--pearl); color: var(--obsidian); }
+.f9 .foot { position: absolute; left: 4cqw; right: 4cqw; bottom: 3.5cqw; display: flex; justify-content: space-between; font-size: 1.15cqw; letter-spacing: .14em; color: var(--mist); }
+/* F3 manifesto mock */
+.f3 { background: radial-gradient(120% 90% at 50% 0%, #1a1850 0%, #0b0a24 45%, #050508 100%); }
+.f3 .w { position: absolute; font: 300 4.6cqw/1 var(--display); white-space: nowrap; }
+.f3 .w.i { font-style: italic; color: var(--silver); }
+/* F1 prism mock */
+.f1 { background: #040406; }
+.f1 .beam { position: absolute; left: 0; width: 46%; top: 50%; height: .35cqw; background: linear-gradient(90deg, transparent, #fff); filter: blur(.3cqw); }
+.f1 .fan { position: absolute; left: 50%; top: 50%; width: 50%; height: 34cqw; transform: translateY(-50%); background: conic-gradient(from 72deg at 0 50%, transparent 0deg, #ff4d5e 2deg, #ffb547 7deg, #f4ff6a 12deg, #57ffa0 17deg, #4dd8ff 23deg, #6a5cff 29deg, #c45cff 34deg, transparent 36deg); opacity: .65; filter: blur(.6cqw); mask-image: linear-gradient(90deg, #000 30%, transparent); }
+.f1 .prism { position: absolute; left: 50%; top: 50%; width: 10cqw; height: 9cqw; transform: translate(-50%, -50%); clip-path: polygon(50% 0, 100% 100%, 0 100%); background: linear-gradient(160deg, rgba(255,255,255,.55), rgba(201,204,216,.08)); }
+.f1 .ring { position: absolute; left: 50%; top: 50%; width: 62cqw; height: 15cqw; transform: translate(-50%, -50%); border-radius: 50%; border-top: 1px solid rgba(233,232,238,.2); border-bottom: 1px solid rgba(233,232,238,.55); }
+.f1 .ringtxt { position: absolute; left: 0; right: 0; top: 60%; text-align: center; font: 300 2.5cqw/1 var(--display); letter-spacing: .3em; }
+/* F4 placeholder poster */
+.f4 { background: #040406; }
+.f4 img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+/* inventory */
+.tbl { overflow-x: auto; border: 1px solid var(--line); border-radius: 4px; }
+table { width: 100%; border-collapse: collapse; min-width: 860px; font-size: 12.5px; }
+th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { font-weight: 400; color: var(--mist); letter-spacing: .12em; text-transform: uppercase; font-size: 11px; background: var(--obsidian-2); position: sticky; top: 0; }
+td.n { font-variant-numeric: tabular-nums; white-space: nowrap; text-align: right; }
+tfoot td { color: var(--pearl); background: var(--obsidian-2); }
+.ok { color: #9fe3c0; } .pend { color: #ffcf6a; }
+.decide { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 14px; }
+.decide div { border: 1px solid var(--line); border-radius: 4px; padding: 16px; display: grid; gap: 6px; }
+.decide b { font: 300 1.4rem/1.2 var(--display); }
+footer { padding-block: 40px 64px; color: var(--mist); border-top: 1px solid var(--line); }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
+</style>
+
+<header class="wrap top">
+  <div class="meta">
+    <span class="pill label"><span class="dot"></span>For approval · visual direction v1</span>
+    <span class="label">Bridge to Atlantis · Echo Featherston</span>
+    <span class="label">Landing page · initial concept</span>
+  </div>
+  <h1>The Sanctuary<br><em>of Light</em></h1>
+  <div class="lightline"></div>
+  <p class="lede">The visitor follows a single line of white light: it splits in a prism, becomes the hero's horizon, rises with the manifesto, and opens as the skylight of an abstract chamber where each photograph hangs in its own pool of light. All 3D, light and particles below are rendered live from the prepared assets. Every image is a labelled placeholder, not Echo's work.</p>
+</header>
+
+<main>
+<section class="block wrap" aria-labelledby="f-h">
+  <div class="block-h"><h2 id="f-h">Foundations</h2><span class="label">Obsidian · indigo · iridescent silver · spectral light</span></div>
+  <div class="swatches">
+    <div class="sw"><i style="background:#07070A"></i><div><b>Obsidian</b><span>#07070A · base</span></div></div>
+    <div class="sw"><i style="background:#0D0D14"></i><div><b>Obsidian 2</b><span>#0D0D14 · panels</span></div></div>
+    <div class="sw"><i style="background:#12113A"></i><div><b>Deep indigo</b><span>#12113A · immersive</span></div></div>
+    <div class="sw"><i style="background:#24206B"></i><div><b>Indigo</b><span>#24206B · hover fields</span></div></div>
+    <div class="sw"><i style="background:var(--iridescent)"></i><div><b>Iridescent silver</b><span>#C9CCD8 + thin-film shift</span></div></div>
+    <div class="sw"><i style="background:#E9E8EE"></i><div><b>Pearl</b><span>#E9E8EE · text</span></div></div>
+    <div class="sw"><i style="background:var(--spectrum)"></i><div><b>Spectrum</b><span>Light only, never a flat fill</span></div></div>
+  </div>
+  <div class="typo">
+    <div class="big">Light <em>remembers</em></div>
+    <div class="mono-spec">
+      <span class="label">Display · Cormorant Garamond 300 / 300 italic / 500</span>
+      <span class="label">Text &amp; labels · Spline Sans Mono 300 / 400, uppercase labels +0.18em</span>
+      <p style="margin:0;color:var(--silver)">Scale: giant 15vw · XL 8vw · L 4.2vw · M 2vw · label 12px · body 14px. Fonts are self-hosted Latin subsets, 93 KB for all five files.</p>
+    </div>
+  </div>
+</section>
+
+<section class="block wrap" aria-labelledby="l-h">
+  <div class="block-h"><h2 id="l-h">Live from the prepared assets</h2><span class="label">three.js · baked lightmaps · procedural shaders</span></div>
+  <div class="live">
+    <div class="stage" id="chamberStage">
+      <canvas id="chamberCanvas" aria-label="Live 3D preview of the Sanctuary chamber"></canvas>
+      <span class="label tag">04 · The Sanctuary · camera descent</span>
+      <span class="ph-badge">Placeholder image · not Echo's artwork</span>
+      <div class="hud">
+        <label class="ctrl label" for="descent">Scroll <input id="descent" type="range" min="0" max="1" step="0.001" value="1"></label>
+        <div class="ctrl"><button class="btn" id="playDescent" type="button">Play descent</button><button class="btn" id="prevArt" type="button" aria-label="Previous work">←</button><span class="label" id="artIdx">01 / 10</span><button class="btn" id="nextArt" type="button" aria-label="Next work">→</button></div>
+      </div>
+    </div>
+    <p class="live-note">The chamber has no downloaded model: geometry is generated from one config file, and light comes from five lightmaps (23 KB) baked offline by a Node ray tracer. The obsidian floor mirrors the skylights analytically, caustics ripple only in the oculus pool, and the seam lines are thin-film iridescent silver. The artwork plane is drawn last, opaque and without tone mapping, so no effect ever touches the photograph's pixels.</p>
+    <div class="three-up">
+      <div class="stage" id="prismStage">
+        <canvas id="prismCanvas" aria-label="Live 3D preview of the prism intro"></canvas>
+        <span class="label tag">01 · Prism intro</span>
+        <div class="hud"><label class="ctrl label" for="spread">Scroll <input id="spread" type="range" min="0" max="1" step="0.001" value="0.55"></label></div>
+      </div>
+      <div>
+        <div class="float-stage" id="floatStage" aria-label="Manifesto words floating upward">
+          <span data-word>Every</span><span data-word>photograph</span><span data-word class="m">here</span><span data-word>was</span><span data-word>made</span><span data-word>with</span><span data-word class="i">light,</span><span data-word class="i">glass</span><span data-word>and</span><span data-word class="i">time.</span><span data-word>Nothing</span><span data-word>was</span><span data-word class="i">invented.</span>
+        </div>
+        <div style="display:flex;justify-content:space-between;gap:12px;margin-top:10px;flex-wrap:wrap"><span class="label">03 · Buoyant manifesto · no physics library · move the pointer through it</span><button class="btn" id="resetWords" type="button">Release again</button></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block wrap" aria-labelledby="s-h" style="gap:0">
+  <div class="block-h" style="padding-bottom:28px"><h2 id="s-h">Section by section</h2><span class="label">Pinned lengths in viewport heights (vh)</span></div>
+
+  <article class="sec">
+    <div class="frame f0"><div class="cnt">72%</div><div class="ln"></div><div class="cap">CALIBRATING LIGHT</div></div>
+    <div class="notes"><span class="label">00 · Preloader</span><h3>Calibrating light</h3>
+      <dl><dt>Layout</dt><dd>Obsidian screen, serif counter 0–100, one horizontal hairline that fills from left to right.</dd>
+      <dt>Motion</dt><dd>As the line completes, its right edge splits into a spectrum. That split becomes the prism beam, so there is no cut between loading and the intro.</dd>
+      <dt>Assets</dt><dd>CSS only. Counter tracks real fonts, lightmaps and the first artwork.</dd></dl>
+      <span class="ref">Reference: 0% counter preloader, scroll locked until ready.</span></div>
+  </article>
+
+  <article class="sec">
+    <div class="frame f1"><div class="nav"><span>Bridge to Atlantis</span><span>[ GALLERY ]&nbsp;&nbsp;[ PATHWAYS ]&nbsp;&nbsp;[ ARTIST ]&nbsp;&nbsp;[ ENQUIRE ]</span></div><div class="beam"></div><div class="fan"></div><div class="ring"></div><div class="prism"></div><div class="ringtxt">A BRIDGE BETWEEN WORLDS</div></div>
+    <div class="notes"><span class="label">01 · Prism intro · pinned 250vh</span><h3>White light enters, a spectrum leaves</h3>
+      <dl><dt>Layout</dt><dd>Centred glass prism in darkness, a ring of serif text orbiting it, the white beam entering from the left edge.</dd>
+      <dt>Motion</dt><dd>Scroll rotates and tilts the text ring and widens the spectral fan. At the end the fan folds back into one white line that slides down to become the hero horizon.</dd>
+      <dt>3D</dt><dd>Transmission material with real dispersion, procedural room environment, additive beam and fan shaders, CanvasTexture text ring with dim mirrored back faces.</dd>
+      <dt>Assets</dt><dd>0 KB downloaded.</dd></dl>
+      <span class="ref">Reference: rotating text cylinder intro.</span></div>
+  </article>
+
+  <article class="sec">
+    <div class="frame f2" id="heroFrame"><div class="nav"><span>Bridge to Atlantis</span><span>[ GALLERY ]&nbsp;&nbsp;[ PATHWAYS ]&nbsp;&nbsp;[ ARTIST ]&nbsp;&nbsp;[ ENQUIRE ]</span></div><div class="word">Bridge to <em>Atlantis</em></div><div class="divider"></div><div class="art" data-bg="artwork/PH-HERO-960.webp" style="aspect-ratio:16/10;width:26cqw;left:37cqw"></div><div class="disc">/ OPTICAL PHOTOGRAPHY<br>/ SPECTRAL LIGHT<br>/ MULTIDIMENSIONAL ART</div><div class="side">Authentic optical photographs by Echo Featherston. Made in camera with light, glass and time.</div><div class="foot"><span>ENTER THE SANCTUARY ↓</span><span>FREE GALLERY ACCESS ↘</span></div></div>
+    <div class="notes"><span class="label">02 · Hero</span><h3>The name as horizon</h3>
+      <dl><dt>Layout</dt><dd>Full-width serif wordmark with "Atlantis" in silver italic, the white horizon line under it, one signature photograph centred, three disciplines left, a short statement right, entry links along the bottom edge.</dd>
+      <dt>Motion</dt><dd>Letters rise per character on load, the photograph reveals with a clip-path wipe (the image itself is never filtered), odometer digits for the year, header switches with <code>mix-blend-mode: difference</code>.</dd>
+      <dt>Business</dt><dd>"Free gallery access" is the first call to action.</dd>
+      <dt>Assets</dt><dd>Hero photograph (placeholder now), fonts.</dd></dl>
+      <span class="ref">Reference: giant "CREATIVE DESIGNER" hero with portrait card.</span></div>
+  </article>
+
+  <article class="sec">
+    <div class="frame f3"><span class="w" style="left:6cqw;top:6cqw">Every</span><span class="w" style="left:22cqw;top:5cqw;transform:rotate(-4deg)">photograph</span><span class="w i" style="left:51cqw;top:7cqw">light,</span><span class="w" style="left:66cqw;top:5.5cqw;transform:rotate(3deg)">was made</span><span class="w i" style="left:9cqw;top:12cqw;transform:rotate(2deg)">glass</span><span class="w" style="left:24cqw;top:13cqw">and</span><span class="w i" style="left:36cqw;top:12.5cqw;transform:rotate(-2deg)">time.</span><span class="w" style="left:30cqw;top:30cqw;opacity:.55">Nothing</span><span class="w i" style="left:52cqw;top:40cqw;opacity:.35">invented.</span></div>
+    <div class="notes"><span class="label">03 · Manifesto · pinned 200vh</span><h3>Words that float upward</h3>
+      <dl><dt>Layout</dt><dd>Deep indigo field. The statement is released from below and its words drift up to settle against an invisible surface.</dd>
+      <dt>Motion</dt><dd>Our own buoyancy simulation (about 2 KB instead of Matter.js): upward force, drag, gentle currents, word-to-word collision and pointer repulsion. It runs only while the section is visible; with reduced motion the words are set statically.</dd>
+      <dt>Transition</dt><dd>The settled words dissolve into the roof of the chamber, seen from above as black stone cut by lines of light.</dd>
+      <dt>Assets</dt><dd>0 KB. Real DOM text, selectable and accessible.</dd></dl>
+      <span class="ref">Reference: Matter.js falling-letters section, inverted to buoyancy.</span></div>
+  </article>
+
+  <article class="sec">
+    <div class="frame f4"><img id="f4img" alt="Static still of the chamber preview with a placeholder image in the frame" src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" width="1600" height="900"></div>
+    <div class="notes"><span class="label">04 · The Sanctuary · free gallery · pinned 400vh</span><h3>Descent into the chamber</h3>
+      <dl><dt>Layout</dt><dd>Full-screen 3D. Overlay UI in mono: work title, series, year, <code>03 / 12</code>, drag hint, [ VIEW WORK ]. A permanent caption states that photographs are shown unaltered.</dd>
+      <dt>Camera</dt><dd>Spline path: top-down above the roof, through the centre light slot, along the nave of fins, then framed on the artwork. The light emitters fade as the camera passes through them.</dd>
+      <dt>Interaction</dt><dd>Drag, swipe, arrow keys or wheel switch works. Only the frame changes; the room stays. The next and previous images preload.</dd>
+      <dt>Business</dt><dd>This is the free gallery: open access, no sign-up.</dd>
+      <dt>Assets</dt><dd>Lightmaps 23 KB, gallery photographs (placeholders now).</dd></dl>
+      <span class="ref">Reference: top-down camera into the baked projector room with a swipe slider.</span></div>
+  </article>
+
+  <article class="sec">
+    <div class="frame f5"><h4>Pathways</h4><div class="cols">
+      <div class="col"><span>01</span><span>FREE<b>Gallery</b></span></div>
+      <div class="col"><span>02</span><span>MEMBERSHIP<b>Premium</b></span></div>
+      <div class="col open"><span>03</span><div class="img" data-bg="artwork/PH-P03-960.webp"></div><p>Limited-edition archival prints, each with a certificate of authenticity. Draft copy.</p><span>COLLECT<b>Physical collections</b></span></div>
+      <div class="col"><span>04</span><span>COMMISSION<b>Installations</b></span></div>
+      <div class="col"><span>05</span><span class="soon">IN DEVELOPMENT<b>Optical Matrix</b></span></div>
+    </div></div>
+    <div class="notes"><span class="label">05 · Pathways · the business model</span><h3>Five ways in, from open to bespoke</h3>
+      <dl><dt>Layout</dt><dd>Five vertical columns, ordered by depth of involvement: Free gallery → Premium membership → Physical collections → Bespoke installations → Optical Matrix.</dd>
+      <dt>Motion</dt><dd>Hover or tap expands a column (flex-grow tween), reveals one image, three lines of copy and a link. The column edges are hairlines of light that brighten on hover.</dd>
+      <dt>Content</dt><dd>All copy is draft until Echo confirms membership benefits, pricing model and edition sizes.</dd>
+      <dt>Assets</dt><dd>Five cover images (placeholders now), icons.</dd></dl>
+      <span class="ref">Reference: five-column services accordion.</span></div>
+  </article>
+
+  <article class="sec">
+    <div class="frame f6"><div class="grid"></div><div class="pulse"></div><div class="t">The Optical <em>Matrix</em></div><div class="s">A FUTURE CONCEPT · REGISTER INTEREST</div></div>
+    <div class="notes"><span class="label">06 · Optical Matrix teaser · pinned 120vh</span><h3>A lattice of light, still forming</h3>
+      <dl><dt>Layout</dt><dd>Short pinned teaser: a perspective lattice of fine lines, a spectral pulse travelling through it, title and one line of copy, an email field to register interest.</dd>
+      <dt>Motion</dt><dd>Scroll draws the lattice outward from the centre line; the pulse runs once per scroll pass.</dd>
+      <dt>Content</dt><dd>No product claims. Echo supplies the description of the concept.</dd>
+      <dt>Assets</dt><dd>0 KB. One line shader reused from the seam strips.</dd></dl>
+      <span class="ref">New section, no reference equivalent.</span></div>
+  </article>
+
+  <article class="sec">
+    <div class="frame f7"><div class="h"><span>T</span><span>h</span><span>e</span> <span>A</span><span>r</span><span>t</span><span>i</span><span>s</span><span>t</span></div><div class="p" data-bg="artwork/PH-PORTRAIT-960.webp"></div><div class="copy"><b>ECHO FEATHERSTON</b><br>Bio, philosophy and process: how each image is captured optically, in camera, without generative or digital manipulation. Draft placeholder text.</div></div>
+    <div class="notes"><span class="label">07 · The artist</span><h3>Process as proof</h3>
+      <dl><dt>Layout</dt><dd>Split-letter serif heading, portrait right, three mono text blocks: Practice, Process, Philosophy.</dd>
+      <dt>Motion</dt><dd>Letters drift out of line on scroll and settle back; text lines reveal in sequence.</dd>
+      <dt>Assets</dt><dd>Portrait (placeholder now), copy from Echo.</dd></dl>
+      <span class="ref">Reference: "ABOUT ME" split-letter section.</span></div>
+  </article>
+
+  <article class="sec">
+    <div class="frame f8"><h4>Record</h4><div class="list"><div><span>EXHIBITIONS</span><span>( — )</span></div><div><span>INSTALLATIONS</span><span>( — )</span></div><div><span>PUBLICATIONS</span><span>( — )</span></div><div><span>COLLECTIONS</span><span>( — )</span></div></div><div class="stack"><i data-bg="artwork/PH-G05-960.webp"></i><i data-bg="artwork/PH-G08-960.webp"></i><i data-bg="artwork/PH-G01-960.webp"></i></div></div>
+    <div class="notes"><span class="label">08 · Exhibitions &amp; installations</span><h3>The record</h3>
+      <dl><dt>Layout</dt><dd>List with counts on the left, a stack of installation views on the right.</dd>
+      <dt>Motion</dt><dd>Row hover moves the arrow and brings the matching card to the top of the stack.</dd>
+      <dt>Assets</dt><dd>Exhibition list and installation photographs from Echo. The section is hidden if there is not enough to show.</dd></dl>
+      <span class="ref">Reference: awards list with card stack.</span></div>
+  </article>
+
+  <article class="sec">
+    <div class="frame f9"><div class="t">Light finds<br>those who <em>seek it</em></div><div class="pills"><span class="on">MEMBERSHIP</span><span>COLLECT</span><span>INSTALLATION</span><span>OPTICAL MATRIX</span><span>OTHER</span></div><div class="foot"><span>LOCAL TIME 14:52</span><span>INSTAGRAM ↗</span><span>© ECHO FEATHERSTON · ORIGINAL WORKS</span></div></div>
+    <div class="notes"><span class="label">09–10 · Enquire &amp; footer</span><h3>One form, routed by intent</h3>
+      <dl><dt>Layout</dt><dd>Large serif line, interest pills that map to the five pathways, a short form, then the footer with Echo's local time, socials and rights line.</dd>
+      <dt>Motion</dt><dd>The headline assembles word by word on scroll; the page ends with the line of light fading out.</dd>
+      <dt>Assets</dt><dd>0 KB. Form handled by a hosted form service.</dd></dl>
+      <span class="ref">Reference: contact block with budget pills and live clock.</span></div>
+  </article>
+</section>
+
+<section class="block wrap" aria-labelledby="i-h">
+  <div class="block-h"><h2 id="i-h">Prepared assets</h2><span class="label">Files on disk · sizes measured</span></div>
+  <div class="tbl"><table>
+    <thead><tr><th>Asset</th><th>Files</th><th>Source</th><th>Licence</th><th style="text-align:right">Size</th><th>Status</th></tr></thead>
+    <tbody>
+      <tr><td>Chamber geometry</td><td>src/scene/chamber.config.js, chamber.js</td><td>Written for this project</td><td>Project code</td><td class="n">0 KB asset</td><td class="ok">Ready</td></tr>
+      <tr><td>Baked lightmaps (5)</td><td>public/lightmaps/*.webp</td><td>scripts/bake-lightmaps.mjs (Node ray tracer)</td><td>Project output</td><td class="n">23 KB</td><td class="ok">Ready</td></tr>
+      <tr><td>Shader library</td><td>src/shaders/lib.js</td><td>Written for this project (cosine palette after I. Quilez)</td><td>Project code</td><td class="n">7.6 KB src</td><td class="ok">Ready</td></tr>
+      <tr><td>Prism intro, artwork layer, floating words</td><td>src/scene/prism.js, artwork.js, src/components/floatingWords.js</td><td>Written for this project</td><td>Project code</td><td class="n">11 KB src</td><td class="ok">Ready</td></tr>
+      <tr><td>Display font (3 styles)</td><td>public/fonts/cormorant-garamond-*.woff2</td><td>Fontsource / Google Fonts</td><td>SIL OFL 1.1</td><td class="n">66 KB</td><td class="ok">Ready</td></tr>
+      <tr><td>Mono font (2 weights)</td><td>public/fonts/spline-sans-mono-*.woff2</td><td>Fontsource / Google Fonts</td><td>SIL OFL 1.1</td><td class="n">25 KB</td><td class="ok">Ready</td></tr>
+      <tr><td>Icons (10)</td><td>public/icons/*.svg</td><td>Lucide (lucide-static)</td><td>ISC</td><td class="n">3.5 KB</td><td class="ok">Ready</td></tr>
+      <tr><td>Placeholder images (17)</td><td>public/artwork/PH-*.avif / .webp</td><td>scripts/make-placeholders.mjs</td><td>Project output · labelled placeholders</td><td class="n">1.5 MB all variants</td><td class="ok">Ready</td></tr>
+      <tr><td>Environment map</td><td>none</td><td>three.js RoomEnvironment (procedural)</td><td>MIT</td><td class="n">0 KB</td><td class="ok">Ready</td></tr>
+      <tr><td>Runtime libraries</td><td>three 0.187, gsap 3.15, lenis 1.3</td><td>npm</td><td>MIT · GSAP Standard (free) · MIT</td><td class="n">≈ 200 KB gz</td><td class="ok">Installed</td></tr>
+      <tr><td>Echo's photographs, portrait, logo, copy</td><td>assets-src/artwork/</td><td>Client</td><td>Client rights</td><td class="n">—</td><td class="pend">Awaiting client</td></tr>
+    </tbody>
+    <tfoot><tr><td colspan="4">Shipped asset weight before artwork (lightmaps, fonts, icons)</td><td class="n">117 KB</td><td></td></tr></tfoot>
+  </table></div>
+</section>
+
+<section class="block wrap" aria-labelledby="d-h">
+  <div class="block-h"><h2 id="d-h">Approve or adjust</h2></div>
+  <div class="decide">
+    <div><b>Line of light</b><span>One white line carries the visitor from preloader to footer. Keep it as the page's single motif?</span></div>
+    <div><b>Chamber</b><span>Fins, floating ceiling, centre slot and oculus. Approve the architecture and lighting mood?</span></div>
+    <div><b>Pathways copy</b><span>Membership benefits, edition sizes and the Optical Matrix description must come from Echo.</span></div>
+    <div><b>Caustics</b><span>A faint ripple only inside the oculus pool. Keep, reduce or remove?</span></div>
+  </div>
+</section>
+</main>
+<footer class="wrap"><span class="label">Prepared for Bridge to Atlantis · all images on this page are temporary placeholders, not artwork by Echo Featherston</span></footer>
+
+<script type="importmap">{ "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.js", "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.180.0/examples/jsm/" } }</script>
+<script type="module">
+import * as THREE from 'three';
+import { buildChamber } from './src/scene/chamber.js';
+import { CAMERA_PATH } from './src/scene/chamber.config.js';
+import { createArtworkPlane, setArtworkTexture } from './src/scene/artwork.js';
+import { buildPrism, proceduralEnvironment } from './src/scene/prism.js';
+import { floatingWords } from './src/components/floatingWords.js';
+
+for (const el of document.querySelectorAll('[data-bg]')) el.style.backgroundImage = `url(${el.dataset.bg})`;
+const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+function viewer(canvas, stage) {
+  const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, powerPreference: 'high-performance', preserveDrawingBuffer: true });
+  renderer.setPixelRatio(Math.min(devicePixelRatio, 1.75));
+  renderer.toneMapping = THREE.ACESFilmicToneMapping;
+  renderer.toneMappingExposure = 1.0;
+  const camera = new THREE.PerspectiveCamera(50, 16 / 9, 0.05, 120);
+  const resize = () => { const r = stage.getBoundingClientRect(); renderer.setSize(r.width, r.height, false); camera.aspect = r.width / r.height; camera.updateProjectionMatrix(); };
+  new ResizeObserver(resize).observe(stage); resize();
+  let visible = false;
+  new IntersectionObserver(([e]) => { visible = e.isIntersecting; }).observe(stage);
+  return { renderer, camera, isVisible: () => visible };
+}
+
+// ---------- Chamber ----------
+const ART = Array.from({ length: 10 }, (_, i) => `artwork/PH-G${String(i + 1).padStart(2, '0')}-960.webp`);
+(async () => {
+  const stage = document.getElementById('chamberStage');
+  const { renderer, camera, isVisible } = viewer(document.getElementById('chamberCanvas'), stage);
+  const scene = new THREE.Scene();
+  scene.background = new THREE.Color(0x030305);
+  const loader = new THREE.TextureLoader();
+  const ch = await buildChamber({ lightmapUrl: n => `lightmaps/${n}.webp`, loader, quality: { mobile: innerWidth < 700 } });
+  scene.add(ch.group);
+  let idx = 0;
+  const art = createArtworkPlane({ texture: await loader.loadAsync(ART[0]), boxW: ch.frameBox.w, boxH: ch.frameBox.h, isPlaceholder: true });
+  art.position.copy(ch.artworkAnchor);
+  scene.add(art);
+  const cache = new Map();
+  const show = async i => {
+    idx = (i + ART.length) % ART.length;
+    document.getElementById('artIdx').textContent = `${String(idx + 1).padStart(2, '0')} / ${ART.length}`;
+    const t = cache.get(idx) ?? await loader.loadAsync(ART[idx]);
+    cache.set(idx, t);
+    setArtworkTexture(art, t, true);
+  };
+  document.getElementById('prevArt').onclick = () => show(idx - 1);
+  document.getElementById('nextArt').onclick = () => show(idx + 1);
+
+  const P = new THREE.CatmullRomCurve3(CAMERA_PATH.map(k => new THREE.Vector3(...k.p)), false, 'centripetal');
+  const T = new THREE.CatmullRomCurve3(CAMERA_PATH.map(k => new THREE.Vector3(...k.t)), false, 'centripetal');
+  const range = document.getElementById('descent');
+  let target = +range.value, prog = target, playing = false, t0 = 0;
+  range.oninput = () => { playing = false; target = +range.value; };
+  document.getElementById('playDescent').onclick = () => { playing = true; t0 = performance.now(); prog = target = 0; };
+  const look = new THREE.Vector3();
+  const clock = new THREE.Clock();
+  let stillDone = false;
+  renderer.setAnimationLoop(() => {
+    const time = clock.getElapsedTime();
+    if (!isVisible() && stillDone) return;
+    if (playing) { target = Math.min(1, (performance.now() - t0) / 9000); range.value = target; if (target >= 1) playing = false; }
+    prog += (target - prog) * (reduced ? 1 : 0.08);
+    const e = prog < .5 ? 4 * prog ** 3 : 1 - (-2 * prog + 2) ** 3 / 2;
+    camera.position.copy(P.getPoint(e));
+    camera.lookAt(look.copy(T.getPoint(e)));
+    ch.update(time, camera);
+    renderer.render(scene, camera);
+    if (!stillDone && time > 1.2) { stillDone = true; document.getElementById('f4img').src = renderer.domElement.toDataURL('image/jpeg', .82); }
+  });
+})().catch(err => { console.error(err); document.getElementById('chamberStage').insertAdjacentHTML('beforeend', `<p class="label" style="position:absolute;inset:auto 14px 50% 14px;text-align:center">WebGL preview unavailable in this browser</p>`); });
+
+// ---------- Prism ----------
+(async () => {
+  const stage = document.getElementById('prismStage');
+  const { renderer, camera, isVisible } = viewer(document.getElementById('prismCanvas'), stage);
+  const scene = new THREE.Scene();
+  scene.background = new THREE.Color(0x040406);
+  scene.environment = proceduralEnvironment(renderer);
+  const pr = await buildPrism();
+  scene.add(pr.group);
+  camera.position.set(0.3, 0.75, 6.6); camera.lookAt(0.7, 0, 0);
+  const range = document.getElementById('spread');
+  pr.setProgress(+range.value);
+  range.oninput = () => pr.setProgress(+range.value);
+  const clock = new THREE.Clock();
+  renderer.setAnimationLoop(() => {
+    if (!isVisible()) return;
+    pr.update(reduced ? 0 : clock.getElapsedTime());
+    renderer.render(scene, camera);
+  });
+})().catch(err => console.error(err));
+
+// ---------- Floating words ----------
+const fw = floatingWords(document.getElementById('floatStage'));
+document.getElementById('resetWords').onclick = () => fw.reset();
+</script>
