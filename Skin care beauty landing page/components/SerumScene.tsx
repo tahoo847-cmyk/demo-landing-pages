@@ -6,7 +6,7 @@ import { Suspense, useEffect, useMemo, useRef } from 'react';
 import * as THREE from 'three';
 import { pointer, signals, stage } from '@/lib/motion';
 
-const MODEL = '/models/sacred-frankincense-serum.glb';
+const MODEL = '/models/sacred-frankincense-serum.glb?v=3'; // bump when the GLB is rebuilt (busts browser caches)
 const MODEL_H = 0.032 * 3.75; // metres, from scripts/build-serum.mjs
 const BASE_CAM = 10;
 const FOV = 28;
@@ -39,7 +39,7 @@ function makeMaterial(src: THREE.MeshStandardMaterial) {
   if (n.includes('frosted')) {
     if (src.map) { src.map.anisotropy = 16; src.map.colorSpace = THREE.SRGBColorSpace; src.map.minFilter = THREE.LinearMipmapLinearFilter; src.map.needsUpdate = true; }
     // hero clarity: brighter frosted glass, little haze (sheen/rim), so the printed label reads crisply
-    const m = new THREE.MeshPhysicalMaterial({ map: src.map, color: '#d4efeb', roughness: 0.34, clearcoat: 0.6, clearcoatRoughness: 0.18, sheen: 0.12, sheenRoughness: 0.5, sheenColor: new THREE.Color('#d8f5f0'), envMapIntensity: 0.85 });
+    const m = new THREE.MeshPhysicalMaterial({ map: src.map, color: '#d4efeb', roughness: 0.4, clearcoat: 0.3, clearcoatRoughness: 0.3, sheen: 0.12, sheenRoughness: 0.5, sheenColor: new THREE.Color('#d8f5f0'), envMapIntensity: 0.85 });
     m.onBeforeCompile = (sh) => {
       // deepen the printed ink (dark texels) without greying the frosted glass, so small label type stays legible
       sh.fragmentShader = sh.fragmentShader.replace('#include <map_fragment>', `#include <map_fragment>
@@ -59,7 +59,7 @@ function Serum({ reduced, mobile }: { reduced: boolean; mobile: boolean }) {
   const { scene } = useGLTF(MODEL);
   const { camera, gl } = useThree();
   const pose = useRef<THREE.Group>(null!);
-  const live = useRef({ rx: 0, ry: 0, spin: 0, size: stage.size, y: stage.y, dim: 0, tour: 0 });
+  const live = useRef({ rx: 0, ry: 0, size: stage.size, y: stage.y, dim: 0, tour: 0 });
 
   const { assembly, disposables } = useMemo(() => {
     const assembly = new THREE.Group();
@@ -102,12 +102,11 @@ function Serum({ reduced, mobile }: { reduced: boolean; mobile: boolean }) {
     L.dim += (Math.max(stage.dim * (1 - stage.assemble), stage.dim2) - L.dim) * damp(dt, 5);
     L.tour += (stage.tour - L.tour) * damp(dt, 7);
     const tour = THREE.MathUtils.clamp(L.tour, 0, 1);
-    // 0 at the full shot, 1 during the close-ups: calms pointer tilt and idle sway so the label holds still to be read
-    const near = THREE.MathUtils.smoothstep(tour, 0, 0.16) * (1 - THREE.MathUtils.smoothstep(tour, 0.88, 1));
-    const calm = 1 - near * 0.85;
+    // the bottle only reacts to the pointer / sways while the page rests at the very top; once scrolling starts it
+    // holds perfectly still, label square to the camera, for the close-ups and everything after them
+    const calm = 1 - THREE.MathUtils.smoothstep(tour, 0, 0.04);
     L.rx += (pointer.y * 0.12 * idle * calm - L.rx) * damp(dt, 3);
     L.ry += (pointer.x * 0.3 * idle * calm - L.ry) * damp(dt, 3);
-    L.spin += dt * 0.35 * stage.assemble * idle;
     const intro = ease(stage.intro);
 
     const visW = VIS_H * (state.size.width / state.size.height);
@@ -117,7 +116,7 @@ function Serum({ reduced, mobile }: { reduced: boolean; mobile: boolean }) {
     pose.current.position.set(bx, by + Math.sin(t * 0.7) * 0.03 * idle * calm - (1 - intro) * 0.4, 0);
     pose.current.rotation.set(
       0.07 + L.rx + Math.sin(t * 0.5) * 0.015 * idle * calm,
-      FACE_Y + L.ry + L.spin + Math.sin(t * 0.3) * 0.07 * idle * calm + near * 0.1 * Math.sin(tour * Math.PI * 2) + (1 - intro) * 1.4,
+      FACE_Y + L.ry + Math.sin(t * 0.3) * 0.07 * idle * calm + (1 - intro) * 1.4,
       -0.03 * calm,
     );
 
@@ -141,7 +140,7 @@ function Serum({ reduced, mobile }: { reduced: boolean; mobile: boolean }) {
     cam.position.lerp(camT, damp(dt, 9));
     lookCur.lerp(lookT, damp(dt, 9));
     cam.lookAt(lookCur);
-    gl.toneMappingExposure = 1.05 * (1 - 0.22 * L.dim) * (1 + near * 0.06);
+    gl.toneMappingExposure = 1.05 * (1 - 0.22 * L.dim);
   });
 
   return (
@@ -161,8 +160,8 @@ function Studio() {
       <Lightformer form="ring" intensity={1.2} color="#ffb85c" position={[0, 0.5, -4]} scale={3} />
       <Lightformer form="rect" intensity={0.5} color="#bfe6e0" position={[0, -3, 2]} rotation-x={-Math.PI / 2} scale={[6, 2, 1]} />
       <Lightformer form="rect" intensity={1.6} color="#fff1dc" position={[0, 0.4, 6]} rotation-y={Math.PI} scale={[5, 3, 1]} />
-      <Lightformer form="rect" intensity={2.4} color="#ffffff" position={[-1.6, 0, 5]} rotation-y={Math.PI} scale={[0.35, 7, 1]} />
-      <Lightformer form="rect" intensity={1.8} color="#ffd9a8" position={[1.9, 0, 5]} rotation-y={Math.PI} scale={[0.25, 7, 1]} />
+      <Lightformer form="rect" intensity={1.1} color="#ffffff" position={[-1.6, 0, 5]} rotation-y={Math.PI} scale={[0.35, 7, 1]} />
+      <Lightformer form="rect" intensity={0.9} color="#ffd9a8" position={[1.9, 0, 5]} rotation-y={Math.PI} scale={[0.25, 7, 1]} />
     </Environment>
   );
 }

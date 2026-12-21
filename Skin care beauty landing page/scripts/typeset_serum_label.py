@@ -1,33 +1,46 @@
-"""Clean, legible version of the serum label texture.
+"""High-resolution, legible serum label texture (4096 x 2872 = body circumference x height).
 
-The photo-unwrapped label (scripts/serum-label-photo.jpg, from make_serum_label.py) keeps the real logo, wordmark and
-"since 1994" line. Below that the photo text was wavy and the "30ml" line was cut off by the packshot crop, so those
-lines are re-set here with the same words, order and centring as the printed label (no new copy). Fonts are Windows
-system faces close to the print: Candara (humanist sans) and Cambria (serif, for VEGAN / 30ml).
-Usage: python scripts/typeset_serum_label.py scripts/serum-label-photo.jpg scripts/serum-label.jpg
+Composed from the client's own artwork, not invented: the logo block (emblem, "Natural Beauty", SKINCARE, ®) is the
+client's logo file (public/img/logo.png), thresholded to crisp print ink; the text lines are re-set with the same words,
+order and centring as the printed bottle (photo version: scripts/serum-label-photo.jpg). The photo unwrap was too
+low-resolution for close-ups (wavy lines, "30ml" cut off by the packshot crop). Fonts are Windows system faces close to
+the print: Candara (humanist sans) and Cambria (serif, lining figures).
+Usage: python scripts/typeset_serum_label.py public/img/logo.png scripts/serum-label.jpg
 """
 import sys
+import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 
-src, out = sys.argv[1], sys.argv[2]
-im = Image.open(src).convert('RGB')
-W, H = im.size  # 2048 x 1436: full circumference x body height
-BASE = (206, 233, 230)  # frosted pale aqua (same as make_serum_label.py)
+logo_path, out = sys.argv[1], sys.argv[2]
+S = 2  # layout below is in the old 2048-wide units
+W, H = 2048 * S, 1436 * S
+BASE = (206, 233, 230)  # frosted pale aqua (as make_serum_label.py measured it)
 INK = (38, 28, 24)
-CUT = 712  # everything below "since 1994" is re-set
 CX = 1036  # centre column of the printed artwork
 
-ImageDraw.Draw(im).rectangle((0, CUT, W, H), fill=BASE)
-
-# the texture's pixels are ~5% wider than tall on the cylinder (pi*D/2048 vs 2.1*D/1436): set type on a layer
-# that is pre-squeezed horizontally so letters keep their true proportions on the bottle
+# texture pixels are ~5% wider than tall on the cylinder (pi*D/W vs 2.1*D/H): draw on a pre-squeezed layer
 SQ = (3.14159 / 2048) / (2.1 / 1436)
-layer = Image.new('L', (int(W / SQ), H), 0)
-d = ImageDraw.Draw(layer)
+LW = int(W / SQ)
+mask = Image.new('L', (LW, H), 0)
+
+# logo block: ink = opacity x darkness, upscaled then re-sharpened into clean edges
+lg = Image.open(logo_path).convert('RGBA')
+a = np.asarray(lg, np.float32)
+ink = (a[..., 3] / 255) * (1 - (0.299 * a[..., 0] + 0.587 * a[..., 1] + 0.114 * a[..., 2]) / 255)
+ink = Image.fromarray((np.clip(ink, 0, 1) * 255).astype(np.uint8))
+lw = int(650 * S / SQ)  # printed logo block width
+ink = ink.resize((lw, round(ink.height * lw / ink.width)), Image.LANCZOS)
+e = np.asarray(ink, np.float32) / 255
+e = np.clip((e - 0.32) / 0.36, 0, 1)
+e = e * e * (3 - 2 * e)
+ink = Image.fromarray((e * 255).astype(np.uint8))
+mask.paste(ink, (int(CX * S / SQ - lw / 2), 318 * S), ink)
+
+d = ImageDraw.Draw(mask)
 F = 'C:/Windows/Fonts/'
-sans, serif = F + 'Candara.ttf', F + 'cambria.ttc'  # Cambria: lining figures, so 30 never reads as '3o'
-cx = CX / SQ
-lines = [  # (text, font, size px, top y)
+sans, serif = F + 'Candara.ttf', F + 'cambria.ttc'
+lines = [  # (text, font, size, top) in 2048-wide units
+    ('since 1994', serif, 42, 626),
     ('Organic', sans, 92, 738),
     ('Sacred', sans, 92, 820),
     ('Frankincense', sans, 66, 912),
@@ -39,9 +52,10 @@ lines = [  # (text, font, size px, top y)
     ('30ml', serif, 48, 1334),
 ]
 for text, face, size, y in lines:
-    f = ImageFont.truetype(face, size)
-    d.text((cx, y), text, font=f, fill=255, anchor='mt')
-mask = layer.resize((W, H), Image.LANCZOS)
-im.paste(Image.new('RGB', (W, H), INK), (0, 0), mask)
-im.save(out, quality=92)
-print('ok', out)
+    d.text((CX * S / SQ, y * S), text, font=ImageFont.truetype(face, size * S), fill=255, anchor='mt')
+
+m = mask.resize((W, H), Image.LANCZOS)
+im = Image.new('RGB', (W, H), BASE)
+im.paste(Image.new('RGB', (W, H), INK), (0, 0), m)
+im.save(out, quality=90, optimize=True)
+print('ok', out, im.size)
