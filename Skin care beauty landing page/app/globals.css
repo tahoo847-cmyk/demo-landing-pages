@@ -82,10 +82,6 @@ section:focus { outline: none; }
 .menu a span { font: 400 var(--mono) var(--f-mono); letter-spacing: 0; color: var(--cream-dim); }
 .menu-foot { position: absolute; bottom: 36px; left: var(--col2); margin: 0; font-size: 13px; color: var(--cream-dim); }
 
-/* ---------- 3D canvas ---------- */
-.canvas-wrap { position: fixed; inset: 0; z-index: 0; pointer-events: none; }
-.canvas-wrap.is-off { visibility: hidden; }
-.canvas-wrap canvas { width: 100% !important; height: 100% !important; }
 main { position: relative; z-index: 1; }
 .dark { position: relative; }
 
@@ -213,7 +209,6 @@ html.reduced .about-title .w { opacity: 1; }
 html.reduced .vision { height: auto; }
 html.reduced .vision-pin { position: relative; height: 100vh; height: 100svh; }
 html.reduced .stripes { display: none; }
-html.reduced .canvas-wrap { position: absolute; height: 100vh; height: 100svh; }
 html.reduced .collection { background: linear-gradient(180deg, var(--light-a), var(--light-b)); }
 html.reduced .col-pin { position: relative; height: auto; overflow: visible; background: none; padding: 90px 0 40px; }
 html.reduced .col-track { flex-wrap: wrap; height: auto; }

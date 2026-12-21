@@ -1,18 +1,28 @@
 'use client';
 
-import dynamic from 'next/dynamic';
 import { useEffect, useRef, useState } from 'react';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import Lenis from 'lenis';
-import { pointer, signals, stage } from '@/lib/motion';
+import { pointer } from '@/lib/motion';
 import { LINKS, PRODUCTS } from '@/lib/products';
 
-const SerumScene = dynamic(() => import('./SerumScene'), { ssr: false });
 import Chapters from './Chapters';
 gsap.registerPlugin(ScrollTrigger);
 
-const ROTATE = ['radiance', 'balance', 'calm', 'glow'];
+/* Hero banners: three client photographs, each with its own product line and shop link.
+   01 Rosewater: client photo "Organic Rosewater Facial Mist and Roses" (Drive › Creative Production › 03)
+   02 Sacred Frankincense: client campaign artwork (Drive › Product Assets › 05 › Frankincensewomancopy.png)
+   03 Deep cleansing: client home-page banner photo (naturalbeautyskincare.ca, Deep Cleansing collection) */
+const SLIDES = [
+  { id: 'rosewater', tab: 'Rosewater', eyebrow: 'Organic Rosewater Facial Mist', lines: ['Calm, soothe', '& hydrate.'], cta: 'Shop the rosewater', href: 'https://naturalbeautyskincare.ca/products/organic-rosewater',
+    img: '/img/banner-rosewater.webp', w: 1254, h: 1254, pos: '0% 55%' },
+  { id: 'frankincense', tab: 'Frankincense', eyebrow: 'Sacred Frankincense Hyaluronic Acid Serum', lines: ['4,000 years of', 'organic beauty.'], cta: 'Shop the serum', href: LINKS.serum,
+    img: '/img/hero-girl.webp', w: 1800, h: 1205, pos: '0% 50%' },
+  { id: 'cleansing', tab: 'Deep cleansing', eyebrow: 'Deep cleansing masks', lines: ['Made by nature', 'to restore radiance.'], cta: 'Shop deep cleansing', href: 'https://naturalbeautyskincare.ca/collections/deep-cleansing',
+    img: '/img/hero-woman.webp', w: 1200, h: 1200, pos: '62% 30%' },
+];
+const SLIDE_MS = 6500;
 const MARQUEE = ['Pure', 'Organic', 'Ethical'];
 const ABOUT = 'Natural Beauty is a Canadian botanical skincare house crafting pure, organic rituals since 1994.';
 const TRACK_RATE = 1.19; // px of horizontal travel per px of scroll (measured on the reference)
@@ -46,9 +56,7 @@ function MonoLink({ href, children, className = '', onClick }: { href: string; c
 export default function Experience() {
   const root = useRef<HTMLDivElement>(null);
   const lenisRef = useRef<Lenis | null>(null);
-  const booted = useRef(false);
   const [env, setEnv] = useState({ reduced: false, mobile: false, ready: false });
-  const [sceneOn, setSceneOn] = useState(true);
   const [menu, setMenu] = useState(false);
 
   useEffect(() => {
@@ -73,9 +81,6 @@ export default function Experience() {
     const el = root.current;
     const q = gsap.utils.selector(el);
     const { reduced, mobile } = env;
-    stage.y = mobile ? 0.085 : 0; // keep the bottle clear of the stacked CTAs on phones
-    stage.x = mobile ? 0 : -0.02; // desktop: a touch left of centre, clear of the portrait on the right
-    stage.size = mobile ? 0.355 : 0.58; // hero: the serum is the hero, large enough to read its label
     history.scrollRestoration = 'manual';
     scrollTo(0, 0);
 
@@ -88,7 +93,6 @@ export default function Experience() {
       lenis.on('scroll', ScrollTrigger.update);
       gsap.ticker.add(tick);
       gsap.ticker.lagSmoothing(0);
-      lenis.stop(); // released when the loader exits
     }
     ScrollTrigger.config({ ignoreMobileResize: true });
 
@@ -104,75 +108,76 @@ export default function Experience() {
     addEventListener('pointermove', onMove, { passive: true });
     document.documentElement.addEventListener('pointerleave', onLeave);
 
-    /* ---------- rotating headline word (blur out / blur in per character) ---------- */
-    const rot = q('.rot')[0] as HTMLElement;
-    let wordIdx = 0;
-    const setWord = (w: string) => { rot.innerHTML = w.split('').map((c) => `<span class="rc">${c}</span>`).join(''); return rot.querySelectorAll('.rc'); };
-    const cycle = () => {
-      const out = rot.querySelectorAll('.rc');
-      gsap.to(out, { filter: 'blur(10px)', opacity: 0, duration: 0.45, stagger: 0.035, ease: 'power2.in', onComplete: () => {
-        wordIdx = (wordIdx + 1) % ROTATE.length;
-        const inc = setWord(ROTATE[wordIdx]);
-        gsap.fromTo(inc, { filter: 'blur(10px)', opacity: 0 }, { filter: 'blur(0px)', opacity: 1, duration: 0.6, stagger: 0.04, ease: 'power2.out' });
-      } });
+    /* ---------- hero banners: crossfading slides, autoplay with a progress bar per tab ---------- */
+    const slides = q('.hb-slide') as HTMLElement[];
+    const copies = q('.hs-copy') as HTMLElement[];
+    const tabs = q('.hs-tab') as HTMLButtonElement[];
+    let cur = 0;
+    let bar: gsap.core.Tween | null = null;
+    const play = () => {
+      bar?.kill();
+      tabs.forEach((t, i) => gsap.set(t.querySelector('.hs-bar i'), { scaleX: i < cur ? 1 : 0 }));
+      if (reduced) return;
+      bar = gsap.fromTo(tabs[cur].querySelector('.hs-bar i'), { scaleX: 0 }, { scaleX: 1, duration: SLIDE_MS / 1000, ease: 'none', onComplete: () => go((cur + 1) % slides.length) });
     };
-    setWord(ROTATE[0]);
-    let rotTimer: ReturnType<typeof setInterval> | null = null;
+    const go = (n: number) => {
+      if (n === cur) return;
+      const prev = cur;
+      cur = n;
+      tabs.forEach((t, i) => t.setAttribute('aria-current', String(i === n)));
+      copies.forEach((c, i) => { c.setAttribute('aria-hidden', String(i !== n)); c.inert = i !== n; });
+      if (reduced) {
+        slides.forEach((s, i) => gsap.set(s, { autoAlpha: i === n ? 1 : 0, clipPath: 'inset(0% 0% 0% 0%)' }));
+        copies.forEach((c, i) => gsap.set(c, { autoAlpha: i === n ? 1 : 0 }));
+        play();
+        return;
+      }
+      slides.forEach((s, i) => { s.style.zIndex = i === n ? '2' : i === prev ? '1' : '0'; });
+      gsap.killTweensOf([slides[n], slides[n].querySelector('img')]);
+      gsap.timeline()
+        .set(slides[n], { autoAlpha: 1 })
+        .fromTo(slides[n], { clipPath: 'inset(0% 0% 0% 100%)' }, { clipPath: 'inset(0% 0% 0% 0%)', duration: 1.4, ease: 'expo.inOut' }, 0)
+        .fromTo(slides[n].querySelector('img'), { scale: 1.18 }, { scale: 1, duration: 2.2, ease: 'power3.out' }, 0)
+        .to(slides[prev].querySelector('img'), { scale: 1.06, duration: 1.4, ease: 'expo.inOut' }, 0)
+        .set(slides[prev], { autoAlpha: 0 }, 1.4)
+        .to(copies[prev].querySelectorAll('.ch, .hs-eyebrow, .hero-ctas'), { yPercent: -40, opacity: 0, duration: 0.45, stagger: 0.008, ease: 'power2.in' }, 0)
+        .set(copies[prev], { autoAlpha: 0 }, 0.6)
+        .set(copies[n], { autoAlpha: 1 }, 0.5)
+        .fromTo(copies[n].querySelectorAll('.ch'), { yPercent: 40, opacity: 0, filter: 'blur(8px)' }, { yPercent: 0, opacity: 1, filter: 'blur(0px)', duration: 1, stagger: 0.018, ease: 'expo.out' }, 0.55)
+        .fromTo(copies[n].querySelectorAll('.hs-eyebrow, .hero-ctas'), { yPercent: 30, opacity: 0 }, { yPercent: 0, opacity: 1, duration: 0.8, stagger: 0.08, ease: 'expo.out' }, 0.7)
+        .fromTo(copies[n].querySelectorAll('.mono-line'), { scaleX: 0 }, { scaleX: 1, duration: 1, stagger: 0.1, ease: 'expo.inOut' }, 0.7);
+      play();
+    };
+    const onTab = (e: Event) => { const t = (e.target as HTMLElement).closest('.hs-tab') as HTMLElement | null; if (t) go(Number(t.dataset.i)); };
+    const onArrow = (e: Event) => { const b = (e.target as HTMLElement).closest('[data-step]') as HTMLElement | null; if (b) go((cur + Number(b.dataset.step) + slides.length) % slides.length); };
+    const navEl = q('.hs-nav')[0] as HTMLElement;
+    navEl.addEventListener('click', onTab);
+    navEl.addEventListener('click', onArrow);
+    // pause while the hero is off screen or the tab is hidden
+    const onVis = () => { if (document.hidden) bar?.pause(); else bar?.resume(); };
+    document.addEventListener('visibilitychange', onVis);
 
     const ctx = gsap.context(() => {
-      /* ---------- loader → intro ---------- */
-      const loader = q('.loader')[0] as HTMLElement;
-      const counter = q('.ld-count')[0] as HTMLElement;
-      const intro = () => {
-        const tl = gsap.timeline({ defaults: { ease: 'expo.out' } });
-        tl.fromTo(q('.nav'), { y: -16, opacity: 0 }, { y: 0, opacity: 1, duration: 1 }, 0)
-          .fromTo(q('.hero h1 .ch'), { yPercent: 40, opacity: 0, filter: 'blur(8px)' }, { yPercent: 0, opacity: 1, filter: 'blur(0px)', duration: 1.2, stagger: 0.022 }, 0.05)
-          .fromTo(q('.hero .mono-line'), { scaleX: 0 }, { scaleX: 1, duration: 1.2, stagger: 0.1, ease: 'expo.inOut' }, 0.3)
-          .fromTo(q('.hero .fade'), { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 1, stagger: 0.06 }, 0.4)
-          .to(stage, { intro: 1, duration: 2.2, ease: 'power3.out' }, 0)
-          .fromTo(q('.hb-portrait'), { clipPath: 'inset(0% 0% 0% 100%)' }, { clipPath: 'inset(0% 0% 0% 0%)', duration: 1.8, ease: 'expo.inOut' }, 0.1)
-          .fromTo(q('.hb-portrait img'), { scale: 1.2 }, { scale: 1, duration: 2.4, ease: 'power3.out' }, 0.1)
-          .fromTo(q('.hb-glow, .hb-ring, .hb-shadow'), { opacity: 0, scale: 0.8 }, { opacity: 1, scale: 1, duration: 2.2, ease: 'power2.out' }, 0);
-        if (!reduced) rotTimer = setInterval(cycle, 2600);
-        lenis?.start();
-      };
-      if (reduced || booted.current) {
-        loader.style.display = 'none';
-        stage.intro = 1;
-        intro();
-      } else {
-        const count = { v: 0 };
-        const lt = gsap.timeline();
-        lt.fromTo(q('.ld-mark img'), { clipPath: 'inset(0 100% 0 0)', opacity: 0.4 }, { clipPath: 'inset(0 0% 0 0)', opacity: 1, duration: 1.3, ease: 'power2.inOut' }, 0.1)
-          .fromTo(q('.ld-words span'), { opacity: 0, y: 6 }, { opacity: 1, y: 0, duration: 0.5, stagger: 0.18 }, 0.3)
-          .to(count, { v: 100, duration: 1.8, ease: 'power1.inOut', onUpdate: () => { counter.textContent = String(Math.round(count.v)).padStart(3, '0'); } }, 0);
-        const exit = () => {
-          booted.current = true;
-          gsap.timeline({ onComplete: () => { loader.style.display = 'none'; } })
-            .to(q('.ld-inner'), { opacity: 0, duration: 0.3 }, 0)
-            .fromTo(q('.ld-fill'), { clipPath: 'inset(calc(50% - 65px) calc(50% - 65px) calc(50% - 65px) calc(50% - 65px))' }, { clipPath: 'inset(0% 0% 0% 0%)', duration: 0.9, ease: 'expo.inOut' }, 0.15)
-            .to(loader, { opacity: 0, duration: 0.35 }, 1.0)
-            .add(intro, 0.75);
-        };
-        const ready = () => new Promise<void>((res) => (signals.modelReady ? res() : addEventListener('nb:model-ready', () => res(), { once: true })));
-        Promise.all([lt.then(), ready(), document.fonts?.ready]).then(exit);
-      }
-
-      // once the stripes have covered the scene: stop rendering WebGL
-      ScrollTrigger.create({
-        trigger: '.vision', start: 'bottom bottom',
-        onEnter: () => setSceneOn(false),
-        onLeaveBack: () => setSceneOn(true),
-      });
+      /* ---------- intro (no loading screen): nav, first banner and its copy come in together ---------- */
+      gsap.set(slides.slice(1), { autoAlpha: 0 });
+      gsap.set(copies.slice(1), { autoAlpha: 0 });
+      gsap.timeline({ defaults: { ease: 'expo.out' }, onComplete: play })
+        .fromTo(q('.nav'), { y: -16, opacity: 0 }, { y: 0, opacity: 1, duration: 1 }, 0)
+        .fromTo(slides[0], { clipPath: 'inset(0% 0% 0% 100%)' }, { clipPath: 'inset(0% 0% 0% 0%)', duration: 1.6, ease: 'expo.inOut' }, 0)
+        .fromTo(slides[0].querySelector('img'), { scale: 1.2 }, { scale: 1, duration: 2.4, ease: 'power3.out' }, 0)
+        .fromTo(copies[0].querySelectorAll('.ch'), { yPercent: 40, opacity: 0, filter: 'blur(8px)' }, { yPercent: 0, opacity: 1, filter: 'blur(0px)', duration: 1.2, stagger: 0.02 }, 0.1)
+        .fromTo(copies[0].querySelectorAll('.mono-line'), { scaleX: 0 }, { scaleX: 1, duration: 1.2, stagger: 0.1, ease: 'expo.inOut' }, 0.35)
+        .fromTo(q('.hero .fade, .hs-eyebrow'), { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 1, stagger: 0.06 }, 0.4);
+      ScrollTrigger.create({ trigger: '.hero', start: 'top top', end: 'bottom top', onToggle: (st) => (st.isActive ? bar?.resume() : bar?.pause()) });
 
       if (reduced) return;
 
       /* ---------- hero photography: layered parallax (each layer at its own depth), never part of the burst ---------- */
       {
         const st = { trigger: '.hero', start: 'top top', end: () => `+=${innerHeight}`, scrub: true };
-        gsap.to(q('.hb-portrait'), { yPercent: -8, ease: 'none', scrollTrigger: st });
-        gsap.to(q('.hb-portrait img'), { yPercent: 8, scale: 1.06, ease: 'none', scrollTrigger: st });
-        gsap.to(q('.hb-ring'), { yPercent: -30, rotate: 40, ease: 'none', scrollTrigger: st });
+        gsap.to(q('.hb-stack'), { yPercent: -8, ease: 'none', scrollTrigger: st });
+        gsap.to(q('.hero-bg'), { opacity: 0, ease: 'power1.in', scrollTrigger: { trigger: '.hero', start: () => `top+=${innerHeight * 0.35} top`, end: () => `+=${innerHeight * 0.75}`, scrub: true } });
+        gsap.to(q('.hero-grid'), { y: () => innerHeight * 0.14, ease: 'none', scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true } });
       }
       // background tone travels ivory → blush → champagne under the transparent hero/about/vision sections
       gsap.timeline({ defaults: { ease: 'none' }, scrollTrigger: { trigger: '.dark', start: 'top top', end: 'bottom bottom', scrub: true } })
@@ -183,32 +188,12 @@ export default function Experience() {
       gsap.fromTo(q('.ab-photo'), { clipPath: 'inset(100% 0% 0% 0% round 999px 999px 12px 12px)' }, { clipPath: 'inset(0% 0% 0% 0% round 999px 999px 12px 12px)', ease: 'power2.out', scrollTrigger: { trigger: '.about-media', start: 'top 90%', end: 'top 40%', scrub: true } });
       gsap.fromTo(q('.ab-botanical'), { yPercent: 60, rotate: -12 }, { yPercent: -50, rotate: 10, ease: 'none', scrollTrigger: { trigger: '.about-media', start: 'top bottom', end: 'bottom top', scrub: true } });
 
-      /* ---------- 01 hero (pinned): close-up camera tour over the serum so its label can be read ---------- */
-      {
-        const tl = gsap.timeline({
-          defaults: { ease: 'none' },
-          scrollTrigger: { trigger: '.hero', start: 'top top', end: () => `+=${innerHeight * (mobile ? 2.4 : 2.8)}`, pin: true, scrub: true, anticipatePin: 1, refreshPriority: 1, invalidateOnRefresh: true },
-        });
-        tl.fromTo(stage, { tour: 0 }, { tour: 1, duration: 1 }, 0)
-          .to(q('.hero-grid'), { opacity: 0, y: -40, duration: 0.1, ease: 'power1.in' }, 0)
-          .to(q('.hero-bg'), { opacity: 0, duration: 0.14, ease: 'power1.in' }, 0.01);
-        // one caption per shot: rises in as the camera arrives, leaves as it moves on
-        ([[0.15, 0.36], [0.42, 0.63], [0.69, 0.88]] as const).forEach(([a, b], i) => {
-          const cap = q('.tour-cap')[i];
-          tl.fromTo(cap, { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.06, ease: 'power2.out' }, a)
-            .fromTo(cap.querySelectorAll('.tc-line'), { scaleX: 0 }, { scaleX: 1, duration: 0.08, ease: 'power2.out' }, a)
-            .to(cap, { opacity: 0, y: -24, duration: 0.05, ease: 'power2.in' }, b - 0.05);
-        });
-      }
-      gsap.fromTo(stage, { dim: 0 }, { dim: 0.3, ease: 'none', scrollTrigger: { trigger: '.about', start: 'top bottom', end: 'top 30%', scrub: true } });
 
       /* ---------- about: word-by-word light-up ---------- */
       gsap.fromTo(q('.about-title .w'), { opacity: 0.12 }, { opacity: 1, ease: 'none', stagger: 0.08, scrollTrigger: { trigger: '.about-title', start: 'top 72%', end: 'top 12%', scrub: true } });
 
 
       /* ---------- vision: reassemble, marquee, stripes ---------- */
-      gsap.timeline({ scrollTrigger: { trigger: '.vision', start: 'top 62%', end: 'top top', scrub: true } })
-        .fromTo(stage, { assemble: 0, size: mobile ? 0.355 : 0.58, dim2: 0 }, { assemble: 1, size: mobile ? 0.32 : 0.42, dim2: 0.42, ease: 'power1.inOut' });
       gsap.fromTo(q('.mq-track'), { xPercent: mobile ? -4 : 0 }, { xPercent: -34, ease: 'none', scrollTrigger: { trigger: '.vision', start: 'top bottom', end: 'bottom bottom', scrub: true } });
       gsap.timeline({ scrollTrigger: { trigger: '.vision', start: () => `top+=${innerHeight * 0.5} top`, end: () => `top+=${innerHeight * 1.45} top`, scrub: true } })
         .fromTo(q('.stripe'), { scaleY: 0 }, { scaleY: 1, ease: 'power1.inOut', duration: 1, stagger: { each: 0.22, from: 'end' } });
@@ -277,7 +262,10 @@ export default function Experience() {
     return () => {
       ctx.revert();
       cancelAnimationFrame(raf);
-      if (rotTimer) clearInterval(rotTimer);
+      bar?.kill();
+      navEl.removeEventListener('click', onTab);
+      navEl.removeEventListener('click', onArrow);
+      document.removeEventListener('visibilitychange', onVis);
       removeEventListener('pointermove', onMove);
       document.documentElement.removeEventListener('pointerleave', onLeave);
       removeEventListener('load', refresh);
@@ -300,21 +288,6 @@ export default function Experience() {
 
   return (
     <div ref={root} className="page">
-      {/* ================= preloader ================= */}
-      <div className="loader" aria-hidden="true">
-        <div className="ld-fill" />
-        <div className="ld-inner">
-          <div className="ld-frame">
-            <i className="tick tl" /><i className="tick tr" /><i className="tick bl" /><i className="tick br" />
-            <div className="ld-mark"><img src="/img/emblem-ink.png" alt="" width={121} height={96} /></div>
-          </div>
-          <p className="ld-words">
-            <span>Pure</span><span>Organic</span><span>Ethical</span>
-          </p>
-          <p className="ld-count">000</p>
-        </div>
-      </div>
-
       {/* ================= navigation ================= */}
       <header className={`nav is-light${menu ? ' is-open' : ''}`}>
         <a className="nav-logo" href="#top" aria-label="Natural Beauty Skincare, back to top">
@@ -341,18 +314,16 @@ export default function Experience() {
         <p className="menu-foot">Natural Beauty Skincare® · Made in Canada since 1994</p>
       </nav>
 
-      {/* hero backdrop, under the 3D canvas: the client's own skincare photography (naturalbeautyskincare.ca, Deep Cleansing
-          banner) as the hero background, blended into the ivory ground. Parallax only, never part of the burst. */}
+      {/* hero banners: three client photographs, layered and cross-faded (art-directed blend into the ivory ground) */}
       <div className="hero-bg" aria-hidden="true">
-        <span className="hb-glow" />
-        <span className="hb-ring" />
-        <span className="hb-shadow" />
-        <figure className="hb-portrait">
-          <img src="/img/hero-woman.webp" srcSet="/img/hero-woman-760.webp 760w, /img/hero-woman.webp 1200w" sizes="(max-width: 899px) 70vw, 36vw" alt="" width={1200} height={1200} fetchPriority="high" decoding="async" />
-        </figure>
+        <div className="hb-stack">
+          {SLIDES.map((sl, i) => (
+            <figure className={`hb-slide hb-${sl.id}`} key={sl.id}>
+              <img src={sl.img} alt="" width={sl.w} height={sl.h} style={{ objectPosition: sl.pos }} fetchPriority={i === 0 ? 'high' : 'auto'} loading={i === 0 ? 'eager' : 'lazy'} decoding="async" />
+            </figure>
+          ))}
+        </div>
       </div>
-
-      <div className={`canvas-wrap${sceneOn ? '' : ' is-off'}`}>{env.ready && <SerumScene reduced={env.reduced} mobile={env.mobile} active={sceneOn} />}</div>
 
       <main>
         <div className="dark">
@@ -360,18 +331,30 @@ export default function Experience() {
           <section className="hero" id="top" tabIndex={-1} aria-labelledby="hero-title">
             <div className="wrap hero-grid">
               <div className="hero-head">
-                <h1 id="hero-title" aria-label="Made by nature to restore radiance.">
-                  <span className="hl" aria-hidden="true">{chars('Made by nature')}</span>
-                  <span className="hl" aria-hidden="true">
-                    {chars('to restore ')}
-                    <span className="ch rot-wrap"><span className="rot" /></span>
-                    <span className="ch">.</span>
-                  </span>
-                </h1>
-                <div className="hero-ctas">
-                  <MonoLink href={LINKS.serum}>Shop the serum</MonoLink>
-                  <MonoLink href="#collection">Explore the collection</MonoLink>
-                </div>
+                {SLIDES.map((sl, i) => {
+                  const H = i === 0 ? 'h1' : 'h2';
+                  return (
+                    <div className="hs-copy" key={sl.id} aria-hidden={i !== 0} inert={i !== 0}>
+                      <p className="hs-eyebrow caps">{sl.eyebrow}</p>
+                      <H id={i === 0 ? 'hero-title' : undefined} className="hs-title" aria-label={sl.lines.join(' ')}>
+                        {sl.lines.map((l) => <span className="hl" aria-hidden="true" key={l}>{chars(l)}</span>)}
+                      </H>
+                      <div className="hero-ctas">
+                        <MonoLink href={sl.href}>{sl.cta}</MonoLink>
+                        <MonoLink href="#collection">Explore the collection</MonoLink>
+                      </div>
+                    </div>
+                  );
+                })}
+              </div>
+              <div className="hs-nav fade" role="group" aria-label="Hero banners">
+                <button type="button" className="hs-arrow" data-step="-1" aria-label="Previous banner"><svg viewBox="0 0 14 10" aria-hidden="true"><path d="M14 5H1.5M5.5 1l-4 4 4 4" fill="none" stroke="currentColor" strokeWidth="1.1" /></svg></button>
+                {SLIDES.map((sl, i) => (
+                  <button type="button" className="hs-tab" data-i={i} key={sl.id} aria-current={i === 0}>
+                    <span className="hs-n">0{i + 1}</span>{sl.tab}<span className="hs-bar" aria-hidden="true"><i /></span>
+                  </button>
+                ))}
+                <button type="button" className="hs-arrow" data-step="1" aria-label="Next banner"><svg viewBox="0 0 14 10" aria-hidden="true"><path d="M0 5h12.5M8.5 1l4 4-4 4" fill="none" stroke="currentColor" strokeWidth="1.1" /></svg></button>
               </div>
               <div className="hero-info fade">
                 <div className="info-box">
@@ -383,15 +366,6 @@ export default function Experience() {
                 </div>
                 <p>Organic serums, face oils, mists and cleansers, made in Canada from 100% natural botanicals.</p>
               </div>
-              <a className="scroll-ico fade" href="#about" aria-label="Scroll to about">
-                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="none" stroke="currentColor" /><path d="M12 7v10m-4-4 4 4 4-4" fill="none" stroke="currentColor" /></svg>
-              </a>
-            </div>
-            {/* close-up captions, one per camera stop (copy from the product page and the packaging) */}
-            <div className="tour-caps">
-              <p className="tour-cap"><span className="tc-n">01 / 03</span><span className="tc-t">Airless pump with a faceted gold collar</span><span className="tc-line" /></p>
-              <p className="tour-cap"><span className="tc-n">02 / 03</span><span className="tc-t">Organic Sacred Frankincense with hyaluronic acid</span><span className="tc-line" /></p>
-              <p className="tour-cap"><span className="tc-n">03 / 03</span><span className="tc-t">99% natural · Vegan · 30 ml · $49.99</span><span className="tc-line" /><a className="tc-link" href={LINKS.serum}>Shop the serum →</a></p>
             </div>
           </section>
 

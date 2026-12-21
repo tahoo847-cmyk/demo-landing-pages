@@ -61,3 +61,9 @@ Lenis smooth scroll, React Three Fiber. Layout and timing measured from trionn.c
 - 3D labels for Face Complex, Rosewater and Cleansing Milk re-cropped from the new Creative Production front-on shots.
 - Collection/ritual photos `c-serum`, `c-complex`, `c-rosewater`, `c-milk` and story images `story-roses`,
   `story-ritual`, `story-composition` replaced with Creative Production images. Face Therapy has no new creative yet.
+
+## Hero banners (2026-12-21) — 3D bottle and loading screen removed
+- 01 Rosewater: `banner-rosewater.webp` = Drive › Creative Production › 03 › "Organic Rosewater Facial Mist and Roses.png"
+  (placeholder until the client's rosewater photo with a model is supplied; none exists in the shared Drive).
+- 02 Sacred Frankincense: `hero-girl.webp` (Drive › Product Assets › 05 › Frankincensewomancopy.png).
+- 03 Deep cleansing: `hero-woman.webp` (naturalbeautyskincare.ca home page, Deep Cleansing banner).
