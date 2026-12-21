@@ -9,6 +9,8 @@
   white actuator, clear PETG over-cap to 3.75 D); metal base cup removed (the real bottle is frosted glass to the floor).
 - Label: the real printed artwork, unwrapped from the client packshot (`scripts/serum-packshot.webp`, Drive "Product Assets")
   by `scripts/make_serum_label.py` (ink extracted, arc-corrected for the cylinder). No artwork was invented.
+  The text below "since 1994" was re-set for legibility by `scripts/typeset_serum_label.py` (same words, order and
+  centring as the print, Candara / Cambria); the photo version is kept as `scripts/serum-label-photo.jpg`.
 
 ## Photography
 Client-supplied product photography from the approved build (`_backup/approved-hero-3dweb`), Whole Foods badges excluded.

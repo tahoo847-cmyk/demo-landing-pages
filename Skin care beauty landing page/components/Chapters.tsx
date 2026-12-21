@@ -346,7 +346,6 @@ export default function Chapters({ env, lenis }: { env: Env; lenis: MutableRefOb
 
       {/* ================= 07 FOOTER ================= */}
       <footer className="site-foot" id="contact">
-        <div className="ft-lines" aria-hidden="true">{[0, 1, 2, 3, 4, 5].map((i) => <i key={i} />)}</div>
         <div className="ft-top">
           <div>
             <p className="caps ft-eyebrow">Rooted in nature since 1994.</p>
@@ -365,7 +364,6 @@ export default function Chapters({ env, lenis }: { env: Env; lenis: MutableRefOb
           <div className="ft-brand">
             <img src="/img/logo-light.png" alt="Natural Beauty Skincare" width={381} height={191} loading="lazy" />
             <p>100% natural, organic botanical skincare. Made in Canada, female owned and operated.</p>
-            <p className="caps ft-hint">Touch <b>✦</b> the lines.</p>
           </div>
           <nav aria-label="Footer">
             <p className="caps">Explore</p>

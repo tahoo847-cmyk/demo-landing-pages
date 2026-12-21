@@ -104,16 +104,6 @@ export default function Experience() {
     addEventListener('pointermove', onMove, { passive: true });
     document.documentElement.addEventListener('pointerleave', onLeave);
 
-    // "Hold to release": press and hold on the hero to burst the bottle into its parts
-    const hero = q('.hero')[0] as HTMLElement;
-    const down = (e: PointerEvent) => { if (!(e.target as HTMLElement).closest('a,button')) { pointer.hold = 1; hero.classList.add('is-holding'); } };
-    const up = () => { pointer.hold = 0; hero.classList.remove('is-holding'); };
-    if (!reduced) {
-      hero.addEventListener('pointerdown', down);
-      addEventListener('pointerup', up);
-      addEventListener('pointercancel', up);
-    }
-
     /* ---------- rotating headline word (blur out / blur in per character) ---------- */
     const rot = q('.rot')[0] as HTMLElement;
     let wordIdx = 0;
@@ -183,7 +173,6 @@ export default function Experience() {
         gsap.to(q('.hb-portrait'), { yPercent: -8, ease: 'none', scrollTrigger: st });
         gsap.to(q('.hb-portrait img'), { yPercent: 8, scale: 1.06, ease: 'none', scrollTrigger: st });
         gsap.to(q('.hb-ring'), { yPercent: -30, rotate: 40, ease: 'none', scrollTrigger: st });
-        gsap.to(q('.hero-bg'), { opacity: 0, ease: 'power1.in', scrollTrigger: { trigger: '.hero', start: () => `top+=${innerHeight * 0.35} top`, end: () => `+=${innerHeight * 0.75}`, scrub: true } });
       }
       // background tone travels ivory → blush → champagne under the transparent hero/about/vision sections
       gsap.timeline({ defaults: { ease: 'none' }, scrollTrigger: { trigger: '.dark', start: 'top top', end: 'bottom bottom', scrub: true } })
@@ -194,11 +183,24 @@ export default function Experience() {
       gsap.fromTo(q('.ab-photo'), { clipPath: 'inset(100% 0% 0% 0% round 999px 999px 12px 12px)' }, { clipPath: 'inset(0% 0% 0% 0% round 999px 999px 12px 12px)', ease: 'power2.out', scrollTrigger: { trigger: '.about-media', start: 'top 90%', end: 'top 40%', scrub: true } });
       gsap.fromTo(q('.ab-botanical'), { yPercent: 60, rotate: -12 }, { yPercent: -50, rotate: 10, ease: 'none', scrollTrigger: { trigger: '.about-media', start: 'top bottom', end: 'bottom top', scrub: true } });
 
-      /* ---------- 01 → about: camera dolly + burst ---------- */
-      gsap.timeline({ scrollTrigger: { trigger: '.hero', start: 'top top', end: () => `+=${innerHeight * 0.8}`, scrub: true } })
-        .fromTo(stage, { explode: 0, dim: 0 }, { explode: 1, dim: 0.3, ease: 'none' });
-      gsap.fromTo(stage, { lines: 0 }, { lines: 1, ease: 'none', scrollTrigger: { trigger: '.dark', start: 'top top', end: 'bottom bottom', scrub: true } });
-      gsap.to(q('.hero-info'), { y: () => innerHeight * 0.14, ease: 'none', scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true } });
+      /* ---------- 01 hero (pinned): close-up camera tour over the serum so its label can be read ---------- */
+      {
+        const tl = gsap.timeline({
+          defaults: { ease: 'none' },
+          scrollTrigger: { trigger: '.hero', start: 'top top', end: () => `+=${innerHeight * (mobile ? 2.4 : 2.8)}`, pin: true, scrub: true, anticipatePin: 1, refreshPriority: 1, invalidateOnRefresh: true },
+        });
+        tl.fromTo(stage, { tour: 0 }, { tour: 1, duration: 1 }, 0)
+          .to(q('.hero-grid'), { opacity: 0, y: -40, duration: 0.1, ease: 'power1.in' }, 0)
+          .to(q('.hero-bg'), { opacity: 0, duration: 0.14, ease: 'power1.in' }, 0.01);
+        // one caption per shot: rises in as the camera arrives, leaves as it moves on
+        ([[0.15, 0.36], [0.42, 0.63], [0.69, 0.88]] as const).forEach(([a, b], i) => {
+          const cap = q('.tour-cap')[i];
+          tl.fromTo(cap, { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.06, ease: 'power2.out' }, a)
+            .fromTo(cap.querySelectorAll('.tc-line'), { scaleX: 0 }, { scaleX: 1, duration: 0.08, ease: 'power2.out' }, a)
+            .to(cap, { opacity: 0, y: -24, duration: 0.05, ease: 'power2.in' }, b - 0.05);
+        });
+      }
+      gsap.fromTo(stage, { dim: 0 }, { dim: 0.3, ease: 'none', scrollTrigger: { trigger: '.about', start: 'top bottom', end: 'top 30%', scrub: true } });
 
       /* ---------- about: word-by-word light-up ---------- */
       gsap.fromTo(q('.about-title .w'), { opacity: 0.12 }, { opacity: 1, ease: 'none', stagger: 0.08, scrollTrigger: { trigger: '.about-title', start: 'top 72%', end: 'top 12%', scrub: true } });
@@ -278,9 +280,6 @@ export default function Experience() {
       if (rotTimer) clearInterval(rotTimer);
       removeEventListener('pointermove', onMove);
       document.documentElement.removeEventListener('pointerleave', onLeave);
-      hero.removeEventListener('pointerdown', down);
-      removeEventListener('pointerup', up);
-      removeEventListener('pointercancel', up);
       removeEventListener('load', refresh);
       el.removeEventListener('click', onClick);
       el.removeEventListener('focusin', onFocus);
@@ -384,14 +383,15 @@ export default function Experience() {
                 </div>
                 <p>Organic serums, face oils, mists and cleansers, made in Canada from 100% natural botanicals.</p>
               </div>
-              <p className="hint fade" aria-hidden="true">
-                Hold to <b>✦</b> release
-                <br />
-                Touch <b>✦</b> the lines.
-              </p>
               <a className="scroll-ico fade" href="#about" aria-label="Scroll to about">
                 <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="none" stroke="currentColor" /><path d="M12 7v10m-4-4 4 4 4-4" fill="none" stroke="currentColor" /></svg>
               </a>
+            </div>
+            {/* close-up captions, one per camera stop (copy from the product page and the packaging) */}
+            <div className="tour-caps">
+              <p className="tour-cap"><span className="tc-n">01 / 03</span><span className="tc-t">Airless pump with a faceted gold collar</span><span className="tc-line" /></p>
+              <p className="tour-cap"><span className="tc-n">02 / 03</span><span className="tc-t">Organic Sacred Frankincense with hyaluronic acid</span><span className="tc-line" /></p>
+              <p className="tour-cap"><span className="tc-n">03 / 03</span><span className="tc-t">99% natural · Vegan · 30 ml · $49.99</span><span className="tc-line" /><a className="tc-link" href={LINKS.serum}>Shop the serum →</a></p>
             </div>
           </section>
 
